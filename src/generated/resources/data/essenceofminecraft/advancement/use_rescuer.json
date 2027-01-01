@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:end/dragon_egg",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_rescuer",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_rescuer.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:end_rescuer"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_rescuer"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

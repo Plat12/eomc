@@ -1,0 +1,16 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:rabbit_foot"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 32,
+      "min": 16
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

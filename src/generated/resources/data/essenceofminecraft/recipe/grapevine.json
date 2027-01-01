@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:grapevine",
+  "ingredients": [
+    "essenceofminecraft:grapes"
+  ],
+  "result": {
+    "id": "essenceofminecraft:grapevine"
+  }
+}

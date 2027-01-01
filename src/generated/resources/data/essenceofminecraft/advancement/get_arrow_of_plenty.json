@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/shoot_arrow",
+  "criteria": {
+    "arrow_of_plenty": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:arrow_of_plenty"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_arrow_of_plenty.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:arrow_of_plenty"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_arrow_of_plenty"
+    }
+  },
+  "requirements": [
+    [
+      "arrow_of_plenty"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:smoky_iron_block",
+  "key": {
+    "S": "essenceofminecraft:smoky_iron_nugget"
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "result": {
+    "id": "essenceofminecraft:smoky_iron_block"
+  }
+}

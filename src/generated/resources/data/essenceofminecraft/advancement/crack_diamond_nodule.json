@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "criteria": {
+    "manual_0": {
+      "conditions": "crack_diamond_nodule",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.crack_diamond_nodule.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "components": {
+        "essenceofminecraft:ore_nodule_state": {
+          "cracks": 7,
+          "streak": 7,
+          "tier": "diamond"
+        }
+      },
+      "id": "essenceofminecraft:ore_nodule"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.crack_diamond_nodule"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

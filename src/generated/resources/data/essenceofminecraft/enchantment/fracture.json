@@ -1,0 +1,46 @@
+{
+  "anvil_cost": 5,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.fracture"
+  },
+  "effects": {
+    "essenceofminecraft:fracture_power": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:fortune",
+    "minecraft:silk_touch"
+  ],
+  "max_cost": {
+    "base": 128,
+    "per_level_above_first": 68
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 42,
+    "per_level_above_first": 22
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": {
+    "type": "neoforge:or",
+    "values": [
+      "#minecraft:shovels",
+      "#minecraft:hoes",
+      "#minecraft:pickaxes",
+      "#minecraft:axes"
+    ]
+  },
+  "weight": 1
+}

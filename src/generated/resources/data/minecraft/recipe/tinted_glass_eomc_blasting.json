@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 300,
+  "group": "tinted_glass",
+  "ingredient": "minecraft:amethyst_block",
+  "result": {
+    "id": "minecraft:tinted_glass"
+  }
+}

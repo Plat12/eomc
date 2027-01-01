@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:ferment_wine",
+  "criteria": {
+    "manual_0": {
+      "conditions": "inebriated",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.inebriated.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:wandering_wine_bottle"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.inebriated"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

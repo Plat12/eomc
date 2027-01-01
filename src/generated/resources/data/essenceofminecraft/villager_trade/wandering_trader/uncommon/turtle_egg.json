@@ -1,0 +1,12 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:turtle_egg"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

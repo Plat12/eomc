@@ -1,0 +1,38 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "minecraft:set_count",
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 12,
+      "min": 4
+    }
+  },
+  "gives": {
+    "id": "minecraft:brown_egg"
+  },
+  "max_uses": 8,
+  "merchant_predicate": {
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "minecraft:predicates": {
+        "minecraft:villager/variant": [
+          "minecraft:desert",
+          "minecraft:savanna",
+          "minecraft:jungle"
+        ]
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 3,
+      "min": 1
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

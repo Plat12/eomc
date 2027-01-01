@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:waxed_copper_tile",
+  "ingredients": [
+    "minecraft:honeycomb",
+    "essenceofminecraft:copper_tile"
+  ],
+  "result": {
+    "id": "essenceofminecraft:waxed_copper_tile"
+  }
+}

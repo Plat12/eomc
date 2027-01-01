@@ -1,0 +1,12 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:echo_shard"
+  },
+  "xp": 0
+}

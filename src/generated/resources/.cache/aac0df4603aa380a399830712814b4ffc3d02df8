@@ -1,0 +1,5 @@
+// 26.4.1	2026-12-30T18:12:44.2126086	essenceofminecraft-pack[0]/Registries for Reloadable (essenceofminecraft-pack[0][1]): [minecraft]
+6791810bbb882fa51ef877c7e4fb600d41768c1b data/minecraft/advancement/recipes/building_blocks/anvil.json
+8d26b4143e2e6358db486754f16087171b035916 data/minecraft/advancement/recipes/building_blocks/scaffolding.json
+40d869016a0d71d917b737d10c1648619b89f4b6 data/minecraft/recipe/anvil.json
+367e44a77f9d62e521cdc1b9f655cb604fc0fff2 data/minecraft/recipe/scaffolding.json

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:hammerblend_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "essenceofminecraft:hammerblend_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/hammerblend_door"
+}

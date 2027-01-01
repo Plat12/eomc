@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:accumulator",
+  "key": {
+    "#": "minecraft:oxidized_copper",
+    "C": "minecraft:heavy_core"
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "result": {
+    "id": "essenceofminecraft:accumulator"
+  }
+}

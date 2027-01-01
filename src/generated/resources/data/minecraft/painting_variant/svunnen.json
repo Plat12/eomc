@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:svunnen",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "svunnen.png",
+    "translate": "painting.minecraft.svunnen.title"
+  },
+  "width": 4
+}

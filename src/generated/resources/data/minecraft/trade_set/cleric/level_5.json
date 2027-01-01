@@ -1,0 +1,9 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/cleric/level_5",
+  "trades": [
+    "essenceofminecraft:cleric/master/mystic_bottle_expensive",
+    "essenceofminecraft:cleric/master/mystic_bottle_cheap",
+    "essenceofminecraft:cleric/master/potion"
+  ]
+}

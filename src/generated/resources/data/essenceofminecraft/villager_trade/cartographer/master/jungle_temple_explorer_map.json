@@ -1,0 +1,59 @@
+{
+  "additional_wants": {
+    "id": "minecraft:map"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "minecraft:exploration_map",
+      "decoration": "minecraft:jungle_temple",
+      "destination": "#minecraft:on_jungle_pyramid_maps",
+      "search_radius": 300
+    },
+    {
+      "type": "minecraft:set_name",
+      "name": {
+        "translate": "filled_map.explorer_jungle"
+      },
+      "target": "item_name"
+    },
+    {
+      "type": "minecraft:filtered",
+      "item_filter": {
+        "items": "minecraft:filled_map",
+        "predicates": {
+          "minecraft:map_id": {}
+        }
+      },
+      "on_fail": {
+        "type": "minecraft:discard"
+      }
+    }
+  ],
+  "gives": {
+    "id": "minecraft:map"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "minecraft:predicates": {
+        "minecraft:villager/variant": [
+          "minecraft:swamp",
+          "minecraft:savanna",
+          "minecraft:desert"
+        ]
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 64,
+      "min": 32
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

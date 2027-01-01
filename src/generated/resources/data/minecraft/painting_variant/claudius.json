@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:claudius",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "claudius.png",
+    "translate": "painting.minecraft.claudius.title"
+  },
+  "width": 4
+}

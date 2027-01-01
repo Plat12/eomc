@@ -1,0 +1,180 @@
+{
+  "values": {
+    "essenceofminecraft:amphibious": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:corruption": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:frailty": {
+      "corrupted": {},
+      "defaultDuration": 1800
+    },
+    "essenceofminecraft:growing": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:purity": {
+      "corrupted": "essenceofminecraft:corruption",
+      "defaultDuration": 1800
+    },
+    "essenceofminecraft:reach": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:shrinking": {
+      "corrupted": "essenceofminecraft:growing",
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:spiky": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:steadfast": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "essenceofminecraft:undead": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:absorption": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:blindness": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:darkness": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:fire_resistance": {
+      "corrupted": {},
+      "defaultDuration": 7200
+    },
+    "minecraft:freezing": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:glowing": {
+      "corrupted": "minecraft:darkness",
+      "defaultDuration": 3600
+    },
+    "minecraft:haste": {
+      "corrupted": "minecraft:mining_fatigue",
+      "defaultDuration": 3600
+    },
+    "minecraft:health_boost": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:hunger": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:infested": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:instant_damage": {
+      "corrupted": {},
+      "defaultDuration": 1
+    },
+    "minecraft:instant_health": {
+      "corrupted": "minecraft:instant_damage",
+      "defaultDuration": 1
+    },
+    "minecraft:invisibility": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:jump_boost": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:levitation": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:luck": {
+      "corrupted": "minecraft:unluck",
+      "defaultDuration": 3600
+    },
+    "minecraft:mining_fatigue": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:nausea": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:night_vision": {
+      "corrupted": "minecraft:blindness",
+      "defaultDuration": 7200
+    },
+    "minecraft:oozing": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:poison": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:regeneration": {
+      "corrupted": "minecraft:wither",
+      "defaultDuration": 3600
+    },
+    "minecraft:resistance": {
+      "corrupted": "essenceofminecraft:frailty",
+      "defaultDuration": 1800
+    },
+    "minecraft:saturation": {
+      "corrupted": "minecraft:hunger",
+      "defaultDuration": 3600
+    },
+    "minecraft:slow_falling": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:slowness": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:speed": {
+      "corrupted": "minecraft:slowness",
+      "defaultDuration": 3600
+    },
+    "minecraft:strength": {
+      "corrupted": "minecraft:weakness",
+      "defaultDuration": 3600
+    },
+    "minecraft:unluck": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:water_breathing": {
+      "corrupted": {},
+      "defaultDuration": 7200
+    },
+    "minecraft:weakness": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:weaving": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    },
+    "minecraft:wind_charged": {
+      "corrupted": {},
+      "defaultDuration": 7200
+    },
+    "minecraft:wither": {
+      "corrupted": {},
+      "defaultDuration": 3600
+    }
+  }
+}

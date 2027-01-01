@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cauldron"
+        }
+      ],
+      "name": "essenceofminecraft:cheese_cauldron_self",
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "essenceofminecraft:cheese_cauldron",
+        "state": {
+          "age": "3"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "essenceofminecraft:cheese"
+        }
+      ],
+      "name": "essenceofminecraft:cheese_cauldron_cheese",
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/cheese_cauldron"
+}

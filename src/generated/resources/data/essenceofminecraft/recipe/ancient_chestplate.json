@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:ancient_chestplate",
+  "key": {
+    "#": "essenceofminecraft:ancient_fragment_armor"
+  },
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "essenceofminecraft:ancient_chestplate"
+  }
+}

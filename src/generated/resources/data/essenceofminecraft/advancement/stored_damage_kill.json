@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "criteria": {
+    "manual_0": {
+      "conditions": "stored_damage_kill",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.stored_damage_kill.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:golden_sword"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.stored_damage_kill"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 1350,
+  "group": "copper_block",
+  "ingredient": "#c:storage_blocks/raw_copper",
+  "result": {
+    "id": "minecraft:copper_block"
+  }
+}

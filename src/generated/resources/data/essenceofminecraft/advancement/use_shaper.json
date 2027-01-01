@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:end/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_shaper",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_shaper.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:shaper"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_shaper"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

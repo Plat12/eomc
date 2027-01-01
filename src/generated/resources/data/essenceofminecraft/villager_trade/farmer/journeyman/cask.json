@@ -1,0 +1,12 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "essenceofminecraft:cask"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 8,
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

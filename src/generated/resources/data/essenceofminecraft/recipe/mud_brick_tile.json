@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:mud_brick_tile",
+  "ingredients": [
+    "minecraft:mud_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:mud_brick_tile"
+  }
+}

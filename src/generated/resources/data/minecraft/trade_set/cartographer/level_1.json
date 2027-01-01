@@ -1,0 +1,9 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/cartographer/level_1",
+  "trades": [
+    "essenceofminecraft:cartographer/novice/paper",
+    "essenceofminecraft:cartographer/novice/glass_pane",
+    "essenceofminecraft:cartographer/novice/compass"
+  ]
+}

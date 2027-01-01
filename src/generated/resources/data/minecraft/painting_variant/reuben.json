@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:reuben",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "reuben.png",
+    "translate": "painting.minecraft.reuben.title"
+  },
+  "width": 3
+}

@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 800,
+  "group": "crying_obsidian",
+  "ingredient": "minecraft:obsidian",
+  "result": {
+    "id": "minecraft:crying_obsidian"
+  }
+}

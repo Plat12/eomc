@@ -1,0 +1,10 @@
+{
+  "parent": "essenceofminecraft:block/copper_evaluator",
+  "textures": {
+    "bottom": "essenceofminecraft:block/copper_evaluator_back",
+    "front": "essenceofminecraft:block/copper_evaluator_front_on",
+    "particle": "essenceofminecraft:block/copper_evaluator_front",
+    "side": "essenceofminecraft:block/copper_evaluator_side_on",
+    "top": "essenceofminecraft:block/copper_evaluator_top_and_on"
+  }
+}

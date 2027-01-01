@@ -1,0 +1,40 @@
+{
+  "type": "essenceofminecraft:replace_loot",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:gameplay/sniffer_digging"
+  },
+  "is_archaeology_table": true,
+  "item_loot_config": [
+    {
+      "chance": 0.25,
+      "item": "minecraft:pitcher_pod",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:torchflower_seeds",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.25,
+      "item": "essenceofminecraft:tinctoria_seed_unprimed",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.02,
+      "item": "essenceofminecraft:tinctoria_seed_rainbow",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.25,
+      "item": "essenceofminecraft:wandervine_seeds",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

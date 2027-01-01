@@ -1,0 +1,9 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/fletcher/level_2",
+  "trades": [
+    "essenceofminecraft:fletcher/apprentice/flint_sell",
+    "essenceofminecraft:fletcher/apprentice/string",
+    "essenceofminecraft:fletcher/apprentice/arrow"
+  ]
+}

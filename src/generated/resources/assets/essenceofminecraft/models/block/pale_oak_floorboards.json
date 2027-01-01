@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "essenceofminecraft:block/pale_oak_floorboards"
+  }
+}

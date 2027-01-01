@@ -1,0 +1,10 @@
+{
+  "item.minecraft.netherite_scrap": "Durable Scrap",
+  "block.minecraft.blast_furnace": "Ore Furnace",
+  "subtitles.block.blastfurnace.fire_crackle": "Ore Furnace crackles",
+  "stat.minecraft.interact_with_blast_furnace": "Interactions with Ore Furnace",
+  "container.blast_furnace": "Ore Furnace",
+  "generator.minecraft.large_biomes": "Default",
+  "generator.minecraft.normal": "Small Biomes",
+  "block.minecraft.firefly_bush": "Glowpollen Bush"
+}

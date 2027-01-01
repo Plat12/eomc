@@ -1,0 +1,87 @@
+{
+  "parent": "minecraft:adventure/salvage_sherd",
+  "criteria": {
+    "ancient_fragment_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_armor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_fragment_axe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_axe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_fragment_handle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_handle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_fragment_hoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_hoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_fragment_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_pickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_fragment_shovel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_fragment_shovel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_ancient_fragment.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:ancient_fragment_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_ancient_fragment"
+    }
+  },
+  "requirements": [
+    [
+      "ancient_fragment_axe",
+      "ancient_fragment_hoe",
+      "ancient_fragment_shovel",
+      "ancient_fragment_handle",
+      "ancient_fragment_pickaxe",
+      "ancient_fragment_armor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

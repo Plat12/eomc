@@ -1,0 +1,41 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:dispenser",
+        "minecraft:piston",
+        "minecraft:sticky_piston",
+        "minecraft:repeater",
+        "minecraft:comparator",
+        "minecraft:dropper",
+        "minecraft:hopper",
+        "minecraft:crafter",
+        "essenceofminecraft:copper_cell",
+        "essenceofminecraft:copper_evaluator",
+        "essenceofminecraft:copper_modulator",
+        "essenceofminecraft:copper_randomizer",
+        "essenceofminecraft:copper_relay",
+        "essenceofminecraft:copper_router",
+        "essenceofminecraft:redstone_dimmer",
+        "minecraft:daylight_detector",
+        "minecraft:redstone_lamp",
+        "minecraft:observer"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 32
+    }
+  ],
+  "gives": {
+    "id": "minecraft:dispenser"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

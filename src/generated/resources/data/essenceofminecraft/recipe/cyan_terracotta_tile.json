@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:cyan_terracotta_tile",
+  "ingredients": [
+    "minecraft:cyan_terracotta"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:cyan_terracotta_tile"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:kier_water",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "kier_water.png",
+    "translate": "painting.minecraft.kier_water.title"
+  },
+  "width": 4
+}

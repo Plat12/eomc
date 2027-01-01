@@ -1,0 +1,27 @@
+{
+  "parent": "essenceofminecraft:max_powder_keg",
+  "criteria": {
+    "manual_0": {
+      "conditions": "chain_reaction",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.chain_reaction.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:creeper_head"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.chain_reaction"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

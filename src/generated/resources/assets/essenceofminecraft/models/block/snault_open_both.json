@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/snault_bottom",
+    "side": "essenceofminecraft:block/snault_side_open",
+    "top": "essenceofminecraft:block/snault_top_open"
+  }
+}

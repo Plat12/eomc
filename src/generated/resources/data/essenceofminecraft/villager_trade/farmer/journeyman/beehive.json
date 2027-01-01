@@ -1,0 +1,17 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:beehive"
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 16,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

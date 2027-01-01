@@ -1,0 +1,6 @@
+{
+  "parent": "essenceofminecraft:block/luminary",
+  "textures": {
+    "1": "essenceofminecraft:block/luminary_lamp"
+  }
+}

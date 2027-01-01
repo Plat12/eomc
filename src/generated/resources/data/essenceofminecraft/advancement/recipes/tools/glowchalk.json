@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:chalk": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:chalk"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:glowchalk"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:chalk"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:glowchalk"
+    ]
+  }
+}

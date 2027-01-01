@@ -1,0 +1,26 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:turtle_scute",
+        "minecraft:armadillo_scute"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 6
+    }
+  ],
+  "gives": {
+    "id": "minecraft:turtle_scute"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

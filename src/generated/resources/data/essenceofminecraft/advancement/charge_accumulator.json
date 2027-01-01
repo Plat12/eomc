@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:adventure/lightning_rod_with_villager_no_fire",
+  "criteria": {
+    "manual_0": {
+      "conditions": "charge_accumulator",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.charge_accumulator.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "essenceofminecraft:accumulator"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.charge_accumulator"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

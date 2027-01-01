@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:void_glass_block",
+  "ingredients": [
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard",
+    "essenceofminecraft:void_glass_shard"
+  ],
+  "result": {
+    "id": "essenceofminecraft:void_glass_block"
+  }
+}

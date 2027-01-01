@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:cruelsun",
+  "height": 11,
+  "title": {
+    "color": "yellow",
+    "fallback": "cruelsun.png",
+    "translate": "painting.minecraft.cruelsun.title"
+  },
+  "width": 10
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "essenceofminecraft:block/riddled_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "essenceofminecraft:block/riddled_log"
+    },
+    "axis=z": {
+      "model": "essenceofminecraft:block/riddled_log_horizontal",
+      "x": 90
+    }
+  }
+}

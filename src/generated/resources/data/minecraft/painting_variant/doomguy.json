@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:doomguy",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "doomguy.png",
+    "translate": "painting.minecraft.doomguy.title"
+  },
+  "width": 2
+}

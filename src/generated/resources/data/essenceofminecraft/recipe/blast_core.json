@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:blast_core",
+  "key": {
+    "B": "minecraft:blast_furnace",
+    "D": "minecraft:polished_deepslate",
+    "I": "#c:storage_blocks/iron"
+  },
+  "pattern": [
+    "III",
+    "IBI",
+    "DDD"
+  ],
+  "result": {
+    "id": "essenceofminecraft:blast_core"
+  }
+}

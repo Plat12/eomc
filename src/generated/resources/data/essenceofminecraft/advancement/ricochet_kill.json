@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:story/deflect_arrow",
+  "criteria": {
+    "manual_0": {
+      "conditions": "ricochet_kill",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.ricochet_kill.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.ricochet_kill"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

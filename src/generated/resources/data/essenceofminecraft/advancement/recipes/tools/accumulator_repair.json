@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:broken_accumulator": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:broken_accumulator"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:accumulator_repair"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:broken_accumulator"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:accumulator_repair"
+    ]
+  }
+}

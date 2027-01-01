@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/shatterplate_bottom",
+    "side": "essenceofminecraft:block/shatterplate_side",
+    "top": "essenceofminecraft:block/shatterplate_top"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": [
+      "essenceofminecraft:firefly_jar",
+      "essenceofminecraft:firefly_jar_lush",
+      "essenceofminecraft:firefly_jar_pale",
+      "essenceofminecraft:firefly_jar_mushroom"
+    ]
+  },
+  "gives": {
+    "id": "essenceofminecraft:firefly_jar"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 6,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

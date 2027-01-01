@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:salt_dust": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:salt_dust"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:salt_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:salt_dust"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:salt_block"
+    ]
+  }
+}

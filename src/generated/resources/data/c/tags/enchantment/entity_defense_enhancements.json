@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:evasion",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:magic_protection",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:rampart",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:temper",
+      "required": false
+    }
+  ]
+}

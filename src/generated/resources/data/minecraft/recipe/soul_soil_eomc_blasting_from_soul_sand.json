@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 100,
+  "group": "soul_soil",
+  "ingredient": "minecraft:soul_sand",
+  "result": {
+    "id": "minecraft:soul_soil"
+  }
+}

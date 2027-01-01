@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_climbing_picks",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_climbing_picks.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:climbing_pick"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_climbing_picks"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

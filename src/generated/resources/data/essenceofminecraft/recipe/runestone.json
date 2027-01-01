@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:runestone",
+  "key": {
+    "E": "minecraft:end_stone_bricks",
+    "O": "minecraft:obsidian",
+    "V": "essenceofminecraft:void_glass_block"
+  },
+  "pattern": [
+    "OEO",
+    "OVO",
+    "EEE"
+  ],
+  "result": {
+    "count": 2,
+    "id": "essenceofminecraft:runestone"
+  }
+}

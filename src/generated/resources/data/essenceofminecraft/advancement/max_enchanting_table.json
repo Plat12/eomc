@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "criteria": {
+    "manual_0": {
+      "conditions": "max_enchanting_table",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.max_enchanting_table.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:enchanting_table"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.max_enchanting_table"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 1400,
+  "group": "prismarine_crystals",
+  "ingredient": "minecraft:prismarine_shard",
+  "result": {
+    "id": "minecraft:prismarine_crystals"
+  }
+}

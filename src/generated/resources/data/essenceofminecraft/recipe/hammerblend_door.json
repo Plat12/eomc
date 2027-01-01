@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:hammerblend_door",
+  "key": {
+    "F": "essenceofminecraft:hammerblend"
+  },
+  "pattern": [
+    "F",
+    "F"
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:hammerblend_door"
+  }
+}

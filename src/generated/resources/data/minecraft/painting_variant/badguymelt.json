@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:badguymelt",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "badguymelt.png",
+    "translate": "painting.minecraft.badguymelt.title"
+  },
+  "width": 4
+}

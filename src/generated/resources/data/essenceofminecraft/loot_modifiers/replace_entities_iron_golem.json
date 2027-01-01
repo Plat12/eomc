@@ -1,0 +1,15 @@
+{
+  "type": "essenceofminecraft:replace_loot",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:entities/iron_golem"
+  },
+  "item_loot_config": [
+    {
+      "chance": 1.0,
+      "item": "minecraft:poppy",
+      "max_count": 2,
+      "min_count": 0
+    }
+  ]
+}

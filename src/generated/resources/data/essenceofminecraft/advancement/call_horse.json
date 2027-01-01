@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:play_goat_horn",
+  "criteria": {
+    "manual_0": {
+      "conditions": "call_horse",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.call_horse.description"
+    },
+    "icon": {
+      "id": "minecraft:iron_horse_armor"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.call_horse"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

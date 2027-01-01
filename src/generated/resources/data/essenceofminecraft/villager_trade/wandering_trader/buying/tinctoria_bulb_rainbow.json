@@ -1,0 +1,12 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "essenceofminecraft:tinctoria_bulb_rainbow"
+  },
+  "xp": 0
+}

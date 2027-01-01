@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_shatterplate",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_shatterplate.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:shatterplate"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_shatterplate"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

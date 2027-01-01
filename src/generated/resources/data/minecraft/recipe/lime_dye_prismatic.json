@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "lime_dye",
+  "ingredients": [
+    "minecraft:lime_dye",
+    "essenceofminecraft:tinctoria_bulb_rainbow"
+  ],
+  "result": {
+    "count": 33,
+    "id": "minecraft:lime_dye"
+  }
+}

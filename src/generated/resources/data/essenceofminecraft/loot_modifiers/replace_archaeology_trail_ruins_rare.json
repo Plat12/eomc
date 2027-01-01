@@ -1,0 +1,148 @@
+{
+  "type": "essenceofminecraft:replace_loot",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:archaeology/trail_ruins_rare"
+  },
+  "is_archaeology_table": true,
+  "item_loot_config": [
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_pickaxe",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_shovel",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_axe",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_hoe",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_handle",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "essenceofminecraft:ancient_fragment_armor",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "minecraft:host_armor_trim_smithing_template",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "minecraft:raiser_armor_trim_smithing_template",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "minecraft:shaper_armor_trim_smithing_template",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "minecraft:wayfinder_armor_trim_smithing_template",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.083333,
+      "item": "minecraft:music_disc_relic",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_0",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_1",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_2",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_3",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_4",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_5",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_6",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_7",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_8",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_9",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_10",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_11",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 4,
+    "id": "minecraft:frogspawn"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": [
+          "minecraft:swamp",
+          "minecraft:mangrove_swamp"
+        ]
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

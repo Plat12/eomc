@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:lich_skull",
+  "key": {
+    "C": "essenceofminecraft:raiser_cortex",
+    "S": "minecraft:skeleton_skull",
+    "T": "minecraft:totem_of_undying"
+  },
+  "pattern": [
+    "CCC",
+    "CSC",
+    "CTC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:lich_skull"
+  }
+}

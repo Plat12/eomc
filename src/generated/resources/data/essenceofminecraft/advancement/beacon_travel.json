@@ -1,0 +1,27 @@
+{
+  "parent": "essenceofminecraft:see_void_finger",
+  "criteria": {
+    "manual_0": {
+      "conditions": "beacon_travel",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.beacon_travel.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.beacon_travel"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

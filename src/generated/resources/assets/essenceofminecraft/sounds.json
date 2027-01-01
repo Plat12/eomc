@@ -1,0 +1,1433 @@
+{
+  "abductor_attacking_idle": {
+    "sounds": [
+      "essenceofminecraft:abductor_attacking_idle_1",
+      "essenceofminecraft:abductor_attacking_idle_2",
+      "essenceofminecraft:abductor_attacking_idle_3",
+      "essenceofminecraft:abductor_attacking_idle_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_attacking_idle"
+  },
+  "abductor_death": {
+    "sounds": [
+      "essenceofminecraft:abductor_death"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_death"
+  },
+  "abductor_hurt": {
+    "sounds": [
+      "essenceofminecraft:abductor_hurt_1",
+      "essenceofminecraft:abductor_hurt_2",
+      "essenceofminecraft:abductor_hurt_3",
+      "essenceofminecraft:abductor_hurt_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_hurt"
+  },
+  "abductor_idle": {
+    "sounds": [
+      "essenceofminecraft:abductor_idle_1",
+      "essenceofminecraft:abductor_idle_2",
+      "essenceofminecraft:abductor_idle_3",
+      "essenceofminecraft:abductor_idle_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_idle"
+  },
+  "abductor_pull": {
+    "sounds": [
+      "essenceofminecraft:abductor_pull"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_pull"
+  },
+  "abductor_pull_charge": {
+    "sounds": [
+      "essenceofminecraft:abductor_pull_charge"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_pull_charge"
+  },
+  "abductor_push": {
+    "sounds": [
+      "essenceofminecraft:abductor_push"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_push"
+  },
+  "abductor_push_charge": {
+    "sounds": [
+      "essenceofminecraft:abductor_push_charge"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_push_charge"
+  },
+  "abductor_teleport": {
+    "sounds": [
+      "essenceofminecraft:abductor_teleport_1",
+      "essenceofminecraft:abductor_teleport_2",
+      "essenceofminecraft:abductor_teleport_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.abductor_teleport"
+  },
+  "accumulator_ambient": {
+    "sounds": [
+      "essenceofminecraft:accumulator_ambient_1",
+      "essenceofminecraft:accumulator_ambient_2",
+      "essenceofminecraft:accumulator_ambient_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.accumulator_ambient"
+  },
+  "accumulator_burst": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.trident.thunder"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.accumulator_burst"
+  },
+  "accumulator_repair": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.repair"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.accumulator_repair"
+  },
+  "ancient_armor_equip": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_netherite"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.ancient_armor_equip"
+  },
+  "armor_stand_base": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.stone.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.armor_stand_shift"
+  },
+  "armor_stand_shift": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.wood.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.armor_stand_shift"
+  },
+  "arrow_bounce": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.slime_block.hit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.arrow_bounce"
+  },
+  "arrow_fish": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.fishing_bobber.retrieve"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.arrow_fish"
+  },
+  "arrow_homing": {
+    "sounds": [
+      "essenceofminecraft:arrow_homing"
+    ],
+    "subtitle": "sounds.essenceofminecraft.arrow_homing"
+  },
+  "arrow_return": {
+    "sounds": [
+      "essenceofminecraft:arrow_return_1",
+      "essenceofminecraft:arrow_return_2",
+      "essenceofminecraft:arrow_return_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.arrow_return"
+  },
+  "ball_bounce": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.honey_block.hit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.ball_bounce"
+  },
+  "ball_roll": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.honey_block.step"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.ball_roll"
+  },
+  "ball_throw": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.snowball.throw"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.ball_throw"
+  },
+  "banner_equip": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.wood.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.banner_equip"
+  },
+  "beacon_travel": {
+    "sounds": [
+      "block/beacon/power1",
+      "block/beacon/power2",
+      "block/beacon/power3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.beacon_travel"
+  },
+  "blast_furnace_abort": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_abort"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_abort"
+  },
+  "blast_furnace_blasting": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_blasting_1",
+      "essenceofminecraft:blast_furnace_blasting_2",
+      "essenceofminecraft:blast_furnace_blasting_3",
+      "essenceofminecraft:blast_furnace_blasting_4",
+      "essenceofminecraft:blast_furnace_blasting_5"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_blasting"
+  },
+  "blast_furnace_blasting_soul": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_blasting_soul_1",
+      "essenceofminecraft:blast_furnace_blasting_soul_2",
+      "essenceofminecraft:blast_furnace_blasting_soul_3",
+      "essenceofminecraft:blast_furnace_blasting_soul_4",
+      "essenceofminecraft:blast_furnace_blasting_soul_5"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_blasting_soul"
+  },
+  "blast_furnace_blasting_superheated": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_blasting_superheated_1",
+      "essenceofminecraft:blast_furnace_blasting_superheated_2",
+      "essenceofminecraft:blast_furnace_blasting_superheated_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_blasting_superheated"
+  },
+  "blast_furnace_bootup": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_bootup"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_bootup"
+  },
+  "blast_furnace_ignition": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_ignition_1",
+      "essenceofminecraft:blast_furnace_ignition_2",
+      "essenceofminecraft:blast_furnace_ignition_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_ignition"
+  },
+  "blast_furnace_start_soul": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_start_soul"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_start_soul"
+  },
+  "blast_furnace_stop": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_stop"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_stop"
+  },
+  "blast_furnace_superheat": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_superheat_1",
+      "essenceofminecraft:blast_furnace_superheat_2",
+      "essenceofminecraft:blast_furnace_superheat_3",
+      "essenceofminecraft:blast_furnace_superheat_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_superheat"
+  },
+  "blast_furnace_superheat_end": {
+    "sounds": [
+      "essenceofminecraft:blast_furnace_superheat_end_1",
+      "essenceofminecraft:blast_furnace_superheat_end_2",
+      "essenceofminecraft:blast_furnace_superheat_end_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.blast_furnace_superheat_end"
+  },
+  "book_close": {
+    "sounds": [
+      "essenceofminecraft:book_close_1",
+      "essenceofminecraft:book_close_2",
+      "essenceofminecraft:book_close_3",
+      "essenceofminecraft:book_close_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.book_close"
+  },
+  "book_open": {
+    "sounds": [
+      "essenceofminecraft:book_open_1",
+      "essenceofminecraft:book_open_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.book_open"
+  },
+  "book_page_flip": {
+    "sounds": [
+      "essenceofminecraft:book_page_flip_1",
+      "essenceofminecraft:book_page_flip_2",
+      "essenceofminecraft:book_page_flip_3",
+      "essenceofminecraft:book_page_flip_4",
+      "essenceofminecraft:book_page_flip_5",
+      "essenceofminecraft:book_page_flip_6",
+      "essenceofminecraft:book_page_flip_7"
+    ],
+    "subtitle": "sounds.essenceofminecraft.book_page_flip"
+  },
+  "canvas_break": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.painting.break"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.canvas_break"
+  },
+  "canvas_place": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.painting.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.canvas_place"
+  },
+  "cask_bubble": {
+    "sounds": [
+      "essenceofminecraft:cask_bubble_1",
+      "essenceofminecraft:cask_bubble_2",
+      "essenceofminecraft:cask_bubble_3",
+      "essenceofminecraft:cask_bubble_4",
+      "essenceofminecraft:cask_bubble_5",
+      "essenceofminecraft:cask_bubble_6",
+      "essenceofminecraft:cask_bubble_7",
+      "essenceofminecraft:cask_bubble_8",
+      "essenceofminecraft:cask_bubble_9",
+      "essenceofminecraft:cask_bubble_10",
+      "essenceofminecraft:cask_bubble_11",
+      "essenceofminecraft:cask_bubble_12",
+      "essenceofminecraft:cask_bubble_13",
+      "essenceofminecraft:cask_bubble_14",
+      "essenceofminecraft:cask_bubble_15",
+      "essenceofminecraft:cask_bubble_16",
+      "essenceofminecraft:cask_bubble_17",
+      "essenceofminecraft:cask_bubble_18",
+      "essenceofminecraft:cask_bubble_19",
+      "essenceofminecraft:cask_bubble_20",
+      "essenceofminecraft:cask_bubble_21",
+      "essenceofminecraft:cask_bubble_22",
+      "essenceofminecraft:cask_bubble_23",
+      "essenceofminecraft:cask_bubble_24"
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_bubble"
+  },
+  "cask_close": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.barrel.close"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_close"
+  },
+  "cask_cork_pop": {
+    "sounds": [
+      "essenceofminecraft:cask_cork_pop_1"
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_cork_pop"
+  },
+  "cask_open": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.barrel.open"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_open"
+  },
+  "cask_pour": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.brewing_stand.brew"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_pour"
+  },
+  "cask_seal": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.honeycomb.wax_on"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.cask_seal"
+  },
+  "chalk_change": {
+    "sounds": [
+      "essenceofminecraft:chalk_change_1",
+      "essenceofminecraft:chalk_change_2",
+      "essenceofminecraft:chalk_change_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.chalk_change"
+  },
+  "chalk_erase": {
+    "sounds": [
+      "essenceofminecraft:chalk_erase_1",
+      "essenceofminecraft:chalk_erase_2",
+      "essenceofminecraft:chalk_erase_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.chalk_erase"
+  },
+  "chalk_glimmer": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.chalk_glimmer"
+  },
+  "chalk_write": {
+    "sounds": [
+      "essenceofminecraft:chalk_write_1",
+      "essenceofminecraft:chalk_write_2",
+      "essenceofminecraft:chalk_write_3",
+      "essenceofminecraft:chalk_write_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.chalk_write"
+  },
+  "copper_component_off": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.copper_bulb.turn_off"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_component_off"
+  },
+  "copper_component_on": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.copper_bulb.turn_on"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_component_on"
+  },
+  "copper_component_switch": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.lever.click"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_component_switch"
+  },
+  "copper_evaluator_hmm": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.trade"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_evaluator_hmm"
+  },
+  "copper_horn_high": {
+    "sounds": [
+      "essenceofminecraft:copper_horn_high"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_horn"
+  },
+  "copper_horn_low": {
+    "sounds": [
+      "essenceofminecraft:copper_horn_low"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_horn"
+  },
+  "copper_horn_mid": {
+    "sounds": [
+      "essenceofminecraft:copper_horn_mid"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_horn"
+  },
+  "copper_pot_boil": {
+    "sounds": [
+      "essenceofminecraft:copper_pot_boiling_1",
+      "essenceofminecraft:copper_pot_boiling_2",
+      "essenceofminecraft:copper_pot_boiling_3",
+      "essenceofminecraft:copper_pot_boiling_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_pot_boil"
+  },
+  "copper_pot_boil_strong": {
+    "sounds": [
+      "essenceofminecraft:copper_pot_boiling_strong_1",
+      "essenceofminecraft:copper_pot_boiling_strong_2",
+      "essenceofminecraft:copper_pot_boiling_strong_3",
+      "essenceofminecraft:copper_pot_boiling_strong_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_pot_boil_strong"
+  },
+  "copper_trumpet": {
+    "sounds": [
+      "note/trumpet"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_trumpet"
+  },
+  "copper_trumpet_exposed": {
+    "sounds": [
+      "note/trumpet_exposed"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_trumpet"
+  },
+  "copper_trumpet_oxidized": {
+    "sounds": [
+      "note/trumpet_oxidized"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_trumpet"
+  },
+  "copper_trumpet_weathered": {
+    "sounds": [
+      "note/trumpet_weathered"
+    ],
+    "subtitle": "sounds.essenceofminecraft.copper_trumpet"
+  },
+  "crook_pull": {
+    "sounds": [
+      "essenceofminecraft:crook_pull_1",
+      "essenceofminecraft:crook_pull_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crook_pull"
+  },
+  "crook_push": {
+    "sounds": [
+      "entity/player/attack/strong1",
+      "entity/player/attack/strong2",
+      "entity/player/attack/strong3",
+      "entity/player/attack/strong4",
+      "entity/player/attack/strong5",
+      "entity/player/attack/strong6"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crook_push"
+  },
+  "crucible_close": {
+    "sounds": [
+      "essenceofminecraft:crucible_close"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crucible_close"
+  },
+  "crucible_open": {
+    "sounds": [
+      "essenceofminecraft:crucible_open_1",
+      "essenceofminecraft:crucible_open_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crucible_open"
+  },
+  "crucible_open_joke": {
+    "sounds": [
+      "essenceofminecraft:crucible_open_joke"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crucible_open_joke"
+  },
+  "crucible_transfer": {
+    "sounds": [
+      "essenceofminecraft:crucible_transfer"
+    ],
+    "subtitle": "sounds.essenceofminecraft.crucible_transfer"
+  },
+  "disc_record": {
+    "sounds": [
+      "essenceofminecraft:disc_record_1",
+      "essenceofminecraft:disc_record_2",
+      "essenceofminecraft:disc_record_3",
+      "essenceofminecraft:disc_record_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.disc_record"
+  },
+  "dodge": {
+    "sounds": [
+      "essenceofminecraft:dodge_1",
+      "essenceofminecraft:dodge_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.dodge"
+  },
+  "door_knock": {
+    "sounds": [
+      "essenceofminecraft:door_knock_1",
+      "essenceofminecraft:door_knock_2",
+      "essenceofminecraft:door_knock_3",
+      "essenceofminecraft:door_knock_4",
+      "essenceofminecraft:door_knock_5",
+      "essenceofminecraft:door_knock_6",
+      "essenceofminecraft:door_knock_7"
+    ],
+    "subtitle": "sounds.essenceofminecraft.door_knock"
+  },
+  "door_knock_angry": {
+    "sounds": [
+      "essenceofminecraft:door_knock_angry_1",
+      "essenceofminecraft:door_knock_angry_2",
+      "essenceofminecraft:door_knock_angry_3",
+      "essenceofminecraft:door_knock_angry_4",
+      "essenceofminecraft:door_knock_angry_5",
+      "essenceofminecraft:door_knock_angry_6"
+    ],
+    "subtitle": "sounds.essenceofminecraft.door_knock_angry"
+  },
+  "dust_spread": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.sand.hit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.dust_spread"
+  },
+  "echo_shard_ping": {
+    "sounds": [
+      "essenceofminecraft:echo_shard_ping"
+    ],
+    "subtitle": "sounds.essenceofminecraft.echo_shard_ping"
+  },
+  "enchantment_discovery": {
+    "sounds": [
+      "essenceofminecraft:enchantment_discovery_1",
+      "essenceofminecraft:enchantment_discovery_2",
+      "essenceofminecraft:enchantment_discovery_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.enchantment_discovery"
+  },
+  "end_lightning_charge": {
+    "sounds": [
+      "essenceofminecraft:runestone_activate_1",
+      "essenceofminecraft:runestone_activate_2",
+      "essenceofminecraft:runestone_activate_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.end_lightning_charge"
+  },
+  "end_lightning_impact": {
+    "sounds": [
+      "essenceofminecraft:end_lightning_impact_1",
+      "essenceofminecraft:end_lightning_impact_2",
+      "essenceofminecraft:end_lightning_impact_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.end_lightning_impact"
+  },
+  "end_lightning_thunder": {
+    "sounds": [
+      "essenceofminecraft:end_lightning_thunder_1",
+      "essenceofminecraft:end_lightning_thunder_2",
+      "essenceofminecraft:end_lightning_thunder_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.end_lightning_thunder"
+  },
+  "end_portal": {
+    "sounds": [
+      "essenceofminecraft:end_portal_1",
+      "essenceofminecraft:end_portal_2",
+      "essenceofminecraft:end_portal_3",
+      "essenceofminecraft:end_portal_4",
+      "essenceofminecraft:end_portal_5"
+    ],
+    "subtitle": "sounds.essenceofminecraft.end_portal"
+  },
+  "endermite_death": {
+    "sounds": [
+      "essenceofminecraft:endermite_death"
+    ],
+    "subtitle": "subtitles.entity.endermite.death"
+  },
+  "endermite_duplicate": {
+    "sounds": [
+      "essenceofminecraft:endermite_duplicate_1",
+      "essenceofminecraft:endermite_duplicate_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.endermite_duplicate"
+  },
+  "endermite_hurt": {
+    "sounds": [
+      "essenceofminecraft:endermite_hurt_1",
+      "essenceofminecraft:endermite_hurt_2",
+      "essenceofminecraft:endermite_hurt_3"
+    ],
+    "subtitle": "subtitles.entity.endermite.hurt"
+  },
+  "endermite_idle": {
+    "sounds": [
+      "essenceofminecraft:endermite_idle_1",
+      "essenceofminecraft:endermite_idle_2",
+      "essenceofminecraft:endermite_idle_3",
+      "essenceofminecraft:endermite_idle_4"
+    ],
+    "subtitle": "subtitles.entity.endermite.ambient"
+  },
+  "filter_close": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.trial_spawner.close_shutter"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.filter_close"
+  },
+  "filter_invert": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.copper_trapdoor.open"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.filter_invert"
+  },
+  "filter_open": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.trial_spawner.open_shutter"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.filter_open"
+  },
+  "firefly_jar_catch": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beehive.enter"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.firefly_jar_catch"
+  },
+  "firefly_jar_close": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beehive.exit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.firefly_jar_close"
+  },
+  "firefly_jar_open": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beehive.exit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.firefly_jar_open"
+  },
+  "firefly_jar_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beehive.enter"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.firefly_jar_release"
+  },
+  "flagstone_carve": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "ui.stonecutter.take_result"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.flagstone_carve"
+  },
+  "fletching_table_use": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.work_fletcher"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.fletching_table_use"
+  },
+  "floorboard_creak": {
+    "sounds": [
+      "essenceofminecraft:floorboard_creak_1",
+      "essenceofminecraft:floorboard_creak_2",
+      "essenceofminecraft:floorboard_creak_3",
+      "essenceofminecraft:floorboard_creak_4",
+      "essenceofminecraft:floorboard_creak_5",
+      "essenceofminecraft:floorboard_creak_6"
+    ],
+    "subtitle": "sounds.essenceofminecraft.floorboard_creak"
+  },
+  "fracture": {
+    "sounds": [
+      "essenceofminecraft:fracture_1",
+      "essenceofminecraft:fracture_2",
+      "essenceofminecraft:fracture_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.fracture"
+  },
+  "fresco_place": {
+    "sounds": [
+      "block/decorated_pot/break1",
+      "block/decorated_pot/break2",
+      "block/decorated_pot/break3",
+      "block/decorated_pot/break4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.fresco_place"
+  },
+  "fresco_rotate": {
+    "sounds": [
+      {
+        "name": "block/decorated_pot/insert_fail1",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert_fail2",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert_fail3",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert_fail4",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert_fail5",
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.fresco_rotate"
+  },
+  "hammerblend_clang": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.iron.place"
+      }
+    ]
+  },
+  "hammerblend_slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.heavy_core.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.hammerblend_slam"
+  },
+  "instrument_switch": {
+    "sounds": [
+      "block/copper_trapdoor/toggle1",
+      "block/copper_trapdoor/toggle2",
+      "block/copper_trapdoor/toggle3",
+      "block/copper_trapdoor/toggle4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.instrument_switch"
+  },
+  "lightning_rod_shatter": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.item.break"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.lightning_rod_shatter"
+  },
+  "moonstone_break": {
+    "sounds": [
+      "essenceofminecraft:moonstone_dig1",
+      "essenceofminecraft:moonstone_dig2",
+      "essenceofminecraft:moonstone_dig3",
+      "essenceofminecraft:moonstone_dig4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "moonstone_fall": {
+    "sounds": [
+      "essenceofminecraft:moonstone_hit1",
+      "essenceofminecraft:moonstone_hit2",
+      "essenceofminecraft:moonstone_hit3",
+      "essenceofminecraft:moonstone_hit4",
+      "essenceofminecraft:moonstone_hit5",
+      "essenceofminecraft:moonstone_hit6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "moonstone_hit": {
+    "sounds": [
+      "essenceofminecraft:moonstone_mining1",
+      "essenceofminecraft:moonstone_mining2",
+      "essenceofminecraft:moonstone_mining3",
+      "essenceofminecraft:moonstone_mining4",
+      "essenceofminecraft:moonstone_mining5",
+      "essenceofminecraft:moonstone_mining6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "moonstone_place": {
+    "sounds": [
+      "essenceofminecraft:moonstone_dig1",
+      "essenceofminecraft:moonstone_dig2",
+      "essenceofminecraft:moonstone_dig3",
+      "essenceofminecraft:moonstone_dig4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "moonstone_step": {
+    "sounds": [
+      "essenceofminecraft:moonstone_hit1",
+      "essenceofminecraft:moonstone_hit2",
+      "essenceofminecraft:moonstone_hit3",
+      "essenceofminecraft:moonstone_hit4",
+      "essenceofminecraft:moonstone_hit5",
+      "essenceofminecraft:moonstone_hit6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "night_essence": {
+    "sounds": [
+      {
+        "name": "essenceofminecraft:night_essence",
+        "stream": true
+      }
+    ]
+  },
+  "nodule_crack_intense": {
+    "sounds": [
+      "essenceofminecraft:nodule_crack_intense"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_crack"
+  },
+  "nodule_crack_normal": {
+    "sounds": [
+      "essenceofminecraft:nodule_crack_normal"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_crack"
+  },
+  "nodule_crack_weak": {
+    "sounds": [
+      "essenceofminecraft:nodule_crack_weak"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_crack"
+  },
+  "nodule_open": {
+    "sounds": [
+      "essenceofminecraft:nodule_open"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_open"
+  },
+  "nodule_upgrade_intense": {
+    "sounds": [
+      "essenceofminecraft:nodule_upgrade_intense"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_upgrade"
+  },
+  "nodule_upgrade_normal": {
+    "sounds": [
+      "essenceofminecraft:nodule_upgrade_normal"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_upgrade"
+  },
+  "nodule_upgrade_weak": {
+    "sounds": [
+      "essenceofminecraft:nodule_upgrade_weak"
+    ],
+    "subtitle": "sounds.essenceofminecraft.nodule_upgrade"
+  },
+  "paint_break": {
+    "sounds": [
+      "block/honeyblock/break1",
+      "block/honeyblock/break2",
+      "block/honeyblock/break3",
+      "block/honeyblock/break4",
+      "block/honeyblock/break5"
+    ],
+    "subtitle": "sounds.essenceofminecraft.paint_break"
+  },
+  "paint_use": {
+    "sounds": [
+      "item/ink_sac/ink_sac1",
+      "item/ink_sac/ink_sac2",
+      "item/ink_sac/ink_sac3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.paint_use"
+  },
+  "powder_keg_empty": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.sand.break"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.powder_keg_empty"
+  },
+  "powder_keg_fill": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.sand.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.powder_keg_fill"
+  },
+  "powder_keg_fizz": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.tnt.primed"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.powder_keg_fizz"
+  },
+  "raiser_add_death": {
+    "sounds": [
+      "essenceofminecraft:raiser_add_death_1",
+      "essenceofminecraft:raiser_add_death_2",
+      "essenceofminecraft:raiser_add_death_3",
+      "essenceofminecraft:raiser_add_death_4",
+      "essenceofminecraft:raiser_add_death_5",
+      "essenceofminecraft:raiser_add_death_6"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_add_death"
+  },
+  "raiser_ambient": {
+    "sounds": [
+      "essenceofminecraft:raiser_ambient_1",
+      "essenceofminecraft:raiser_ambient_2",
+      "essenceofminecraft:raiser_ambient_3",
+      "essenceofminecraft:raiser_ambient_4",
+      "essenceofminecraft:raiser_ambient_5",
+      "essenceofminecraft:raiser_ambient_6",
+      "essenceofminecraft:raiser_ambient_7"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_ambient"
+  },
+  "raiser_convert": {
+    "sounds": [
+      "essenceofminecraft:raiser_convert"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_convert"
+  },
+  "raiser_death": {
+    "sounds": [
+      "essenceofminecraft:raiser_death"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_death"
+  },
+  "raiser_hurt": {
+    "sounds": [
+      "essenceofminecraft:raiser_hurt_1",
+      "essenceofminecraft:raiser_hurt_2",
+      "essenceofminecraft:raiser_hurt_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_hurt"
+  },
+  "raiser_remove_death": {
+    "sounds": [
+      "essenceofminecraft:raiser_remove_death_1",
+      "essenceofminecraft:raiser_remove_death_2",
+      "essenceofminecraft:raiser_remove_death_3",
+      "essenceofminecraft:raiser_remove_death_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_remove_death"
+  },
+  "raiser_revive": {
+    "sounds": [
+      "essenceofminecraft:raiser_revive_1",
+      "essenceofminecraft:raiser_revive_2",
+      "essenceofminecraft:raiser_revive_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_revive"
+  },
+  "raiser_revive_charge": {
+    "sounds": [
+      "essenceofminecraft:raiser_revive_charge_1",
+      "essenceofminecraft:raiser_revive_charge_2",
+      "essenceofminecraft:raiser_revive_charge_3",
+      "essenceofminecraft:raiser_revive_charge_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_revive_charge"
+  },
+  "raiser_step": {
+    "sounds": [
+      "essenceofminecraft:raiser_step_1",
+      "essenceofminecraft:raiser_step_2",
+      "essenceofminecraft:raiser_step_3"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "raiser_throb": {
+    "sounds": [
+      "essenceofminecraft:raiser_throb_1",
+      "essenceofminecraft:raiser_throb_2",
+      "essenceofminecraft:raiser_throb_3",
+      "essenceofminecraft:raiser_throb_4",
+      "essenceofminecraft:raiser_throb_5",
+      "essenceofminecraft:raiser_throb_6",
+      "essenceofminecraft:raiser_throb_7",
+      "essenceofminecraft:raiser_throb_8"
+    ],
+    "subtitle": "sounds.essenceofminecraft.raiser_throb"
+  },
+  "recording_jukebox_insert": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.lever.click"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.recording_jukebox_insert"
+  },
+  "rescuer_rescue": {
+    "sounds": [
+      "essenceofminecraft:rescuer_rescue_1",
+      "essenceofminecraft:rescuer_rescue_2",
+      "essenceofminecraft:rescuer_rescue_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.rescuer_rescue"
+  },
+  "rescuer_set": {
+    "sounds": [
+      "essenceofminecraft:rescuer_set_1",
+      "essenceofminecraft:rescuer_set_2",
+      "essenceofminecraft:rescuer_set_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.rescuer_set"
+  },
+  "revenant_form": {
+    "sounds": [
+      "essenceofminecraft:revenant_1",
+      "essenceofminecraft:revenant_2",
+      "essenceofminecraft:revenant_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.revenant_form"
+  },
+  "runestone_activate": {
+    "sounds": [
+      "essenceofminecraft:runestone_activate_1",
+      "essenceofminecraft:runestone_activate_2",
+      "essenceofminecraft:runestone_activate_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.runestone_activate"
+  },
+  "runestone_change": {
+    "sounds": [
+      "essenceofminecraft:runestone_change_1",
+      "essenceofminecraft:runestone_change_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.runestone_change"
+  },
+  "runestone_deactivate": {
+    "sounds": [
+      "essenceofminecraft:runestone_deactivate_1",
+      "essenceofminecraft:runestone_deactivate_2",
+      "essenceofminecraft:runestone_deactivate_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.runestone_deactivate"
+  },
+  "runestone_teleport": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.enderman.teleport"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.runestone_teleport"
+  },
+  "sawdust_ignite": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.sawdust_ignite"
+  },
+  "shatterplate_smash": {
+    "sounds": [
+      "essenceofminecraft:shatterplate_smash_1"
+    ],
+    "subtitle": "sounds.essenceofminecraft.shatterplate_smash"
+  },
+  "shield_rebound": {
+    "sounds": [
+      "essenceofminecraft:rebound_1",
+      "essenceofminecraft:rebound_2",
+      "essenceofminecraft:rebound_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.shield_rebound"
+  },
+  "sifter_complete": {
+    "sounds": [
+      "essenceofminecraft:sifter_complete"
+    ],
+    "subtitle": "sounds.essenceofminecraft.sifter_complete"
+  },
+  "sifter_fail": {
+    "sounds": [
+      "essenceofminecraft:sifter_fail_1",
+      "essenceofminecraft:sifter_fail_2"
+    ],
+    "subtitle": "sounds.essenceofminecraft.sifter_fail"
+  },
+  "sifter_gravel": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.suspicious_gravel.place"
+      }
+    ]
+  },
+  "sifter_success": {
+    "sounds": [
+      "essenceofminecraft:sifter_success"
+    ],
+    "subtitle": "sounds.essenceofminecraft.sifter_success"
+  },
+  "snault_close": {
+    "sounds": [
+      "block/bamboo_wood_trapdoor/toggle1",
+      "block/bamboo_wood_trapdoor/toggle2",
+      "block/bamboo_wood_trapdoor/toggle3",
+      "block/bamboo_wood_trapdoor/toggle4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.snault_close"
+  },
+  "snault_insert": {
+    "sounds": [
+      {
+        "name": "block/decorated_pot/insert1",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert2",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert3",
+        "volume": 0.9
+      },
+      {
+        "name": "block/decorated_pot/insert4",
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.snault_insert"
+  },
+  "snault_open": {
+    "sounds": [
+      "block/bamboo_wood_trapdoor/toggle1",
+      "block/bamboo_wood_trapdoor/toggle2",
+      "block/bamboo_wood_trapdoor/toggle3",
+      "block/bamboo_wood_trapdoor/toggle4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.snault_open"
+  },
+  "snault_pick_up": {
+    "sounds": [
+      "random/pop"
+    ],
+    "subtitle": "sounds.essenceofminecraft.snault_pick_up"
+  },
+  "snault_shatter": {
+    "sounds": [
+      "block/decorated_pot/shatter1",
+      "block/decorated_pot/shatter2",
+      "block/decorated_pot/shatter3",
+      "block/decorated_pot/shatter4",
+      "block/decorated_pot/shatter5"
+    ],
+    "subtitle": "sounds.essenceofminecraft.snault_shatter"
+  },
+  "soul_powder_spread": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.soul_soil.hit"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.dust_spread"
+  },
+  "soulstone_crumble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.soul_soil.place"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.soulstone_crumble"
+  },
+  "spiky_prick": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.puffer_fish.sting"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.spiky_prick"
+  },
+  "tinctoria_harvest": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.sweet_berry_bush.pick_berries"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.tinctoria_harvest"
+  },
+  "tranquilglass_hum": {
+    "sounds": [
+      "essenceofminecraft:tranquilglass_hum"
+    ],
+    "subtitle": "sounds.essenceofminecraft.tranquilglass_hum"
+  },
+  "undeath": {
+    "sounds": [
+      "mob/zombie/infect"
+    ],
+    "subtitle": "sounds.essenceofminecraft.undeath"
+  },
+  "vault_1": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.spear.lunge_1"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.vault_1"
+  },
+  "vault_2": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.spear.lunge_2"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.vault_1"
+  },
+  "vault_3": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.spear.lunge_3"
+      }
+    ],
+    "subtitle": "sounds.essenceofminecraft.vault_1"
+  },
+  "void_glass_break": {
+    "sounds": [
+      "essenceofminecraft:void_glass_dig1",
+      "essenceofminecraft:void_glass_dig2",
+      "essenceofminecraft:void_glass_dig3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "void_glass_charge": {
+    "sounds": [
+      "essenceofminecraft:void_glass_charge_1",
+      "essenceofminecraft:void_glass_charge_2",
+      "essenceofminecraft:void_glass_charge_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.void_glass_charge"
+  },
+  "void_glass_decay": {
+    "sounds": [
+      "essenceofminecraft:void_glass_decay"
+    ],
+    "subtitle": "sounds.essenceofminecraft.void_glass_decay"
+  },
+  "void_glass_hum": {
+    "sounds": [
+      "essenceofminecraft:tranquilglass_hum"
+    ],
+    "subtitle": "sounds.essenceofminecraft.void_glass_hum"
+  },
+  "void_glass_sense": {
+    "sounds": [
+      "essenceofminecraft:void_glass_charge_1",
+      "essenceofminecraft:void_glass_charge_2",
+      "essenceofminecraft:void_glass_charge_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.void_glass_sense"
+  },
+  "window_tap": {
+    "sounds": [
+      "essenceofminecraft:window_tap_1",
+      "essenceofminecraft:window_tap_2",
+      "essenceofminecraft:window_tap_3",
+      "essenceofminecraft:window_tap_4",
+      "essenceofminecraft:window_tap_5",
+      "essenceofminecraft:window_tap_6",
+      "essenceofminecraft:window_tap_7",
+      "essenceofminecraft:window_tap_8",
+      "essenceofminecraft:window_tap_9",
+      "essenceofminecraft:window_tap_10",
+      "essenceofminecraft:window_tap_11",
+      "essenceofminecraft:window_tap_12",
+      "essenceofminecraft:window_tap_13"
+    ],
+    "subtitle": "sounds.essenceofminecraft.window_tap"
+  },
+  "wrench": {
+    "sounds": [
+      "essenceofminecraft:wrench_1",
+      "essenceofminecraft:wrench_2",
+      "essenceofminecraft:wrench_3"
+    ],
+    "subtitle": "sounds.essenceofminecraft.wrench"
+  },
+  "wrench_switch": {
+    "sounds": [
+      "essenceofminecraft:wrench_switch"
+    ],
+    "subtitle": "sounds.essenceofminecraft.wrench_switch"
+  },
+  "zapped_spike_hit": {
+    "sounds": [
+      "essenceofminecraft:zapped_spike_hit_1",
+      "essenceofminecraft:zapped_spike_hit_2",
+      "essenceofminecraft:zapped_spike_hit_3",
+      "essenceofminecraft:zapped_spike_hit_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.zapped_spike_hit"
+  },
+  "zapped_spike_shatter": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.copper_grate.break"
+      }
+    ]
+  },
+  "zapped_spike_throw": {
+    "sounds": [
+      "essenceofminecraft:zapped_spike_throw_1",
+      "essenceofminecraft:zapped_spike_throw_2",
+      "essenceofminecraft:zapped_spike_throw_3",
+      "essenceofminecraft:zapped_spike_throw_4"
+    ],
+    "subtitle": "sounds.essenceofminecraft.zapped_spike_throw"
+  }
+}

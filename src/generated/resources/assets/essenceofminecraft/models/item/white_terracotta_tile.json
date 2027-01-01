@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/white_terracotta_tile"
+  }
+}

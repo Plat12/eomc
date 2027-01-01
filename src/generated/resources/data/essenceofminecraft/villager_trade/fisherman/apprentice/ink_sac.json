@@ -1,0 +1,18 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 6,
+    "id": "minecraft:ink_sac"
+  },
+  "max_uses": 16,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 16,
+      "min": 8
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

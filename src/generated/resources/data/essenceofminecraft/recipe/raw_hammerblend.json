@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:raw_hammerblend",
+  "ingredients": [
+    "minecraft:coal",
+    "minecraft:coal",
+    "minecraft:coal",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/iron",
+    "#c:raw_materials/iron",
+    "#c:raw_materials/iron"
+  ],
+  "result": {
+    "id": "essenceofminecraft:raw_hammerblend"
+  }
+}

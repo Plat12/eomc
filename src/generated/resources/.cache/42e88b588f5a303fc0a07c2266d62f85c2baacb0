@@ -1,0 +1,6 @@
+// 26.4.1	2026-12-31T14:57:10.191179	essenceofminecraft-global/Tags for minecraft:damage_type
+10324698ef50d9ab1c367abd0d46152a26bf5ed5 data/essenceofminecraft/tags/damage_type/is_magic.json
+06b9cc69f65433b3557a871fdb7539bff344c49e data/minecraft/tags/damage_type/bypasses_shield.json
+46c793708ed6627ddbc889efcb3e90104702dcc6 data/minecraft/tags/damage_type/no_knockback.json
+06b9cc69f65433b3557a871fdb7539bff344c49e data/minecraft/tags/damage_type/panic_environmental_causes.json
+06b9cc69f65433b3557a871fdb7539bff344c49e data/neoforge/tags/damage_type/is_environment.json

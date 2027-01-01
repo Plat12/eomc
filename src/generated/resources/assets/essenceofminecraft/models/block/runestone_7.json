@@ -1,0 +1,7 @@
+{
+  "parent": "essenceofminecraft:block/runestone",
+  "textures": {
+    "front": "essenceofminecraft:block/runestone_front_7",
+    "particle": "essenceofminecraft:block/runestone_front_7"
+  }
+}

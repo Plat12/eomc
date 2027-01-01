@@ -1,0 +1,33 @@
+{
+  "parent": "essenceofminecraft:record_disc",
+  "criteria": {
+    "manual_0": {
+      "conditions": "remix_disc",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.remix_disc.description"
+    },
+    "hidden": true,
+    "icon": {
+      "components": {
+        "essenceofminecraft:note_block_song": {
+          "composer": "ey boys! This one's readin' the advancement JSON! Sic' em!",
+          "notes_by_tick": []
+        }
+      },
+      "id": "essenceofminecraft:engravable_disc"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.remix_disc"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

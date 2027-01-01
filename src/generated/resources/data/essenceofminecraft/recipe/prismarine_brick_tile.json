@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:prismarine_brick_tile",
+  "ingredients": [
+    "minecraft:prismarine_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:prismarine_brick_tile"
+  }
+}

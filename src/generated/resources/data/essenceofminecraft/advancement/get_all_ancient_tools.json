@@ -1,0 +1,99 @@
+{
+  "parent": "essenceofminecraft:get_ancient_tool",
+  "criteria": {
+    "ancient_axehoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_axehoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_axepickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_axepickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_pickaxehoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_pickaxehoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_pickaxeshovel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_pickaxeshovel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_shovelaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_shovelaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_shovelhoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_shovelhoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_all_ancient_tools.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:ancient_axepickaxe"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_all_ancient_tools"
+    }
+  },
+  "requirements": [
+    [
+      "ancient_pickaxehoe"
+    ],
+    [
+      "ancient_axepickaxe"
+    ],
+    [
+      "ancient_axehoe"
+    ],
+    [
+      "ancient_shovelaxe"
+    ],
+    [
+      "ancient_shovelhoe"
+    ],
+    [
+      "ancient_pickaxeshovel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,24 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:potion",
+        "minecraft:splash_potion"
+      ]
+    },
+    {
+      "type": "essenceofminecraft:set_potion_contents"
+    }
+  ],
+  "gives": {
+    "id": "minecraft:potion"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 8,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

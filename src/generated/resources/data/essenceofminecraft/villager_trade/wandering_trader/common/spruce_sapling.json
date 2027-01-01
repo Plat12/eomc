@@ -1,0 +1,64 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:spruce_sapling"
+  },
+  "max_uses": 12,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "type": "neoforge:or",
+              "values": [
+                "#c:primary_wood_type/spruce"
+              ]
+            },
+            {
+              "type": "neoforge:or",
+              "values": [
+                "#c:is_tree/coniferous"
+              ]
+            },
+            {
+              "type": "neoforge:or",
+              "values": [
+                "#c:is_taiga"
+              ]
+            },
+            {
+              "type": "neoforge:or",
+              "values": [
+                "#minecraft:is_taiga"
+              ]
+            },
+            {
+              "type": "neoforge:or",
+              "values": [
+                [
+                  "minecraft:grove",
+                  "minecraft:old_growth_pine_taiga",
+                  "minecraft:old_growth_spruce_taiga",
+                  "minecraft:snowy_plains",
+                  "minecraft:snowy_taiga",
+                  "minecraft:taiga",
+                  "minecraft:windswept_forest",
+                  "minecraft:windswept_hills"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

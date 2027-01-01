@@ -1,0 +1,30 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:blue_dye",
+        "minecraft:magenta_dye",
+        "minecraft:cyan_dye",
+        "minecraft:light_blue_dye",
+        "minecraft:purple_dye",
+        "minecraft:pink_dye"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 6
+    }
+  ],
+  "gives": {
+    "id": "minecraft:blue_dye"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

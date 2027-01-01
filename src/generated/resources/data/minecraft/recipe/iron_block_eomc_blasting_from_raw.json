@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 1350,
+  "group": "iron_block",
+  "ingredient": "#c:storage_blocks/raw_iron",
+  "result": {
+    "id": "minecraft:iron_block"
+  }
+}

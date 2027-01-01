@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:nether_blast_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:nether_blast_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:obsidian_blast_bricks_single"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:nether_blast_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:obsidian_blast_bricks_single"
+    ]
+  }
+}

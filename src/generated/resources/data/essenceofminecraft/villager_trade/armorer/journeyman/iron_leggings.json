@@ -1,0 +1,23 @@
+{
+  "additional_wants": {
+    "id": "minecraft:iron_leggings"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:trader_enchant_randomly"
+  },
+  "gives": {
+    "id": "minecraft:iron_leggings"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 18,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

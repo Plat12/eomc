@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "criteria": {
+    "manual_0": {
+      "conditions": "dodge_attack",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.dodge_attack.description"
+    },
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.dodge_attack"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "essenceofminecraft:cheese_slice",
+  "ingredients": [
+    "essenceofminecraft:cheese"
+  ],
+  "result": {
+    "count": 9,
+    "id": "essenceofminecraft:cheese_slice"
+  }
+}

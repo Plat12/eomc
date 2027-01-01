@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:grapes": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:grapes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:grapevine"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:grapes"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:grapevine"
+    ]
+  }
+}

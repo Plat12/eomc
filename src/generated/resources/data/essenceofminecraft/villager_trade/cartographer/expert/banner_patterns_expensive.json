@@ -1,0 +1,24 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": [
+      "minecraft:creeper_banner_pattern",
+      "minecraft:skull_banner_pattern",
+      "minecraft:mojang_banner_pattern"
+    ]
+  },
+  "gives": {
+    "id": "minecraft:creeper_banner_pattern"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 32,
+      "min": 24
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

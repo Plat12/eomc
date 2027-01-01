@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": {
+      "translate": "resourcePack.essenceofminecraft.infinite_essence.description"
+    },
+    "min_format": 104,
+    "max_format": 104
+  }
+}

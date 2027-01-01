@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:mushroom",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "mushroom.png",
+    "translate": "painting.minecraft.mushroom.title"
+  },
+  "width": 4
+}

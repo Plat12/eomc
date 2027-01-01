@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:nether/brew_potion",
+  "criteria": {
+    "growing": {
+      "conditions": {
+        "effects": {
+          "essenceofminecraft:growing": {}
+        }
+      },
+      "trigger": "minecraft:effects_changed"
+    },
+    "shrinking": {
+      "conditions": {
+        "effects": {
+          "essenceofminecraft:shrinking": {}
+        }
+      },
+      "trigger": "minecraft:effects_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.shrink_and_grow.description"
+    },
+    "hidden": true,
+    "icon": {
+      "components": {
+        "minecraft:potion_contents": {
+          "custom_color": 10729006
+        }
+      },
+      "id": "minecraft:potion"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.shrink_and_grow"
+    }
+  },
+  "requirements": [
+    [
+      "growing"
+    ],
+    [
+      "shrinking"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

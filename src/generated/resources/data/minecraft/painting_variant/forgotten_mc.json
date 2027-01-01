@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:forgotten_mc",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "forgotten_mc.png",
+    "translate": "painting.minecraft.forgotten_mc.title"
+  },
+  "width": 3
+}

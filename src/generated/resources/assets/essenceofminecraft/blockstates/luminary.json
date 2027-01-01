@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_allays=false": {
+      "model": "essenceofminecraft:block/luminary_off"
+    },
+    "has_allays=true": {
+      "model": "essenceofminecraft:block/luminary"
+    }
+  }
+}

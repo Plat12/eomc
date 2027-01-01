@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:remorse_alt",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "remorse_alt.png",
+    "translate": "painting.minecraft.remorse_alt.title"
+  },
+  "width": 4
+}

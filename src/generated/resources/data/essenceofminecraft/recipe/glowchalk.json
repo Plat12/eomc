@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "essenceofminecraft:glowchalk",
+  "ingredients": [
+    "essenceofminecraft:chalk",
+    "minecraft:glow_ink_sac"
+  ],
+  "result": {
+    "id": "essenceofminecraft:glowchalk"
+  }
+}

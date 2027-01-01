@@ -1,0 +1,15 @@
+{
+  "type": "essenceofminecraft:add_item",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/trial_chambers/reward_rare"
+  },
+  "items_with_chances": [
+    {
+      "chance": 0.001,
+      "item": "essenceofminecraft:arrow_of_plenty",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

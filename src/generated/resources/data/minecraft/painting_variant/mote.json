@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:mote",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "mote.png",
+    "translate": "painting.minecraft.mote.title"
+  },
+  "width": 4
+}

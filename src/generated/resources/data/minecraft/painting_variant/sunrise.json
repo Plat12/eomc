@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:sunrise",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "sunrise.png",
+    "translate": "painting.minecraft.sunrise.title"
+  },
+  "width": 4
+}

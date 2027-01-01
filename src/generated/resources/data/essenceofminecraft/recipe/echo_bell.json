@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:echo_bell",
+  "key": {
+    "/": "minecraft:stick",
+    "I": "#c:ingots/iron",
+    "S": "minecraft:echo_shard"
+  },
+  "pattern": [
+    " IS",
+    " II",
+    "/  "
+  ],
+  "result": {
+    "id": "essenceofminecraft:echo_bell"
+  }
+}

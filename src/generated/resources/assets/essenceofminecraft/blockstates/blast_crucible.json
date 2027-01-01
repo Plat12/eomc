@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "hot=false,open=false": {
+      "model": "essenceofminecraft:block/blast_crucible"
+    },
+    "hot=false,open=true": {
+      "model": "essenceofminecraft:block/blast_crucible_open"
+    },
+    "hot=true,open=false": {
+      "model": "essenceofminecraft:block/blast_crucible_hot"
+    },
+    "hot=true,open=true": {
+      "model": "essenceofminecraft:block/blast_crucible_open_hot"
+    }
+  }
+}

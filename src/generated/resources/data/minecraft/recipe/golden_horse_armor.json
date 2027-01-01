@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "golden_horse_armor",
+  "key": {
+    "L": "minecraft:leather",
+    "g": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "g g",
+    "gLg",
+    "g g"
+  ],
+  "result": {
+    "id": "minecraft:golden_horse_armor"
+  }
+}

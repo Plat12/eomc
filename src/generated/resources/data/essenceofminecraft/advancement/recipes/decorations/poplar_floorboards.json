@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minecraft:poplar_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:poplar_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:poplar_floorboards"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minecraft:poplar_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:poplar_floorboards"
+    ]
+  }
+}

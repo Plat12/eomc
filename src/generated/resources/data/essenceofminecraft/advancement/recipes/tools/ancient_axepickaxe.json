@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:ancient_fragments": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#essenceofminecraft:ancient_fragments"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:ancient_axepickaxe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:ancient_fragments"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:ancient_axepickaxe"
+    ]
+  }
+}

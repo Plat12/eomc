@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:blick",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "blick.png",
+    "translate": "painting.minecraft.blick.title"
+  },
+  "width": 3
+}

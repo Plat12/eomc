@@ -1,0 +1,45 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:allium",
+        "minecraft:azure_bluet",
+        "minecraft:blue_orchid",
+        "minecraft:cornflower",
+        "minecraft:dandelion",
+        "minecraft:closed_eyeblossom",
+        "minecraft:lily_of_the_valley",
+        "minecraft:oxeye_daisy",
+        "minecraft:poppy",
+        "minecraft:orange_tulip",
+        "minecraft:pink_tulip",
+        "minecraft:red_tulip",
+        "minecraft:white_tulip",
+        "minecraft:lilac",
+        "minecraft:peony",
+        "minecraft:rose_bush",
+        "minecraft:sunflower",
+        "minecraft:pink_petals",
+        "minecraft:spore_blossom",
+        "minecraft:wildflowers",
+        "minecraft:cactus_flower",
+        "minecraft:golden_dandelion"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 8
+    }
+  ],
+  "gives": {
+    "id": "minecraft:allium"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

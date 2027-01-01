@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "manual_0": {
+      "conditions": "kill_all_split_endermites",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.kill_all_split_endermites.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:endermite_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.kill_all_split_endermites"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

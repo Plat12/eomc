@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:jeb",
+  "height": 1,
+  "title": {
+    "color": "yellow",
+    "fallback": "jeb.png",
+    "translate": "painting.minecraft.jeb.title"
+  },
+  "width": 1
+}

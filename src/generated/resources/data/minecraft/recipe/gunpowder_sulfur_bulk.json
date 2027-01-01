@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "gunpowder",
+  "ingredients": [
+    "minecraft:charcoal",
+    "minecraft:charcoal",
+    "minecraft:potent_sulfur",
+    "minecraft:potent_sulfur",
+    "essenceofminecraft:salt_dust",
+    "essenceofminecraft:salt_dust"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:gunpowder"
+  }
+}

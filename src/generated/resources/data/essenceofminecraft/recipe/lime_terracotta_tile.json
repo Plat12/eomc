@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:lime_terracotta_tile",
+  "ingredients": [
+    "minecraft:lime_terracotta"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:lime_terracotta_tile"
+  }
+}

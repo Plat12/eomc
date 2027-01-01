@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/play_jukebox_in_meadows",
+  "criteria": {
+    "manual_0": {
+      "conditions": "record_disc",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.record_disc.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:engravable_disc"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.record_disc"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

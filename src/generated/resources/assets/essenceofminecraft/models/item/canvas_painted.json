@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/canvas_painted_overlay",
+    "layer1": "essenceofminecraft:item/canvas_painted"
+  }
+}

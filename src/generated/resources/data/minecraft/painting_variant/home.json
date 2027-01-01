@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:home",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "home.png",
+    "translate": "painting.minecraft.home.title"
+  },
+  "width": 2
+}

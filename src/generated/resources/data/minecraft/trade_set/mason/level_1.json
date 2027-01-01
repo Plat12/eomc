@@ -1,0 +1,9 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/mason/level_1",
+  "trades": [
+    "essenceofminecraft:mason/novice/clay_ball_buy",
+    "essenceofminecraft:mason/novice/stone_buy",
+    "essenceofminecraft:mason/novice/brick_buy"
+  ]
+}

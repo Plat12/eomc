@@ -1,0 +1,24 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "component": "essenceofminecraft:note_block_song",
+    "ignore_default": true,
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/engravable_disc"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/engravable_disc_engraved",
+      "tints": [
+        {
+          "type": "essenceofminecraft:engravable_disc_1"
+        },
+        {
+          "type": "essenceofminecraft:engravable_disc_2"
+        }
+      ]
+    },
+    "property": "minecraft:has_component"
+  }
+}

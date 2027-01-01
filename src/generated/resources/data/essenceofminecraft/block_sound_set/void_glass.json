@@ -1,0 +1,7 @@
+{
+  "break_sound": "essenceofminecraft:void_glass_break",
+  "fall_sound": "essenceofminecraft:moonstone_fall",
+  "hit_sound": "essenceofminecraft:moonstone_hit",
+  "place_sound": "essenceofminecraft:moonstone_place",
+  "step_sound": "essenceofminecraft:moonstone_step"
+}

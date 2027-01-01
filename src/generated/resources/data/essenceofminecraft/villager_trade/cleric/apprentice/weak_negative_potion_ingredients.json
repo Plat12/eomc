@@ -1,0 +1,37 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:breeze_rod",
+        "minecraft:slime_block",
+        "minecraft:spider_eye",
+        "minecraft:golden_dandelion",
+        "minecraft:rotten_flesh"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": {
+        "type": "minecraft:uniform",
+        "max": 4,
+        "min": 1
+      }
+    }
+  ],
+  "gives": {
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 16,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:cheese",
+  "ingredients": [
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice",
+    "essenceofminecraft:cheese_slice"
+  ],
+  "result": {
+    "id": "essenceofminecraft:cheese"
+  }
+}

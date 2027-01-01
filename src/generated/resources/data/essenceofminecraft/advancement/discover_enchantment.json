@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:get_mystic_essence",
+  "criteria": {
+    "manual_0": {
+      "conditions": "discover_enchantment",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.discover_enchantment.description"
+    },
+    "icon": {
+      "id": "minecraft:book"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.discover_enchantment"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

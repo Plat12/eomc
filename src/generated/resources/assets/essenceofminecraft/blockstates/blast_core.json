@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=east,state=active_fire": {
+      "model": "essenceofminecraft:block/blast_core_active",
+      "y": 90
+    },
+    "facing=east,state=cooling": {
+      "model": "essenceofminecraft:block/blast_core_cooling",
+      "y": 90
+    },
+    "facing=east,state=inactive": {
+      "model": "essenceofminecraft:block/blast_core",
+      "y": 90
+    },
+    "facing=north,state=active_fire": {
+      "model": "essenceofminecraft:block/blast_core_active"
+    },
+    "facing=north,state=cooling": {
+      "model": "essenceofminecraft:block/blast_core_cooling"
+    },
+    "facing=north,state=inactive": {
+      "model": "essenceofminecraft:block/blast_core"
+    },
+    "facing=south,state=active_fire": {
+      "model": "essenceofminecraft:block/blast_core_active",
+      "y": 180
+    },
+    "facing=south,state=cooling": {
+      "model": "essenceofminecraft:block/blast_core_cooling",
+      "y": 180
+    },
+    "facing=south,state=inactive": {
+      "model": "essenceofminecraft:block/blast_core",
+      "y": 180
+    },
+    "facing=west,state=active_fire": {
+      "model": "essenceofminecraft:block/blast_core_active",
+      "y": 270
+    },
+    "facing=west,state=cooling": {
+      "model": "essenceofminecraft:block/blast_core_cooling",
+      "y": 270
+    },
+    "facing=west,state=inactive": {
+      "model": "essenceofminecraft:block/blast_core",
+      "y": 270
+    }
+  }
+}

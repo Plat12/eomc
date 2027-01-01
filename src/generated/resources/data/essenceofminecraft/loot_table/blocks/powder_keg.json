@@ -1,0 +1,337 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "essenceofminecraft:powder_keg"
+        }
+      ],
+      "name": "essenceofminecraft:powder_keg_self",
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "0"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 0
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "1"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 1
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "2"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 2
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "3"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 3
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "4"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 4
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "5"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 5
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "6"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 6
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "7"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 7
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "8"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 8
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "9"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 9
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "10"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 10
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "11"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 11
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "12"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 12
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "13"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 13
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "14"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 14
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "15"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 15
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "16"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 16
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "17"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 17
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "18"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 18
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "19"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 19
+          },
+          "name": "minecraft:gunpowder"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:powder_keg",
+            "state": {
+              "gunpowder_amount": "20"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 20
+          },
+          "name": "minecraft:gunpowder"
+        }
+      ],
+      "name": "essenceofminecraft:powder_keg_gunpowder",
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/powder_keg"
+}

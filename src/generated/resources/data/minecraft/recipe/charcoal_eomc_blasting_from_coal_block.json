@@ -1,0 +1,10 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 10800,
+  "group": "charcoal",
+  "ingredient": "minecraft:coal_block",
+  "result": {
+    "count": 18,
+    "id": "minecraft:charcoal"
+  }
+}

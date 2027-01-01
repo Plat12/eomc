@@ -1,0 +1,40 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:white_glazed_terracotta",
+        "minecraft:orange_glazed_terracotta",
+        "minecraft:magenta_glazed_terracotta",
+        "minecraft:light_blue_glazed_terracotta",
+        "minecraft:yellow_glazed_terracotta",
+        "minecraft:lime_glazed_terracotta",
+        "minecraft:pink_glazed_terracotta",
+        "minecraft:gray_glazed_terracotta",
+        "minecraft:light_gray_glazed_terracotta",
+        "minecraft:cyan_glazed_terracotta",
+        "minecraft:purple_glazed_terracotta",
+        "minecraft:blue_glazed_terracotta",
+        "minecraft:brown_glazed_terracotta",
+        "minecraft:green_glazed_terracotta",
+        "minecraft:red_glazed_terracotta",
+        "minecraft:black_glazed_terracotta"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 6
+    }
+  ],
+  "gives": {
+    "id": "minecraft:white_glazed_terracotta"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

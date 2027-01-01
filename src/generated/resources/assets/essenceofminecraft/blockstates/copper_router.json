@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "directional_power=both,facing=east,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both",
+      "y": 270
+    },
+    "directional_power=both,facing=east,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both",
+      "y": 270
+    },
+    "directional_power=both,facing=east,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both_flipped",
+      "y": 270
+    },
+    "directional_power=both,facing=east,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both_flipped",
+      "y": 270
+    },
+    "directional_power=both,facing=north,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both",
+      "y": 180
+    },
+    "directional_power=both,facing=north,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both",
+      "y": 180
+    },
+    "directional_power=both,facing=north,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both_flipped",
+      "y": 180
+    },
+    "directional_power=both,facing=north,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both_flipped",
+      "y": 180
+    },
+    "directional_power=both,facing=south,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both"
+    },
+    "directional_power=both,facing=south,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both"
+    },
+    "directional_power=both,facing=south,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both_flipped"
+    },
+    "directional_power=both,facing=south,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both_flipped"
+    },
+    "directional_power=both,facing=west,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both",
+      "y": 90
+    },
+    "directional_power=both,facing=west,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both",
+      "y": 90
+    },
+    "directional_power=both,facing=west,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_both_flipped",
+      "y": 90
+    },
+    "directional_power=both,facing=west,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_both_flipped",
+      "y": 90
+    },
+    "directional_power=front,facing=east,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front",
+      "y": 270
+    },
+    "directional_power=front,facing=east,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front",
+      "y": 270
+    },
+    "directional_power=front,facing=east,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front_flipped",
+      "y": 270
+    },
+    "directional_power=front,facing=east,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front_flipped",
+      "y": 270
+    },
+    "directional_power=front,facing=north,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front",
+      "y": 180
+    },
+    "directional_power=front,facing=north,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front",
+      "y": 180
+    },
+    "directional_power=front,facing=north,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front_flipped",
+      "y": 180
+    },
+    "directional_power=front,facing=north,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front_flipped",
+      "y": 180
+    },
+    "directional_power=front,facing=south,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front"
+    },
+    "directional_power=front,facing=south,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front"
+    },
+    "directional_power=front,facing=south,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front_flipped"
+    },
+    "directional_power=front,facing=south,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front_flipped"
+    },
+    "directional_power=front,facing=west,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front",
+      "y": 90
+    },
+    "directional_power=front,facing=west,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front",
+      "y": 90
+    },
+    "directional_power=front,facing=west,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_front_flipped",
+      "y": 90
+    },
+    "directional_power=front,facing=west,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_front_flipped",
+      "y": 90
+    },
+    "directional_power=none,facing=east,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved",
+      "y": 270
+    },
+    "directional_power=none,facing=east,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight",
+      "y": 270
+    },
+    "directional_power=none,facing=east,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_flipped",
+      "y": 270
+    },
+    "directional_power=none,facing=east,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_flipped",
+      "y": 270
+    },
+    "directional_power=none,facing=north,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved",
+      "y": 180
+    },
+    "directional_power=none,facing=north,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight",
+      "y": 180
+    },
+    "directional_power=none,facing=north,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_flipped",
+      "y": 180
+    },
+    "directional_power=none,facing=north,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_flipped",
+      "y": 180
+    },
+    "directional_power=none,facing=south,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved"
+    },
+    "directional_power=none,facing=south,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight"
+    },
+    "directional_power=none,facing=south,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_flipped"
+    },
+    "directional_power=none,facing=south,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_flipped"
+    },
+    "directional_power=none,facing=west,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved",
+      "y": 90
+    },
+    "directional_power=none,facing=west,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight",
+      "y": 90
+    },
+    "directional_power=none,facing=west,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_flipped",
+      "y": 90
+    },
+    "directional_power=none,facing=west,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_flipped",
+      "y": 90
+    },
+    "directional_power=side,facing=east,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left",
+      "y": 270
+    },
+    "directional_power=side,facing=east,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left",
+      "y": 270
+    },
+    "directional_power=side,facing=east,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left_flipped",
+      "y": 270
+    },
+    "directional_power=side,facing=east,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left_flipped",
+      "y": 270
+    },
+    "directional_power=side,facing=north,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left",
+      "y": 180
+    },
+    "directional_power=side,facing=north,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left",
+      "y": 180
+    },
+    "directional_power=side,facing=north,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left_flipped",
+      "y": 180
+    },
+    "directional_power=side,facing=north,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left_flipped",
+      "y": 180
+    },
+    "directional_power=side,facing=south,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left"
+    },
+    "directional_power=side,facing=south,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left"
+    },
+    "directional_power=side,facing=south,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left_flipped"
+    },
+    "directional_power=side,facing=south,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left_flipped"
+    },
+    "directional_power=side,facing=west,flipped=false,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left",
+      "y": 90
+    },
+    "directional_power=side,facing=west,flipped=false,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left",
+      "y": 90
+    },
+    "directional_power=side,facing=west,flipped=true,mode=curved": {
+      "model": "essenceofminecraft:block/copper_router_curved_left_flipped",
+      "y": 90
+    },
+    "directional_power=side,facing=west,flipped=true,mode=straight": {
+      "model": "essenceofminecraft:block/copper_router_straight_left_flipped",
+      "y": 90
+    }
+  }
+}

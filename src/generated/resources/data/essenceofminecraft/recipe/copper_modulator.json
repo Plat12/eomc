@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:copper_modulator",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "D": "essenceofminecraft:copper_tube"
+  },
+  "pattern": [
+    "DDD",
+    "CCC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:copper_modulator"
+  }
+}

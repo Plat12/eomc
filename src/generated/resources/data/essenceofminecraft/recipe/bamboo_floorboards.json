@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:bamboo_floorboards",
+  "key": {
+    "#": "minecraft:bamboo_planks"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:bamboo_floorboards"
+  }
+}

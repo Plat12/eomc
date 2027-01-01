@@ -1,0 +1,27 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:pale_oak_sapling"
+  },
+  "max_uses": 12,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:primary_wood_type/pale_oak",
+            "minecraft:pale_garden"
+          ]
+        }
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

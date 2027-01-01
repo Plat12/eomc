@@ -1,0 +1,76 @@
+{
+  "parent": "essenceofminecraft:play_goat_horn",
+  "criteria": {
+    "manual_0": {
+      "conditions": "minecraft:ponder_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_1": {
+      "conditions": "minecraft:sing_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_2": {
+      "conditions": "minecraft:seek_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_3": {
+      "conditions": "minecraft:feel_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_4": {
+      "conditions": "minecraft:admire_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_5": {
+      "conditions": "minecraft:call_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_6": {
+      "conditions": "minecraft:yearn_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_7": {
+      "conditions": "minecraft:dream_goat_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.play_all_goat_horns.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.play_all_goat_horns"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ],
+    [
+      "manual_1"
+    ],
+    [
+      "manual_2"
+    ],
+    [
+      "manual_3"
+    ],
+    [
+      "manual_4"
+    ],
+    [
+      "manual_5"
+    ],
+    [
+      "manual_6"
+    ],
+    [
+      "manual_7"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "essenceofminecraft:soulstone_bricks",
+  "result": {
+    "id": "essenceofminecraft:soulstone_bricks_wall"
+  }
+}

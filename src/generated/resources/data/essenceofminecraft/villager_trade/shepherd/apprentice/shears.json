@@ -1,0 +1,16 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:trader_enchant_randomly"
+  },
+  "gives": {
+    "id": "minecraft:shears"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

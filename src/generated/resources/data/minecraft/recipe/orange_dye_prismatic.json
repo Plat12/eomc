@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "orange_dye",
+  "ingredients": [
+    "essenceofminecraft:tinctoria_bulb_rainbow",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "count": 33,
+    "id": "minecraft:orange_dye"
+  }
+}

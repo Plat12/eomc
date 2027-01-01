@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "essenceofminecraft:powdered_shulker_shell",
+  "ingredients": [
+    "minecraft:shulker_shell"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:powdered_shulker_shell"
+  }
+}

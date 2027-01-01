@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "power=0": {
+      "model": "essenceofminecraft:block/redstone_dimmer"
+    },
+    "power=1": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=10": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=11": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=12": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=13": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=14": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=15": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=2": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=3": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=4": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=5": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=6": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=7": {
+      "model": "essenceofminecraft:block/redstone_dimmer_dim"
+    },
+    "power=8": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    },
+    "power=9": {
+      "model": "essenceofminecraft:block/redstone_dimmer_on"
+    }
+  }
+}

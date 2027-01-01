@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:sulfur_ball",
+  "key": {
+    "P": "minecraft:potent_sulfur",
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    " S ",
+    "SPS",
+    " S "
+  ],
+  "result": {
+    "id": "essenceofminecraft:sulfur_ball"
+  }
+}

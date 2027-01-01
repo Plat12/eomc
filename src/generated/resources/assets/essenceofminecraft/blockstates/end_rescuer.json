@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "charges=0": {
+      "model": "essenceofminecraft:block/end_rescuer_0"
+    },
+    "charges=1": {
+      "model": "essenceofminecraft:block/end_rescuer_1"
+    },
+    "charges=2": {
+      "model": "essenceofminecraft:block/end_rescuer_2"
+    },
+    "charges=3": {
+      "model": "essenceofminecraft:block/end_rescuer_3"
+    },
+    "charges=4": {
+      "model": "essenceofminecraft:block/end_rescuer"
+    }
+  }
+}

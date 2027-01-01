@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:backrooms",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "backrooms.png",
+    "translate": "painting.minecraft.backrooms.title"
+  },
+  "width": 4
+}

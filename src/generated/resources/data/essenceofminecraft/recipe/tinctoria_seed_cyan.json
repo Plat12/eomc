@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:tinctoria_seed_cyan",
+  "key": {
+    "#": "minecraft:cyan_dye",
+    "L": "essenceofminecraft:tinctoria_seed_unprimed"
+  },
+  "pattern": [
+    "###",
+    "#L#",
+    "###"
+  ],
+  "result": {
+    "id": "essenceofminecraft:tinctoria_seed_cyan"
+  }
+}

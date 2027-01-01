@@ -1,0 +1,1200 @@
+{
+  "variants": {
+    "active=false,facing=down,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0",
+      "x": 90
+    },
+    "active=false,facing=down,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1",
+      "x": 90
+    },
+    "active=false,facing=down,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10",
+      "x": 90
+    },
+    "active=false,facing=down,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11",
+      "x": 90
+    },
+    "active=false,facing=down,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12",
+      "x": 90
+    },
+    "active=false,facing=down,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13",
+      "x": 90
+    },
+    "active=false,facing=down,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14",
+      "x": 90
+    },
+    "active=false,facing=down,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15",
+      "x": 90
+    },
+    "active=false,facing=down,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16",
+      "x": 90
+    },
+    "active=false,facing=down,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17",
+      "x": 90
+    },
+    "active=false,facing=down,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18",
+      "x": 90
+    },
+    "active=false,facing=down,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19",
+      "x": 90
+    },
+    "active=false,facing=down,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2",
+      "x": 90
+    },
+    "active=false,facing=down,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20",
+      "x": 90
+    },
+    "active=false,facing=down,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21",
+      "x": 90
+    },
+    "active=false,facing=down,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22",
+      "x": 90
+    },
+    "active=false,facing=down,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23",
+      "x": 90
+    },
+    "active=false,facing=down,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24",
+      "x": 90
+    },
+    "active=false,facing=down,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25",
+      "x": 90
+    },
+    "active=false,facing=down,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3",
+      "x": 90
+    },
+    "active=false,facing=down,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4",
+      "x": 90
+    },
+    "active=false,facing=down,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5",
+      "x": 90
+    },
+    "active=false,facing=down,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6",
+      "x": 90
+    },
+    "active=false,facing=down,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7",
+      "x": 90
+    },
+    "active=false,facing=down,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8",
+      "x": 90
+    },
+    "active=false,facing=down,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9",
+      "x": 90
+    },
+    "active=false,facing=east,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0",
+      "y": 90
+    },
+    "active=false,facing=east,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1",
+      "y": 90
+    },
+    "active=false,facing=east,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10",
+      "y": 90
+    },
+    "active=false,facing=east,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11",
+      "y": 90
+    },
+    "active=false,facing=east,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12",
+      "y": 90
+    },
+    "active=false,facing=east,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13",
+      "y": 90
+    },
+    "active=false,facing=east,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14",
+      "y": 90
+    },
+    "active=false,facing=east,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15",
+      "y": 90
+    },
+    "active=false,facing=east,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16",
+      "y": 90
+    },
+    "active=false,facing=east,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17",
+      "y": 90
+    },
+    "active=false,facing=east,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18",
+      "y": 90
+    },
+    "active=false,facing=east,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19",
+      "y": 90
+    },
+    "active=false,facing=east,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2",
+      "y": 90
+    },
+    "active=false,facing=east,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20",
+      "y": 90
+    },
+    "active=false,facing=east,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21",
+      "y": 90
+    },
+    "active=false,facing=east,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22",
+      "y": 90
+    },
+    "active=false,facing=east,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23",
+      "y": 90
+    },
+    "active=false,facing=east,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24",
+      "y": 90
+    },
+    "active=false,facing=east,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25",
+      "y": 90
+    },
+    "active=false,facing=east,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3",
+      "y": 90
+    },
+    "active=false,facing=east,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4",
+      "y": 90
+    },
+    "active=false,facing=east,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5",
+      "y": 90
+    },
+    "active=false,facing=east,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6",
+      "y": 90
+    },
+    "active=false,facing=east,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7",
+      "y": 90
+    },
+    "active=false,facing=east,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8",
+      "y": 90
+    },
+    "active=false,facing=east,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9",
+      "y": 90
+    },
+    "active=false,facing=north,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0"
+    },
+    "active=false,facing=north,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1"
+    },
+    "active=false,facing=north,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10"
+    },
+    "active=false,facing=north,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11"
+    },
+    "active=false,facing=north,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12"
+    },
+    "active=false,facing=north,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13"
+    },
+    "active=false,facing=north,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14"
+    },
+    "active=false,facing=north,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15"
+    },
+    "active=false,facing=north,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16"
+    },
+    "active=false,facing=north,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17"
+    },
+    "active=false,facing=north,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18"
+    },
+    "active=false,facing=north,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19"
+    },
+    "active=false,facing=north,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2"
+    },
+    "active=false,facing=north,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20"
+    },
+    "active=false,facing=north,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21"
+    },
+    "active=false,facing=north,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22"
+    },
+    "active=false,facing=north,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23"
+    },
+    "active=false,facing=north,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24"
+    },
+    "active=false,facing=north,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25"
+    },
+    "active=false,facing=north,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3"
+    },
+    "active=false,facing=north,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4"
+    },
+    "active=false,facing=north,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5"
+    },
+    "active=false,facing=north,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6"
+    },
+    "active=false,facing=north,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7"
+    },
+    "active=false,facing=north,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8"
+    },
+    "active=false,facing=north,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9"
+    },
+    "active=false,facing=south,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0",
+      "y": 180
+    },
+    "active=false,facing=south,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1",
+      "y": 180
+    },
+    "active=false,facing=south,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10",
+      "y": 180
+    },
+    "active=false,facing=south,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11",
+      "y": 180
+    },
+    "active=false,facing=south,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12",
+      "y": 180
+    },
+    "active=false,facing=south,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13",
+      "y": 180
+    },
+    "active=false,facing=south,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14",
+      "y": 180
+    },
+    "active=false,facing=south,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15",
+      "y": 180
+    },
+    "active=false,facing=south,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16",
+      "y": 180
+    },
+    "active=false,facing=south,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17",
+      "y": 180
+    },
+    "active=false,facing=south,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18",
+      "y": 180
+    },
+    "active=false,facing=south,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19",
+      "y": 180
+    },
+    "active=false,facing=south,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2",
+      "y": 180
+    },
+    "active=false,facing=south,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20",
+      "y": 180
+    },
+    "active=false,facing=south,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21",
+      "y": 180
+    },
+    "active=false,facing=south,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22",
+      "y": 180
+    },
+    "active=false,facing=south,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23",
+      "y": 180
+    },
+    "active=false,facing=south,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24",
+      "y": 180
+    },
+    "active=false,facing=south,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25",
+      "y": 180
+    },
+    "active=false,facing=south,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3",
+      "y": 180
+    },
+    "active=false,facing=south,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4",
+      "y": 180
+    },
+    "active=false,facing=south,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5",
+      "y": 180
+    },
+    "active=false,facing=south,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6",
+      "y": 180
+    },
+    "active=false,facing=south,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7",
+      "y": 180
+    },
+    "active=false,facing=south,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8",
+      "y": 180
+    },
+    "active=false,facing=south,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9",
+      "y": 180
+    },
+    "active=false,facing=up,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0",
+      "x": 270
+    },
+    "active=false,facing=up,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1",
+      "x": 270
+    },
+    "active=false,facing=up,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10",
+      "x": 270
+    },
+    "active=false,facing=up,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11",
+      "x": 270
+    },
+    "active=false,facing=up,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12",
+      "x": 270
+    },
+    "active=false,facing=up,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13",
+      "x": 270
+    },
+    "active=false,facing=up,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14",
+      "x": 270
+    },
+    "active=false,facing=up,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15",
+      "x": 270
+    },
+    "active=false,facing=up,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16",
+      "x": 270
+    },
+    "active=false,facing=up,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17",
+      "x": 270
+    },
+    "active=false,facing=up,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18",
+      "x": 270
+    },
+    "active=false,facing=up,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19",
+      "x": 270
+    },
+    "active=false,facing=up,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2",
+      "x": 270
+    },
+    "active=false,facing=up,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20",
+      "x": 270
+    },
+    "active=false,facing=up,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21",
+      "x": 270
+    },
+    "active=false,facing=up,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22",
+      "x": 270
+    },
+    "active=false,facing=up,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23",
+      "x": 270
+    },
+    "active=false,facing=up,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24",
+      "x": 270
+    },
+    "active=false,facing=up,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25",
+      "x": 270
+    },
+    "active=false,facing=up,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3",
+      "x": 270
+    },
+    "active=false,facing=up,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4",
+      "x": 270
+    },
+    "active=false,facing=up,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5",
+      "x": 270
+    },
+    "active=false,facing=up,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6",
+      "x": 270
+    },
+    "active=false,facing=up,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7",
+      "x": 270
+    },
+    "active=false,facing=up,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8",
+      "x": 270
+    },
+    "active=false,facing=up,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9",
+      "x": 270
+    },
+    "active=false,facing=west,rune=0": {
+      "model": "essenceofminecraft:block/runestone_0",
+      "y": 270
+    },
+    "active=false,facing=west,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1",
+      "y": 270
+    },
+    "active=false,facing=west,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10",
+      "y": 270
+    },
+    "active=false,facing=west,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11",
+      "y": 270
+    },
+    "active=false,facing=west,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12",
+      "y": 270
+    },
+    "active=false,facing=west,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13",
+      "y": 270
+    },
+    "active=false,facing=west,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14",
+      "y": 270
+    },
+    "active=false,facing=west,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15",
+      "y": 270
+    },
+    "active=false,facing=west,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16",
+      "y": 270
+    },
+    "active=false,facing=west,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17",
+      "y": 270
+    },
+    "active=false,facing=west,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18",
+      "y": 270
+    },
+    "active=false,facing=west,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19",
+      "y": 270
+    },
+    "active=false,facing=west,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2",
+      "y": 270
+    },
+    "active=false,facing=west,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20",
+      "y": 270
+    },
+    "active=false,facing=west,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21",
+      "y": 270
+    },
+    "active=false,facing=west,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22",
+      "y": 270
+    },
+    "active=false,facing=west,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23",
+      "y": 270
+    },
+    "active=false,facing=west,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24",
+      "y": 270
+    },
+    "active=false,facing=west,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25",
+      "y": 270
+    },
+    "active=false,facing=west,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3",
+      "y": 270
+    },
+    "active=false,facing=west,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4",
+      "y": 270
+    },
+    "active=false,facing=west,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5",
+      "y": 270
+    },
+    "active=false,facing=west,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6",
+      "y": 270
+    },
+    "active=false,facing=west,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7",
+      "y": 270
+    },
+    "active=false,facing=west,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8",
+      "y": 270
+    },
+    "active=false,facing=west,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9",
+      "y": 270
+    },
+    "active=true,facing=down,rune=0": {
+      "model": "essenceofminecraft:block/runestone",
+      "x": 90
+    },
+    "active=true,facing=down,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on",
+      "x": 90
+    },
+    "active=true,facing=down,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on",
+      "x": 90
+    },
+    "active=true,facing=east,rune=0": {
+      "model": "essenceofminecraft:block/runestone",
+      "y": 90
+    },
+    "active=true,facing=east,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on",
+      "y": 90
+    },
+    "active=true,facing=east,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on",
+      "y": 90
+    },
+    "active=true,facing=north,rune=0": {
+      "model": "essenceofminecraft:block/runestone"
+    },
+    "active=true,facing=north,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on"
+    },
+    "active=true,facing=north,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on"
+    },
+    "active=true,facing=north,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on"
+    },
+    "active=true,facing=north,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on"
+    },
+    "active=true,facing=north,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on"
+    },
+    "active=true,facing=north,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on"
+    },
+    "active=true,facing=north,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on"
+    },
+    "active=true,facing=north,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on"
+    },
+    "active=true,facing=north,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on"
+    },
+    "active=true,facing=north,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on"
+    },
+    "active=true,facing=north,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on"
+    },
+    "active=true,facing=north,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on"
+    },
+    "active=true,facing=north,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on"
+    },
+    "active=true,facing=north,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on"
+    },
+    "active=true,facing=north,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on"
+    },
+    "active=true,facing=north,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on"
+    },
+    "active=true,facing=north,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on"
+    },
+    "active=true,facing=north,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on"
+    },
+    "active=true,facing=north,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on"
+    },
+    "active=true,facing=north,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on"
+    },
+    "active=true,facing=north,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on"
+    },
+    "active=true,facing=north,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on"
+    },
+    "active=true,facing=north,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on"
+    },
+    "active=true,facing=north,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on"
+    },
+    "active=true,facing=north,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on"
+    },
+    "active=true,facing=south,rune=0": {
+      "model": "essenceofminecraft:block/runestone",
+      "y": 180
+    },
+    "active=true,facing=south,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on",
+      "y": 180
+    },
+    "active=true,facing=south,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on",
+      "y": 180
+    },
+    "active=true,facing=up,rune=0": {
+      "model": "essenceofminecraft:block/runestone",
+      "x": 270
+    },
+    "active=true,facing=up,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on",
+      "x": 270
+    },
+    "active=true,facing=up,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on",
+      "x": 270
+    },
+    "active=true,facing=west,rune=0": {
+      "model": "essenceofminecraft:block/runestone",
+      "y": 270
+    },
+    "active=true,facing=west,rune=1": {
+      "model": "essenceofminecraft:block/runestone_1_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=10": {
+      "model": "essenceofminecraft:block/runestone_10_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=11": {
+      "model": "essenceofminecraft:block/runestone_11_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=12": {
+      "model": "essenceofminecraft:block/runestone_12_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=13": {
+      "model": "essenceofminecraft:block/runestone_13_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=14": {
+      "model": "essenceofminecraft:block/runestone_14_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=15": {
+      "model": "essenceofminecraft:block/runestone_15_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=16": {
+      "model": "essenceofminecraft:block/runestone_16_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=17": {
+      "model": "essenceofminecraft:block/runestone_17_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=18": {
+      "model": "essenceofminecraft:block/runestone_18_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=19": {
+      "model": "essenceofminecraft:block/runestone_19_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=2": {
+      "model": "essenceofminecraft:block/runestone_2_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=20": {
+      "model": "essenceofminecraft:block/runestone_20_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=21": {
+      "model": "essenceofminecraft:block/runestone_21_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=22": {
+      "model": "essenceofminecraft:block/runestone_22_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=23": {
+      "model": "essenceofminecraft:block/runestone_23_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=24": {
+      "model": "essenceofminecraft:block/runestone_24_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=25": {
+      "model": "essenceofminecraft:block/runestone_25_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=3": {
+      "model": "essenceofminecraft:block/runestone_3_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=4": {
+      "model": "essenceofminecraft:block/runestone_4_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=5": {
+      "model": "essenceofminecraft:block/runestone_5_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=6": {
+      "model": "essenceofminecraft:block/runestone_6_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=7": {
+      "model": "essenceofminecraft:block/runestone_7_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=8": {
+      "model": "essenceofminecraft:block/runestone_8_on",
+      "y": 270
+    },
+    "active=true,facing=west,rune=9": {
+      "model": "essenceofminecraft:block/runestone_9_on",
+      "y": 270
+    }
+  }
+}

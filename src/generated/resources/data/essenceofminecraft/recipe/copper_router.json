@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:copper_router",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "D": "essenceofminecraft:copper_tube",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "RDR",
+    "CCC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:copper_router"
+  }
+}

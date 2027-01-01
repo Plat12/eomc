@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "shulker_shell",
+  "key": {
+    "#": "minecraft:purpur_block",
+    "T": "minecraft:turtle_helmet"
+  },
+  "pattern": [
+    "###",
+    "#T#",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:shulker_shell"
+  }
+}

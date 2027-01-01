@@ -1,0 +1,35 @@
+{
+  "anvil_cost": 5,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.curse_of_night"
+  },
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "essenceofminecraft:disable_item",
+          "condition": {
+            "essenceofminecraft:in_sunlight": {
+              "inverted": false
+            }
+          }
+        }
+      }
+    ]
+  },
+  "exclusive_set": "essenceofminecraft:curse_of_day",
+  "max_cost": {
+    "base": 68,
+    "per_level_above_first": 38
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 22,
+    "per_level_above_first": 12
+  },
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#minecraft:enchantable/durability",
+  "weight": 1
+}

@@ -1,0 +1,1764 @@
+{
+  "variants": {
+    "facing=down,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 90
+    },
+    "facing=down,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 90
+    },
+    "facing=down,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 90
+    },
+    "facing=down,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 90
+    },
+    "facing=down,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 90
+    },
+    "facing=down,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 90
+    },
+    "facing=down,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 90
+    },
+    "facing=down,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 90
+    },
+    "facing=down,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 90
+    },
+    "facing=down,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 90
+    },
+    "facing=down,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 90
+    },
+    "facing=down,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 90
+    },
+    "facing=down,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 90
+    },
+    "facing=down,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 90
+    },
+    "facing=down,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 90
+    },
+    "facing=down,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 90
+    },
+    "facing=down,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 90,
+      "y": 180
+    },
+    "facing=down,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 90
+    },
+    "facing=east,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 90
+    },
+    "facing=east,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 90
+    },
+    "facing=east,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 90
+    },
+    "facing=east,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 90
+    },
+    "facing=east,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 90
+    },
+    "facing=east,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 90
+    },
+    "facing=east,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 90
+    },
+    "facing=east,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 90
+    },
+    "facing=east,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 90
+    },
+    "facing=east,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 90
+    },
+    "facing=east,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 90
+    },
+    "facing=east,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 90
+    },
+    "facing=east,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 90
+    },
+    "facing=east,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 90
+    },
+    "facing=east,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 90,
+      "z": 270
+    },
+    "facing=east,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 90
+    },
+    "facing=east,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 90,
+      "z": 90
+    },
+    "facing=east,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 90,
+      "z": 180
+    },
+    "facing=east,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 90,
+      "z": 270
+    },
+    "facing=north,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0"
+    },
+    "facing=north,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "z": 90
+    },
+    "facing=north,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "z": 180
+    },
+    "facing=north,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "z": 270
+    },
+    "facing=north,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1"
+    },
+    "facing=north,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "z": 90
+    },
+    "facing=north,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "z": 180
+    },
+    "facing=north,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "z": 270
+    },
+    "facing=north,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10"
+    },
+    "facing=north,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "z": 90
+    },
+    "facing=north,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "z": 180
+    },
+    "facing=north,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "z": 270
+    },
+    "facing=north,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11"
+    },
+    "facing=north,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "z": 90
+    },
+    "facing=north,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "z": 180
+    },
+    "facing=north,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "z": 270
+    },
+    "facing=north,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12"
+    },
+    "facing=north,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "z": 90
+    },
+    "facing=north,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "z": 180
+    },
+    "facing=north,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "z": 270
+    },
+    "facing=north,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13"
+    },
+    "facing=north,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "z": 90
+    },
+    "facing=north,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "z": 180
+    },
+    "facing=north,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "z": 270
+    },
+    "facing=north,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14"
+    },
+    "facing=north,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "z": 90
+    },
+    "facing=north,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "z": 180
+    },
+    "facing=north,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "z": 270
+    },
+    "facing=north,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15"
+    },
+    "facing=north,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "z": 90
+    },
+    "facing=north,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "z": 180
+    },
+    "facing=north,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "z": 270
+    },
+    "facing=north,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2"
+    },
+    "facing=north,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "z": 90
+    },
+    "facing=north,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "z": 180
+    },
+    "facing=north,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "z": 270
+    },
+    "facing=north,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3"
+    },
+    "facing=north,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "z": 90
+    },
+    "facing=north,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "z": 180
+    },
+    "facing=north,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "z": 270
+    },
+    "facing=north,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4"
+    },
+    "facing=north,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "z": 90
+    },
+    "facing=north,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "z": 180
+    },
+    "facing=north,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "z": 270
+    },
+    "facing=north,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5"
+    },
+    "facing=north,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "z": 90
+    },
+    "facing=north,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "z": 180
+    },
+    "facing=north,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "z": 270
+    },
+    "facing=north,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6"
+    },
+    "facing=north,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "z": 90
+    },
+    "facing=north,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "z": 180
+    },
+    "facing=north,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "z": 270
+    },
+    "facing=north,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7"
+    },
+    "facing=north,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "z": 90
+    },
+    "facing=north,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "z": 180
+    },
+    "facing=north,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "z": 270
+    },
+    "facing=north,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8"
+    },
+    "facing=north,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "z": 90
+    },
+    "facing=north,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "z": 180
+    },
+    "facing=north,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "z": 270
+    },
+    "facing=north,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9"
+    },
+    "facing=north,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "z": 90
+    },
+    "facing=north,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "z": 180
+    },
+    "facing=north,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "z": 270
+    },
+    "facing=south,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 180
+    },
+    "facing=south,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 180
+    },
+    "facing=south,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 180
+    },
+    "facing=south,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 180
+    },
+    "facing=south,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 180
+    },
+    "facing=south,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 180
+    },
+    "facing=south,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 180
+    },
+    "facing=south,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 180
+    },
+    "facing=south,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 180
+    },
+    "facing=south,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 180
+    },
+    "facing=south,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 180
+    },
+    "facing=south,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 180
+    },
+    "facing=south,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 180
+    },
+    "facing=south,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 180
+    },
+    "facing=south,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 180
+    },
+    "facing=south,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 180,
+      "z": 270
+    },
+    "facing=south,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 180
+    },
+    "facing=south,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 180,
+      "z": 90
+    },
+    "facing=south,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 180,
+      "z": 180
+    },
+    "facing=south,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 180,
+      "z": 270
+    },
+    "facing=up,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 270
+    },
+    "facing=up,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 270
+    },
+    "facing=up,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 270
+    },
+    "facing=up,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 270
+    },
+    "facing=up,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 270
+    },
+    "facing=up,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 270
+    },
+    "facing=up,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 270
+    },
+    "facing=up,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 270
+    },
+    "facing=up,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 270
+    },
+    "facing=up,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 270
+    },
+    "facing=up,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 270
+    },
+    "facing=up,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 270
+    },
+    "facing=up,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 270
+    },
+    "facing=up,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 270
+    },
+    "facing=up,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 270
+    },
+    "facing=up,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "x": 270,
+      "y": 270
+    },
+    "facing=up,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 270
+    },
+    "facing=up,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 270,
+      "y": 90
+    },
+    "facing=up,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 270,
+      "y": 180
+    },
+    "facing=up,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,piece=0,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 270
+    },
+    "facing=west,piece=0,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=0,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=0,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_0",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=1,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 270
+    },
+    "facing=west,piece=1,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=1,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=1,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_1",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=10,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 270
+    },
+    "facing=west,piece=10,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=10,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=10,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_10",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=11,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 270
+    },
+    "facing=west,piece=11,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=11,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=11,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_11",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=12,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 270
+    },
+    "facing=west,piece=12,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=12,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=12,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_12",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=13,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 270
+    },
+    "facing=west,piece=13,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=13,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=13,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_13",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=14,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 270
+    },
+    "facing=west,piece=14,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=14,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=14,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_14",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=15,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 270
+    },
+    "facing=west,piece=15,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=15,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=15,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_15",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=2,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 270
+    },
+    "facing=west,piece=2,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=2,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=2,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_2",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=3,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 270
+    },
+    "facing=west,piece=3,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=3,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=3,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_3",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=4,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 270
+    },
+    "facing=west,piece=4,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=4,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=4,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_4",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=5,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 270
+    },
+    "facing=west,piece=5,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=5,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=5,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_5",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=6,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 270
+    },
+    "facing=west,piece=6,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=6,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=6,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_6",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=7,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 270
+    },
+    "facing=west,piece=7,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=7,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=7,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_7",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=8,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 270
+    },
+    "facing=west,piece=8,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=8,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=8,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_8",
+      "y": 270,
+      "z": 270
+    },
+    "facing=west,piece=9,rotation=0": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 270
+    },
+    "facing=west,piece=9,rotation=1": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 270,
+      "z": 90
+    },
+    "facing=west,piece=9,rotation=2": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 270,
+      "z": 180
+    },
+    "facing=west,piece=9,rotation=3": {
+      "model": "essenceofminecraft:block/creaking_fresco_9",
+      "y": 270,
+      "z": 270
+    }
+  }
+}

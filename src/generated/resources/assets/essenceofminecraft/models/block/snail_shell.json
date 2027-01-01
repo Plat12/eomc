@@ -1,0 +1,12 @@
+{
+  "parent": "essenceofminecraft:block/cube_mirrored_west",
+  "textures": {
+    "down": "essenceofminecraft:block/snail_shell_bottom",
+    "east": "essenceofminecraft:block/snail_shell_side",
+    "north": "essenceofminecraft:block/snail_shell_front",
+    "particle": "essenceofminecraft:block/snail_shell_side",
+    "south": "essenceofminecraft:block/snail_shell_back",
+    "up": "essenceofminecraft:block/snail_shell_top",
+    "west": "essenceofminecraft:block/snail_shell_side"
+  }
+}

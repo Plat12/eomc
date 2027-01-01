@@ -1,0 +1,19 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": [
+      "minecraft:azalea",
+      "minecraft:flowering_azalea"
+    ]
+  },
+  "gives": {
+    "id": "minecraft:azalea"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

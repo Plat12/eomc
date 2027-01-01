@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:end/dragon_egg",
+  "criteria": {
+    "tranquilglass": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tranquilglass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_tranquilglass.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:tranquilglass"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_tranquilglass"
+    }
+  },
+  "requirements": [
+    [
+      "tranquilglass"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,195 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "0"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_0"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "1"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_1"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "2"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_2"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "3"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_3"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "4"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_4"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "5"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_5"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "6"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_6"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "7"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_7"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "8"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_8"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "9"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_9"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "10"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_10"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "11"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_11"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "12"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_12"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "13"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_13"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "14"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_14"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:creaking_fresco",
+                "state": {
+                  "piece": "15"
+                }
+              },
+              "name": "essenceofminecraft:creaking_fresco_piece_15"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/creaking_fresco"
+}

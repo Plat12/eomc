@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:snail_shell_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:snail_shell_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:snail_shell"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:snail_shell_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:snail_shell"
+    ]
+  }
+}

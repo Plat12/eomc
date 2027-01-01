@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minecraft:potent_sulfur": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potent_sulfur"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "minecraft:gunpowder_sulfur_bulk_large"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minecraft:potent_sulfur"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:gunpowder_sulfur_bulk_large"
+    ]
+  }
+}

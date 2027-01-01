@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:tuff_tile",
+  "ingredients": [
+    "minecraft:polished_tuff"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:tuff_tile"
+  }
+}

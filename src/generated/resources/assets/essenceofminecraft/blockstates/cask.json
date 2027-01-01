@@ -1,0 +1,169 @@
+{
+  "variants": {
+    "cask_state=filled_0,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 90
+    },
+    "cask_state=filled_0,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_5"
+    },
+    "cask_state=filled_0,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 180
+    },
+    "cask_state=filled_0,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 270
+    },
+    "cask_state=filled_100,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_0",
+      "y": 90
+    },
+    "cask_state=filled_100,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_0"
+    },
+    "cask_state=filled_100,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_0",
+      "y": 180
+    },
+    "cask_state=filled_100,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_0",
+      "y": 270
+    },
+    "cask_state=filled_16,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 90
+    },
+    "cask_state=filled_16,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_5"
+    },
+    "cask_state=filled_16,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 180
+    },
+    "cask_state=filled_16,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_5",
+      "y": 270
+    },
+    "cask_state=filled_33,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_4",
+      "y": 90
+    },
+    "cask_state=filled_33,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_4"
+    },
+    "cask_state=filled_33,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_4",
+      "y": 180
+    },
+    "cask_state=filled_33,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_4",
+      "y": 270
+    },
+    "cask_state=filled_50,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_3",
+      "y": 90
+    },
+    "cask_state=filled_50,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_3"
+    },
+    "cask_state=filled_50,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_3",
+      "y": 180
+    },
+    "cask_state=filled_50,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_3",
+      "y": 270
+    },
+    "cask_state=filled_66,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_2",
+      "y": 90
+    },
+    "cask_state=filled_66,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_2"
+    },
+    "cask_state=filled_66,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_2",
+      "y": 180
+    },
+    "cask_state=filled_66,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_2",
+      "y": 270
+    },
+    "cask_state=filled_80,facing=east": {
+      "model": "essenceofminecraft:block/cask_filled_1",
+      "y": 90
+    },
+    "cask_state=filled_80,facing=north": {
+      "model": "essenceofminecraft:block/cask_filled_1"
+    },
+    "cask_state=filled_80,facing=south": {
+      "model": "essenceofminecraft:block/cask_filled_1",
+      "y": 180
+    },
+    "cask_state=filled_80,facing=west": {
+      "model": "essenceofminecraft:block/cask_filled_1",
+      "y": 270
+    },
+    "cask_state=no_corks,facing=east": {
+      "model": "essenceofminecraft:block/cask_0",
+      "y": 90
+    },
+    "cask_state=no_corks,facing=north": {
+      "model": "essenceofminecraft:block/cask_0"
+    },
+    "cask_state=no_corks,facing=south": {
+      "model": "essenceofminecraft:block/cask_0",
+      "y": 180
+    },
+    "cask_state=no_corks,facing=west": {
+      "model": "essenceofminecraft:block/cask_0",
+      "y": 270
+    },
+    "cask_state=one_cork,facing=east": {
+      "model": "essenceofminecraft:block/cask_1",
+      "y": 90
+    },
+    "cask_state=one_cork,facing=north": {
+      "model": "essenceofminecraft:block/cask_1"
+    },
+    "cask_state=one_cork,facing=south": {
+      "model": "essenceofminecraft:block/cask_1",
+      "y": 180
+    },
+    "cask_state=one_cork,facing=west": {
+      "model": "essenceofminecraft:block/cask_1",
+      "y": 270
+    },
+    "cask_state=three_corks,facing=east": {
+      "model": "essenceofminecraft:block/cask_3",
+      "y": 90
+    },
+    "cask_state=three_corks,facing=north": {
+      "model": "essenceofminecraft:block/cask_3"
+    },
+    "cask_state=three_corks,facing=south": {
+      "model": "essenceofminecraft:block/cask_3",
+      "y": 180
+    },
+    "cask_state=three_corks,facing=west": {
+      "model": "essenceofminecraft:block/cask_3",
+      "y": 270
+    },
+    "cask_state=two_corks,facing=east": {
+      "model": "essenceofminecraft:block/cask_2",
+      "y": 90
+    },
+    "cask_state=two_corks,facing=north": {
+      "model": "essenceofminecraft:block/cask_2"
+    },
+    "cask_state=two_corks,facing=south": {
+      "model": "essenceofminecraft:block/cask_2",
+      "y": 180
+    },
+    "cask_state=two_corks,facing=west": {
+      "model": "essenceofminecraft:block/cask_2",
+      "y": 270
+    }
+  }
+}

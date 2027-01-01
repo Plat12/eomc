@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:night_vision",
+    "minecraft:fire_resistance",
+    "minecraft:water_breathing",
+    "minecraft:invisibility",
+    "minecraft:glowing",
+    "minecraft:blindness",
+    "minecraft:darkness",
+    "minecraft:nausea",
+    "minecraft:slow_falling",
+    "minecraft:wind_charged",
+    "minecraft:infested",
+    "minecraft:weaving",
+    "minecraft:oozing",
+    "essenceofminecraft:inebriated",
+    "essenceofminecraft:undead",
+    "essenceofminecraft:purity",
+    "essenceofminecraft:corruption"
+  ]
+}

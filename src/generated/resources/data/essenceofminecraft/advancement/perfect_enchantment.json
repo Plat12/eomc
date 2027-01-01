@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:get_hammerblend",
+  "criteria": {
+    "manual_0": {
+      "conditions": "perfect_enchantment",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.perfect_enchantment.description"
+    },
+    "icon": {
+      "id": "minecraft:anvil"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.perfect_enchantment"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,520 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center"
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "north",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center",
+        "y": 90
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "east",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center",
+        "y": 180
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "south",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center",
+        "y": 270
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "west",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_on"
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "north",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_on",
+        "y": 90
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "east",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_on",
+        "y": 180
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "south",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_on",
+        "y": 270
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "west",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight"
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "north",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight",
+        "y": 90
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "east",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight",
+        "y": 180
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "south",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight",
+        "y": 270
+      },
+      "when": {
+        "center_power": "false",
+        "facing": "west",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight_on"
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "north",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight_on",
+        "y": 90
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "east",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight_on",
+        "y": 180
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "south",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_center_straight_on",
+        "y": 270
+      },
+      "when": {
+        "center_power": "true",
+        "facing": "west",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left"
+      },
+      "when": {
+        "facing": "north",
+        "left_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_on"
+      },
+      "when": {
+        "facing": "north",
+        "left_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight"
+      },
+      "when": {
+        "facing": "north",
+        "left_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight_on"
+      },
+      "when": {
+        "facing": "north",
+        "left_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_left_straight_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right"
+      },
+      "when": {
+        "facing": "north",
+        "right_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "right_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "right_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "right_power": "false",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_on"
+      },
+      "when": {
+        "facing": "north",
+        "right_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "right_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "right_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "right_power": "true",
+        "straight": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight"
+      },
+      "when": {
+        "facing": "north",
+        "right_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "right_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "right_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "right_power": "false",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight_on"
+      },
+      "when": {
+        "facing": "north",
+        "right_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "right_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "right_power": "true",
+        "straight": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/copper_relay_right_straight_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "right_power": "true",
+        "straight": "true"
+      }
+    }
+  ]
+}

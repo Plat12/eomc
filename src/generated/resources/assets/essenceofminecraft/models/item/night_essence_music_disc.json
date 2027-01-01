@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/night_essence_music_disc"
+  }
+}

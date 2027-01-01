@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:cinnabar_brick_tile",
+  "ingredients": [
+    "minecraft:cinnabar_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:cinnabar_brick_tile"
+  }
+}

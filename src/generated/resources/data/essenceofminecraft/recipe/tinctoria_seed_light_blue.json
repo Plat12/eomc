@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:tinctoria_seed_light_blue",
+  "key": {
+    "#": "minecraft:light_blue_dye",
+    "L": "essenceofminecraft:tinctoria_seed_unprimed"
+  },
+  "pattern": [
+    "###",
+    "#L#",
+    "###"
+  ],
+  "result": {
+    "id": "essenceofminecraft:tinctoria_seed_light_blue"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "essenceofminecraft:obsidian_blast_bricks",
+  "result": {
+    "id": "essenceofminecraft:obsidian_blast_brick_wall"
+  }
+}

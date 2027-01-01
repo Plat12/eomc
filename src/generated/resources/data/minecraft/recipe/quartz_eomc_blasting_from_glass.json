@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 1000,
+  "group": "quartz",
+  "ingredient": "#c:glass_blocks/cheap",
+  "result": {
+    "id": "minecraft:quartz"
+  }
+}

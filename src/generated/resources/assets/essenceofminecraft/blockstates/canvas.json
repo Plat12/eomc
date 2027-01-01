@@ -1,0 +1,44 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "type": "essenceofminecraft:canvas"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/canvas"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/canvas",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/canvas",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/canvas",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    }
+  ]
+}

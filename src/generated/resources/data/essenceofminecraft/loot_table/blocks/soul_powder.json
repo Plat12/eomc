@@ -1,0 +1,274 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "1"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 1
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "2"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 2
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "3"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 3
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "4"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 4
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "5"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 5
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "6"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 6
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "7"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 7
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "8"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 8
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "9"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 9
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "10"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 10
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "11"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 11
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "12"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 12
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "13"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 13
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "14"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 14
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "15"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 15
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "16"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 16
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:soul_powder",
+                "state": {
+                  "level": "17"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": 17
+              },
+              "name": "essenceofminecraft:soul_powder_dust"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/soul_powder"
+}

@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "essenceofminecraft:block/shatterplate",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "essenceofminecraft:block/shatterplate",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "essenceofminecraft:block/shatterplate",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "essenceofminecraft:block/shatterplate",
+      "x": 270
+    },
+    "facing=up": {
+      "model": "essenceofminecraft:block/shatterplate"
+    },
+    "facing=west": {
+      "model": "essenceofminecraft:block/shatterplate",
+      "x": 270,
+      "y": 90
+    }
+  }
+}

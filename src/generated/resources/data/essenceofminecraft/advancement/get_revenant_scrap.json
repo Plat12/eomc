@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "criteria": {
+    "revenant_scrap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:revenant_scrap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_revenant_scrap.description"
+    },
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:revenant_scrap"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_revenant_scrap"
+    }
+  },
+  "requirements": [
+    [
+      "revenant_scrap"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

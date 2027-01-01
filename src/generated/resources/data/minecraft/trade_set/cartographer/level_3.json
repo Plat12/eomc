@@ -1,0 +1,9 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/cartographer/level_3",
+  "trades": [
+    "essenceofminecraft:cartographer/journeyman/chalk",
+    "essenceofminecraft:cartographer/journeyman/calcite",
+    "essenceofminecraft:cartographer/journeyman/glowchalk"
+  ]
+}

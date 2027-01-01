@@ -1,0 +1,11 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/fisherman/level_1",
+  "trades": [
+    "essenceofminecraft:fisherman/novice/salmon",
+    "essenceofminecraft:fisherman/novice/kelp",
+    "essenceofminecraft:fisherman/novice/cod",
+    "essenceofminecraft:fisherman/novice/tropical_fish",
+    "essenceofminecraft:fisherman/novice/pufferfish"
+  ]
+}

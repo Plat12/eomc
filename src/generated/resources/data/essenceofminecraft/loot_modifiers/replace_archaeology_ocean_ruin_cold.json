@@ -1,0 +1,508 @@
+{
+  "type": "essenceofminecraft:replace_loot",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:archaeology/ocean_ruin_cold"
+  },
+  "is_archaeology_table": true,
+  "item_loot_config": [
+    {
+      "chance": 0.133,
+      "item": "essenceofminecraft:ancient_fragment_handle",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.133,
+      "item": "minecraft:emerald",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.133,
+      "item": "minecraft:prismarine_shard",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.133,
+      "item": "essenceofminecraft:ancient_fragment_axe",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.133,
+      "item": "minecraft:blade_pottery_sherd",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "minecraft:coast_armor_trim_smithing_template",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "minecraft:explorer_pottery_sherd",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "minecraft:mourner_pottery_sherd",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "minecraft:plenty_pottery_sherd",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "minecraft:nautilus_shell",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.067,
+      "item": "essenceofminecraft:snail_shell",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_0",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_1",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_2",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_3",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_4",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_5",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_6",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_7",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_8",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_9",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_10",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:warden_fresco_piece_11",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_0",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_1",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_2",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_3",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_4",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_5",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_6",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:sniffer_fresco_piece_7",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_0",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_1",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_2",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_3",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_4",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_5",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_6",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_7",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:portal_fresco_piece_8",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_0",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_1",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_2",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_3",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_4",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_5",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_6",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_7",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_8",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_9",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_10",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_11",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_12",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_13",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_14",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.00595,
+      "item": "essenceofminecraft:creaking_fresco_piece_15",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_blank",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_a",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_b",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_c",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_d",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_e",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_f",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_g",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_h",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_i",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_j",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_k",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_l",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_m",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_n",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_o",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_p",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_q",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_r",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_s",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_t",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_u",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_v",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_w",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_x",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_y",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0049259258,
+      "item": "essenceofminecraft:glyph_sherd_z",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

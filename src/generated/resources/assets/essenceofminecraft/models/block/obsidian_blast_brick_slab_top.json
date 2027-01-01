@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/obsidian_blast_bricks",
+    "side": "essenceofminecraft:block/obsidian_blast_bricks",
+    "top": "essenceofminecraft:block/obsidian_blast_bricks"
+  }
+}

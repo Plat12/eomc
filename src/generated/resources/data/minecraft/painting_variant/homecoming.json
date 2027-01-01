@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:homecoming",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "homecoming.png",
+    "translate": "painting.minecraft.homecoming.title"
+  },
+  "width": 4
+}

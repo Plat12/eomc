@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/packed_ice_brick_tile"
+  }
+}

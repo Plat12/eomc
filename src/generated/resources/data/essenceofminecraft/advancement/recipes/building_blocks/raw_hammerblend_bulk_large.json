@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_c:raw_materials/iron": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:raw_materials/iron"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:raw_hammerblend_bulk_large"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_c:raw_materials/iron"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:raw_hammerblend_bulk_large"
+    ]
+  }
+}

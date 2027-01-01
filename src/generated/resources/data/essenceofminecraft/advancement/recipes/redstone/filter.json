@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:copper_tube": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:copper_tube"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:filter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:copper_tube"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:filter"
+    ]
+  }
+}

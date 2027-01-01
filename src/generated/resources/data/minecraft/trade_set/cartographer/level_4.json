@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/cartographer/level_4",
+  "trades": [
+    "essenceofminecraft:cartographer/expert/banner_patterns_expensive",
+    "essenceofminecraft:cartographer/expert/banner_patterns_cheap"
+  ]
+}

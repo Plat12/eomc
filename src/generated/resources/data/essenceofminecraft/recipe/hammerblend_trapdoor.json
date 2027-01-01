@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:hammerblend_trapdoor",
+  "key": {
+    "F": "essenceofminecraft:hammerblend"
+  },
+  "pattern": [
+    "FF"
+  ],
+  "result": {
+    "count": 2,
+    "id": "essenceofminecraft:hammerblend_trapdoor"
+  }
+}

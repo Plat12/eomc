@@ -1,0 +1,118 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "0"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_0"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "1"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_1"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "2"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_2"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "3"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_3"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "4"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_4"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "5"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_5"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "6"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_6"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "7"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_7"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "essenceofminecraft:portal_fresco",
+                "state": {
+                  "piece": "8"
+                }
+              },
+              "name": "essenceofminecraft:portal_fresco_piece_8"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/portal_fresco"
+}

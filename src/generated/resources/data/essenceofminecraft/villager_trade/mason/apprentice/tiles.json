@@ -1,0 +1,82 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "essenceofminecraft:tile",
+        "essenceofminecraft:stone_tile",
+        "essenceofminecraft:diorite_tile",
+        "essenceofminecraft:tuff_tile",
+        "essenceofminecraft:andesite_tile",
+        "essenceofminecraft:granite_tile",
+        "essenceofminecraft:deepslate_tile",
+        "essenceofminecraft:quartz_tile",
+        "essenceofminecraft:blackstone_tile",
+        "essenceofminecraft:sandstone_tile",
+        "essenceofminecraft:red_sandstone_tile",
+        "essenceofminecraft:terracotta_tile",
+        "essenceofminecraft:white_terracotta_tile",
+        "essenceofminecraft:light_gray_terracotta_tile",
+        "essenceofminecraft:gray_terracotta_tile",
+        "essenceofminecraft:black_terracotta_tile",
+        "essenceofminecraft:brown_terracotta_tile",
+        "essenceofminecraft:red_terracotta_tile",
+        "essenceofminecraft:orange_terracotta_tile",
+        "essenceofminecraft:yellow_terracotta_tile",
+        "essenceofminecraft:lime_terracotta_tile",
+        "essenceofminecraft:green_terracotta_tile",
+        "essenceofminecraft:cyan_terracotta_tile",
+        "essenceofminecraft:light_blue_terracotta_tile",
+        "essenceofminecraft:blue_terracotta_tile",
+        "essenceofminecraft:purple_terracotta_tile",
+        "essenceofminecraft:magenta_terracotta_tile",
+        "essenceofminecraft:pink_terracotta_tile",
+        "essenceofminecraft:mud_brick_tile",
+        "essenceofminecraft:ancient_brick_tile",
+        "essenceofminecraft:resin_brick_tile",
+        "essenceofminecraft:cinnabar_brick_tile",
+        "essenceofminecraft:sulfur_brick_tile",
+        "essenceofminecraft:packed_ice_brick_tile",
+        "essenceofminecraft:prismarine_brick_tile",
+        "essenceofminecraft:dark_prismarine_tile",
+        "essenceofminecraft:nether_brick_tile",
+        "essenceofminecraft:red_nether_brick_tile",
+        "essenceofminecraft:soulstone_tile",
+        "essenceofminecraft:end_stone_brick_tile",
+        "essenceofminecraft:purpur_tile",
+        "essenceofminecraft:copper_tile",
+        "essenceofminecraft:white_concrete_tile",
+        "essenceofminecraft:light_gray_concrete_tile",
+        "essenceofminecraft:gray_concrete_tile",
+        "essenceofminecraft:black_concrete_tile",
+        "essenceofminecraft:brown_concrete_tile",
+        "essenceofminecraft:red_concrete_tile",
+        "essenceofminecraft:orange_concrete_tile",
+        "essenceofminecraft:yellow_concrete_tile",
+        "essenceofminecraft:lime_concrete_tile",
+        "essenceofminecraft:green_concrete_tile",
+        "essenceofminecraft:cyan_concrete_tile",
+        "essenceofminecraft:light_blue_concrete_tile",
+        "essenceofminecraft:blue_concrete_tile",
+        "essenceofminecraft:purple_concrete_tile",
+        "essenceofminecraft:magenta_concrete_tile",
+        "essenceofminecraft:pink_concrete_tile"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 16
+    }
+  ],
+  "gives": {
+    "id": "essenceofminecraft:tile"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

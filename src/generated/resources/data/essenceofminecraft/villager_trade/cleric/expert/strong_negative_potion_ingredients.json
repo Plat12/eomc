@@ -1,0 +1,37 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "essenceofminecraft:raiser_cortex",
+        "minecraft:stone",
+        "minecraft:cobweb",
+        "minecraft:glow_ink_sac",
+        "minecraft:red_mushroom"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": {
+        "type": "minecraft:uniform",
+        "max": 4,
+        "min": 1
+      }
+    }
+  ],
+  "gives": {
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 32,
+      "min": 24
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

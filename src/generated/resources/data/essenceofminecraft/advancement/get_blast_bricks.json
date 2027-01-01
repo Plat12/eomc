@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:story/form_obsidian",
+  "criteria": {
+    "blast_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:blast_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_blast_bricks.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:blast_bricks"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_blast_bricks"
+    }
+  },
+  "requirements": [
+    [
+      "blast_bricks"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

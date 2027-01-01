@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:evasion",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:fracture",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:homing",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:luck",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:overkill",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:persistence",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:revenant",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:adventure/salvage_sherd",
+  "criteria": {
+    "manual_0": {
+      "conditions": "block.essenceofminecraft.creaking_fresco",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_1": {
+      "conditions": "block.essenceofminecraft.portal_fresco",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_2": {
+      "conditions": "block.essenceofminecraft.sniffer_fresco",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_3": {
+      "conditions": "block.essenceofminecraft.warden_fresco",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.complete_all_frescoes.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "essenceofminecraft:creaking_fresco_piece_5"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.complete_all_frescoes"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ],
+    [
+      "manual_1"
+    ],
+    [
+      "manual_2"
+    ],
+    [
+      "manual_3"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

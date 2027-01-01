@@ -1,0 +1,10 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/weaponsmith/level_3",
+  "trades": [
+    "essenceofminecraft:weaponsmith/journeyman/iron_axe_enchanted",
+    "essenceofminecraft:weaponsmith/journeyman/powder_keg",
+    "essenceofminecraft:weaponsmith/journeyman/iron_sword_enchanted",
+    "essenceofminecraft:weaponsmith/journeyman/iron_spear_enchanted"
+  ]
+}

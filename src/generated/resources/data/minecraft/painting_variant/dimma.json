@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:dimma",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "dimma.png",
+    "translate": "painting.minecraft.dimma.title"
+  },
+  "width": 4
+}

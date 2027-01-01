@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 2700,
+  "group": "magma_block",
+  "ingredient": "minecraft:netherrack",
+  "result": {
+    "id": "minecraft:magma_block"
+  }
+}

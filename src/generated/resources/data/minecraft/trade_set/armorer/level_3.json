@@ -1,0 +1,18 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/armorer/level_3",
+  "trades": [
+    "essenceofminecraft:armorer/journeyman/chainmail_chestplate",
+    "essenceofminecraft:armorer/journeyman/iron_leggings",
+    "essenceofminecraft:armorer/journeyman/golden_helmet",
+    "essenceofminecraft:armorer/journeyman/iron_helmet",
+    "essenceofminecraft:armorer/journeyman/chainmail_leggings",
+    "essenceofminecraft:armorer/journeyman/chainmail_boots",
+    "essenceofminecraft:armorer/journeyman/iron_boots",
+    "essenceofminecraft:armorer/journeyman/golden_chestplate",
+    "essenceofminecraft:armorer/journeyman/golden_boots",
+    "essenceofminecraft:armorer/journeyman/iron_chestplate",
+    "essenceofminecraft:armorer/journeyman/chainmail_helmet",
+    "essenceofminecraft:armorer/journeyman/golden_leggings"
+  ]
+}

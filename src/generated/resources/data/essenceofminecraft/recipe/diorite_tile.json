@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:diorite_tile",
+  "ingredients": [
+    "minecraft:polished_diorite"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:diorite_tile"
+  }
+}

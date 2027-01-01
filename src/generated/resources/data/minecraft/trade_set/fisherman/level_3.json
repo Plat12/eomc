@@ -1,0 +1,11 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/fisherman/level_3",
+  "trades": [
+    "essenceofminecraft:fisherman/journeyman/prismarine",
+    "essenceofminecraft:fisherman/journeyman/dried_kelp_block",
+    "essenceofminecraft:fisherman/journeyman/sea_pickle",
+    "essenceofminecraft:fisherman/journeyman/glow_ink_sac",
+    "essenceofminecraft:fisherman/journeyman/pufferfish"
+  ]
+}

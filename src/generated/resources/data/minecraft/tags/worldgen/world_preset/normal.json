@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:large_biomes",
+    "minecraft:flat",
+    "minecraft:normal",
+    "minecraft:amplified",
+    "minecraft:single_biome_surface"
+  ]
+}

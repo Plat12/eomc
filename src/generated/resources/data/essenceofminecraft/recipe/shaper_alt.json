@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:shaper",
+  "key": {
+    "E": "minecraft:ender_eye",
+    "R": "minecraft:end_rod"
+  },
+  "pattern": [
+    "E  ",
+    " R ",
+    "  R"
+  ],
+  "result": {
+    "id": "essenceofminecraft:shaper"
+  }
+}

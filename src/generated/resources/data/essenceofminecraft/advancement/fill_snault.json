@@ -1,0 +1,27 @@
+{
+  "parent": "essenceofminecraft:get_snail_shell",
+  "criteria": {
+    "manual_0": {
+      "conditions": "fill_snault",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.fill_snault.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "essenceofminecraft:snault"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.fill_snault"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

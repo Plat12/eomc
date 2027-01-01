@@ -1,0 +1,15 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/farmer/level_3",
+  "trades": [
+    "essenceofminecraft:farmer/journeyman/honeycomb_buy",
+    "essenceofminecraft:farmer/journeyman/cookie_sell",
+    "essenceofminecraft:farmer/journeyman/honey_bottle_buy",
+    "essenceofminecraft:farmer/journeyman/honey_bottle_sell",
+    "essenceofminecraft:farmer/journeyman/cake_sell",
+    "essenceofminecraft:farmer/journeyman/beehive",
+    "essenceofminecraft:farmer/journeyman/cask",
+    "essenceofminecraft:farmer/journeyman/cookie_buy",
+    "essenceofminecraft:farmer/journeyman/honeycomb_sell"
+  ]
+}

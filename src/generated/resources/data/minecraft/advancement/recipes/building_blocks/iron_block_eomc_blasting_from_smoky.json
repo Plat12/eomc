@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:smoky_iron_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:smoky_iron_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "minecraft:iron_block_eomc_blasting_from_smoky"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:smoky_iron_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:iron_block_eomc_blasting_from_smoky"
+    ]
+  }
+}

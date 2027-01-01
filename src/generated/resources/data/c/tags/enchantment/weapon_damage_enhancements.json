@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:ballista",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:overkill",
+      "required": false
+    }
+  ]
+}

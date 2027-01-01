@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/powder_keg_bottom",
+    "side": "essenceofminecraft:block/powder_keg_side_3",
+    "top": "essenceofminecraft:block/powder_keg_top"
+  }
+}

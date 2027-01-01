@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:forgotten",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "forgotten.png",
+    "translate": "painting.minecraft.forgotten.title"
+  },
+  "width": 4
+}

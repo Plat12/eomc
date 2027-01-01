@@ -1,0 +1,53 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:brain_coral_block",
+        "minecraft:brain_coral",
+        "minecraft:brain_coral_fan",
+        "minecraft:tube_coral_block",
+        "minecraft:tube_coral",
+        "minecraft:tube_coral_fan",
+        "minecraft:bubble_coral_block",
+        "minecraft:bubble_coral",
+        "minecraft:bubble_coral_fan",
+        "minecraft:fire_coral_block",
+        "minecraft:fire_coral",
+        "minecraft:fire_coral_fan",
+        "minecraft:horn_coral_block",
+        "minecraft:horn_coral",
+        "minecraft:horn_coral_fan"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 8
+    }
+  ],
+  "gives": {
+    "id": "minecraft:brain_coral_block"
+  },
+  "max_uses": 8,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#minecraft:produces_corals_from_bonemeal",
+            "#minecraft:spawns_coral_variant_zombie_nautilus"
+          ]
+        }
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

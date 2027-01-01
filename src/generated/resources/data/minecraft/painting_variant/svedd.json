@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:svedd",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "svedd.png",
+    "translate": "painting.minecraft.svedd.title"
+  },
+  "width": 4
+}

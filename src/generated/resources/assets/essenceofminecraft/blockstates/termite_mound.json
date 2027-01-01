@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "age=0,termites=false": {
+      "model": "essenceofminecraft:block/termite_mound"
+    },
+    "age=0,termites=true": {
+      "model": "essenceofminecraft:block/termite_mound_termites"
+    },
+    "age=1,termites=false": {
+      "model": "essenceofminecraft:block/termite_mound_holes_0"
+    },
+    "age=1,termites=true": {
+      "model": "essenceofminecraft:block/termite_mound_holes_0_termites"
+    },
+    "age=2,termites=false": {
+      "model": "essenceofminecraft:block/termite_mound_holes_1"
+    },
+    "age=2,termites=true": {
+      "model": "essenceofminecraft:block/termite_mound_holes_1_termites"
+    }
+  }
+}

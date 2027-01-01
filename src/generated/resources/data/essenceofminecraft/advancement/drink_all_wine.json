@@ -1,0 +1,84 @@
+{
+  "parent": "essenceofminecraft:drink_enchanted_glimmering_cider",
+  "criteria": {
+    "manual_0": {
+      "conditions": "item.essenceofminecraft.red_wine_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_1": {
+      "conditions": "item.essenceofminecraft.burgundy_wine_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_2": {
+      "conditions": "item.essenceofminecraft.beryl_wine_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_3": {
+      "conditions": "item.essenceofminecraft.glowing_wine_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_4": {
+      "conditions": "item.essenceofminecraft.cider_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_5": {
+      "conditions": "item.essenceofminecraft.wandering_wine_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_6": {
+      "conditions": "item.essenceofminecraft.glimmering_cider_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_7": {
+      "conditions": "item.essenceofminecraft.enchanted_glimmering_cider_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    },
+    "manual_8": {
+      "conditions": "item.essenceofminecraft.mead_bottle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.drink_all_wine.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:glimmering_cider_bottle"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.drink_all_wine"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ],
+    [
+      "manual_1"
+    ],
+    [
+      "manual_2"
+    ],
+    [
+      "manual_3"
+    ],
+    [
+      "manual_4"
+    ],
+    [
+      "manual_5"
+    ],
+    [
+      "manual_6"
+    ],
+    [
+      "manual_7"
+    ],
+    [
+      "manual_8"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

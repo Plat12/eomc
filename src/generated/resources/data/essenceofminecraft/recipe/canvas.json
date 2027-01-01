@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:canvas",
+  "key": {
+    "/": "minecraft:stick",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "///",
+    "/P/",
+    "///"
+  ],
+  "result": {
+    "id": "essenceofminecraft:canvas"
+  }
+}

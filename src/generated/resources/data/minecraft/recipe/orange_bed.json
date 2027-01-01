@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "orange_bed",
+  "key": {
+    "C": "minecraft:clock",
+    "P": "#minecraft:planks",
+    "W": "minecraft:orange_wool"
+  },
+  "pattern": [
+    " C ",
+    "WWW",
+    "PPP"
+  ],
+  "result": {
+    "id": "minecraft:orange_bed"
+  }
+}

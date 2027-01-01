@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:heft",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:rappel",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:reeling",
+      "required": false
+    }
+  ]
+}

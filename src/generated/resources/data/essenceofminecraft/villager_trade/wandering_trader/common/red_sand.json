@@ -1,0 +1,22 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 16,
+    "id": "minecraft:red_sand"
+  },
+  "max_uses": 8,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": "#minecraft:is_badlands"
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

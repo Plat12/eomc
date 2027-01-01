@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/shepherd/level_5",
+  "trades": [
+    "essenceofminecraft:shepherd/master/banner",
+    "essenceofminecraft:shepherd/master/amazing_dye"
+  ]
+}

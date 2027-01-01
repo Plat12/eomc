@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:resin_brick_tile",
+  "ingredients": [
+    "minecraft:resin_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:resin_brick_tile"
+  }
+}

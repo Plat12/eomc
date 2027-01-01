@@ -1,0 +1,452 @@
+{
+  "variants": {
+    "facing=down,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=down,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing",
+      "uvlock": true,
+      "x": 90
+    },
+    "facing=east,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=east,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=north,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0"
+    },
+    "facing=north,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1"
+    },
+    "facing=north,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2"
+    },
+    "facing=north,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3"
+    },
+    "facing=north,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4"
+    },
+    "facing=north,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5"
+    },
+    "facing=north,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6"
+    },
+    "facing=north,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7"
+    },
+    "facing=north,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing"
+    },
+    "facing=north,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing"
+    },
+    "facing=north,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing"
+    },
+    "facing=north,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing"
+    },
+    "facing=north,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing"
+    },
+    "facing=north,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing"
+    },
+    "facing=north,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing"
+    },
+    "facing=north,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing"
+    },
+    "facing=south,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=south,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=up,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=up,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing",
+      "uvlock": true,
+      "x": 270
+    },
+    "facing=west,glowing=false,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=false,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=0": {
+      "model": "essenceofminecraft:block/chalk_rotation_0_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=1": {
+      "model": "essenceofminecraft:block/chalk_rotation_1_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=2": {
+      "model": "essenceofminecraft:block/chalk_rotation_2_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=3": {
+      "model": "essenceofminecraft:block/chalk_rotation_3_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=4": {
+      "model": "essenceofminecraft:block/chalk_rotation_4_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=5": {
+      "model": "essenceofminecraft:block/chalk_rotation_5_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=6": {
+      "model": "essenceofminecraft:block/chalk_rotation_6_glowing",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=west,glowing=true,rotation=7": {
+      "model": "essenceofminecraft:block/chalk_rotation_7_glowing",
+      "uvlock": true,
+      "y": 270
+    }
+  }
+}

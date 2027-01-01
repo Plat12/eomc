@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:see_void_finger",
+  "criteria": {
+    "manual_0": {
+      "conditions": "runic_telepad",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.runic_telepad.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:runestone"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.runic_telepad"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

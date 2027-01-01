@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/librarian/level_3",
+  "trades": [
+    "essenceofminecraft:librarian/journeyman/weak_enchanted_book_a",
+    "essenceofminecraft:librarian/journeyman/weak_enchanted_book_b"
+  ]
+}

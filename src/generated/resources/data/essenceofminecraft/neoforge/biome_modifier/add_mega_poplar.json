@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:dappled_forest",
+  "features": [
+    "essenceofminecraft:mega_red_poplar_placed",
+    "essenceofminecraft:mega_orange_poplar_placed",
+    "essenceofminecraft:mega_yellow_poplar_placed"
+  ],
+  "step": "vegetal_decoration"
+}

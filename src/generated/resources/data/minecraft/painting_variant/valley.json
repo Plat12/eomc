@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:valley",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "valley.png",
+    "translate": "painting.minecraft.valley.title"
+  },
+  "width": 4
+}

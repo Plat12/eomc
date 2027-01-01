@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:acacia_floorboards",
+  "key": {
+    "#": "minecraft:acacia_planks"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:acacia_floorboards"
+  }
+}

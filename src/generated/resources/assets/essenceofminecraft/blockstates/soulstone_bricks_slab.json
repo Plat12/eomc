@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "essenceofminecraft:block/soulstone_bricks_slab"
+    },
+    "type=double": {
+      "model": "essenceofminecraft:block/soulstone_bricks"
+    },
+    "type=top": {
+      "model": "essenceofminecraft:block/soulstone_bricks_slab_top"
+    }
+  }
+}

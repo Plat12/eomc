@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:friend",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "friend.png",
+    "translate": "painting.minecraft.friend.title"
+  },
+  "width": 2
+}

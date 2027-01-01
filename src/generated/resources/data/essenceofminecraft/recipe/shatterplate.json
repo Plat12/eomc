@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:shatterplate",
+  "key": {
+    "C": "minecraft:heavy_core",
+    "H": "essenceofminecraft:hammerblend",
+    "S": "minecraft:smooth_stone"
+  },
+  "pattern": [
+    "HHH",
+    "HCH",
+    "SSS"
+  ],
+  "result": {
+    "count": 2,
+    "id": "essenceofminecraft:shatterplate"
+  }
+}

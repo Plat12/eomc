@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "armor_stand",
+  "key": {
+    "/": "minecraft:stick",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    "/",
+    "/",
+    "S"
+  ],
+  "result": {
+    "components": {
+      "essenceofminecraft:armor_stand_state": {
+        "hasArms": true,
+        "hasBasePlate": true,
+        "isSmall": true,
+        "pose": {}
+      }
+    },
+    "id": "minecraft:armor_stand"
+  }
+}

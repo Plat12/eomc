@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "component": "essenceofminecraft:canvas",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/canvas"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/canvas_painted",
+      "tints": [
+        {
+          "type": "essenceofminecraft:canvas"
+        }
+      ]
+    },
+    "property": "minecraft:has_component"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "group": "essenceofminecraft:blast_brick",
+  "ingredient": "minecraft:smooth_basalt",
+  "result": {
+    "id": "essenceofminecraft:blast_brick"
+  }
+}

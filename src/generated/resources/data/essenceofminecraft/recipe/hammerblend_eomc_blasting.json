@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 900,
+  "group": "essenceofminecraft:hammerblend",
+  "ingredient": "essenceofminecraft:raw_hammerblend",
+  "result": {
+    "id": "essenceofminecraft:hammerblend"
+  }
+}

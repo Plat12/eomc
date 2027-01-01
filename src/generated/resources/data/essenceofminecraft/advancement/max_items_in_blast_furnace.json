@@ -1,0 +1,27 @@
+{
+  "parent": "essenceofminecraft:activate_blast_furnace",
+  "criteria": {
+    "manual_0": {
+      "conditions": "max_items_in_blast_furnace",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.max_items_in_blast_furnace.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "essenceofminecraft:blast_crucible"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.max_items_in_blast_furnace"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

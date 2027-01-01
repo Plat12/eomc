@@ -1,0 +1,18 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "count": 2,
+    "id": "essenceofminecraft:salt_block"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 32,
+      "min": 16
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

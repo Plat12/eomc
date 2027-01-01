@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:salt_dust",
+  "ingredients": [
+    "essenceofminecraft:salt_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "essenceofminecraft:salt_dust"
+  }
+}

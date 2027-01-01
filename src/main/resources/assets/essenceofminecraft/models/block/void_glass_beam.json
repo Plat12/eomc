@@ -1,0 +1,58 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "essenceofminecraft:block/void_glass_beam",
+		"particle": "essenceofminecraft:block/void_glass_beam"
+	},
+	"neoforge_data": {
+		"block_light": 15,
+		"sky_light": 15
+	},
+	"elements": [
+		{
+			"from": [3, 13, -16],
+			"to": [13, 13, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [3, 0, 13, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [3, 16, 13, 0], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [3, 0, 13, 16], "texture": "#0"},
+				"down": {"uv": [3, 16, 13, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3, 3, -16],
+			"to": [3, 13, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [3, 0, 13, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [3, 16, 13, 0], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [3, 0, 13, 16], "texture": "#0"},
+				"down": {"uv": [3, 16, 13, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3, 3, -16],
+			"to": [13, 3, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [3, 0, 13, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [3, 16, 13, 0], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [3, 0, 13, 16], "texture": "#0"},
+				"down": {"uv": [3, 16, 13, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [13, 3, -16],
+			"to": [13, 13, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [3, 0, 13, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [3, 16, 13, 0], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [3, 0, 13, 16], "texture": "#0"},
+				"down": {"uv": [3, 16, 13, 0], "texture": "#0"}
+			}
+		}
+	]
+}

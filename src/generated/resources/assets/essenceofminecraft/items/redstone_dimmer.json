@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "essenceofminecraft:block/redstone_dimmer"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:alt",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "alt.png",
+    "translate": "painting.minecraft.alt.title"
+  },
+  "width": 2
+}

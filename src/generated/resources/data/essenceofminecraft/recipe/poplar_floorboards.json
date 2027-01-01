@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:poplar_floorboards",
+  "key": {
+    "#": "minecraft:poplar_planks"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:poplar_floorboards"
+  }
+}

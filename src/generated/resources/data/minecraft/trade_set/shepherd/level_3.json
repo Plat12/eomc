@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/shepherd/level_3",
+  "trades": [
+    "essenceofminecraft:shepherd/journeyman/boring_dye",
+    "essenceofminecraft:shepherd/journeyman/bed"
+  ]
+}

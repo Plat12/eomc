@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:verge",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "verge.png",
+    "translate": "painting.minecraft.verge.title"
+  },
+  "width": 4
+}

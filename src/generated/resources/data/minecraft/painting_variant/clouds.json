@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:clouds",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "clouds.png",
+    "translate": "painting.minecraft.clouds.title"
+  },
+  "width": 4
+}

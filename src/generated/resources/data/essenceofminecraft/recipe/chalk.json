@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "essenceofminecraft:chalk",
+  "ingredients": [
+    "minecraft:calcite"
+  ],
+  "result": {
+    "id": "essenceofminecraft:chalk"
+  }
+}

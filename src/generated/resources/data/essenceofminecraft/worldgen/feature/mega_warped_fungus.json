@@ -1,0 +1,20 @@
+{
+  "type": "essenceofminecraft:mega_fungus",
+  "cap_count": 3,
+  "cap_height": 3,
+  "cap_radius": 6,
+  "decor": "minecraft:shroomlight",
+  "has_weeping_vines": false,
+  "hat": "minecraft:warped_wart_block",
+  "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 28,
+    "min_inclusive": 18
+  },
+  "side_cap_count": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 2,
+    "min_inclusive": 1
+  },
+  "stem": "minecraft:warped_stem"
+}

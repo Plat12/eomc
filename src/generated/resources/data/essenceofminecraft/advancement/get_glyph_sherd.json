@@ -1,0 +1,318 @@
+{
+  "parent": "minecraft:adventure/salvage_sherd",
+  "criteria": {
+    "glyph_sherd_a": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_a"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_b": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_b"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_blank": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_blank"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_c": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_c"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_d": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_d"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_e": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_e"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_f": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_f"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_g": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_g"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_h": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_h"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_i": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_i"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_j": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_j"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_k": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_k"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_l": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_l"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_m": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_m"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_n": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_n"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_o": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_o"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_p": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_p"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_q": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_q"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_r": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_r"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_s": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_s"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_t": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_t"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_u": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_u"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_v": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_v"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_w": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_w"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_x": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_x"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_y": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_y"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "glyph_sherd_z": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:glyph_sherd_z"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_glyph_sherd.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:glyph_sherd_m"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_glyph_sherd"
+    }
+  },
+  "requirements": [
+    [
+      "glyph_sherd_i",
+      "glyph_sherd_h",
+      "glyph_sherd_k",
+      "glyph_sherd_j",
+      "glyph_sherd_m",
+      "glyph_sherd_l",
+      "glyph_sherd_o",
+      "glyph_sherd_n",
+      "glyph_sherd_a",
+      "glyph_sherd_c",
+      "glyph_sherd_b",
+      "glyph_sherd_e",
+      "glyph_sherd_d",
+      "glyph_sherd_g",
+      "glyph_sherd_f",
+      "glyph_sherd_y",
+      "glyph_sherd_x",
+      "glyph_sherd_z",
+      "glyph_sherd_blank",
+      "glyph_sherd_q",
+      "glyph_sherd_p",
+      "glyph_sherd_s",
+      "glyph_sherd_r",
+      "glyph_sherd_u",
+      "glyph_sherd_t",
+      "glyph_sherd_w",
+      "glyph_sherd_v"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:ursprung",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "ursprung.png",
+    "translate": "painting.minecraft.ursprung.title"
+  },
+  "width": 4
+}

@@ -1,0 +1,62 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_block"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam",
+        "y": 90
+      },
+      "when": {
+        "beam_x": "positive"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam",
+        "y": 270
+      },
+      "when": {
+        "beam_x": "negative"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam",
+        "x": 270
+      },
+      "when": {
+        "beam_y": "positive"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam",
+        "x": 90
+      },
+      "when": {
+        "beam_y": "negative"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam",
+        "y": 180
+      },
+      "when": {
+        "beam_z": "positive"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/void_glass_beam"
+      },
+      "when": {
+        "beam_z": "negative"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.rapidity"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.1,
+          "per_level_above_first": 0.1
+        },
+        "attribute": "minecraft:attack_speed",
+        "id": "essenceofminecraft:rapidity_attack_speed",
+        "operation": "add_multiplied_total"
+      }
+    ]
+  },
+  "exclusive_set": "essenceofminecraft:grasp",
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 18
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 14,
+    "per_level_above_first": 6
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#essenceofminecraft:enchantable_tools_and_weapons",
+  "weight": 7
+}

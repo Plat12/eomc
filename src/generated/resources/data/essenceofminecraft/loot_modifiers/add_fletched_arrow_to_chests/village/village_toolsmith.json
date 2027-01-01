@@ -1,0 +1,10 @@
+{
+  "type": "essenceofminecraft:add_fletched_arrow",
+  "chance": 0.06666666666666667,
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/village/village_toolsmith"
+  },
+  "max_count": 32,
+  "min_count": 1
+}

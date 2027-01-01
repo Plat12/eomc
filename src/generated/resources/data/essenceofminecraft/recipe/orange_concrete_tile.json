@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:orange_concrete_tile",
+  "ingredients": [
+    "minecraft:orange_concrete"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:orange_concrete_tile"
+  }
+}

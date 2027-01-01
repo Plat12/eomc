@@ -1,0 +1,23 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": [
+      "minecraft:chainmail_chestplate",
+      "minecraft:chainmail_leggings"
+    ]
+  },
+  "gives": {
+    "id": "minecraft:chainmail_chestplate"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 24,
+      "min": 16
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

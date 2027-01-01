@@ -1,0 +1,45 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "id": "minecraft:grass_block"
+  },
+  "max_uses": 16,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:or",
+        "values": [
+          {
+            "type": "neoforge:or",
+            "values": [
+              "#minecraft:is_ocean"
+            ]
+          },
+          {
+            "type": "neoforge:or",
+            "values": [
+              "#minecraft:is_deep_ocean"
+            ]
+          },
+          {
+            "type": "neoforge:or",
+            "values": [
+              [
+                "minecraft:desert",
+                "minecraft:badlands",
+                "minecraft:eroded_badlands"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

@@ -1,0 +1,11 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/armorer/level_1",
+  "trades": [
+    "essenceofminecraft:armorer/novice/gold_ingot_buy",
+    "essenceofminecraft:armorer/novice/iron_ingot_buy",
+    "essenceofminecraft:armorer/novice/coal_buy",
+    "essenceofminecraft:armorer/novice/diamond_buy",
+    "essenceofminecraft:armorer/novice/copper_ingot_buy"
+  ]
+}

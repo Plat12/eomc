@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:trotsky",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "trotsky.png",
+    "translate": "painting.minecraft.trotsky.title"
+  },
+  "width": 4
+}

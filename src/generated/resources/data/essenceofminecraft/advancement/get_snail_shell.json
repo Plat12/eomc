@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:adventure/salvage_sherd",
+  "criteria": {
+    "snail_shell": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:snail_shell"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_snail_shell.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:snail_shell"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_snail_shell"
+    }
+  },
+  "requirements": [
+    [
+      "snail_shell"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

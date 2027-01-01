@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:hammerblend": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:hammerblend"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "minecraft:anvil"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:hammerblend"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:anvil"
+    ]
+  }
+}

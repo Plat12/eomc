@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_wrench",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_wrench.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:wrench"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_wrench"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

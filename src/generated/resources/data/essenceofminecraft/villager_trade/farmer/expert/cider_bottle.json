@@ -1,0 +1,19 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_wine_data"
+  },
+  "gives": {
+    "id": "essenceofminecraft:cider_bottle"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 20,
+      "min": 14
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

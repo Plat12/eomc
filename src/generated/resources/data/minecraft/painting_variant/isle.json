@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:isle",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "isle.png",
+    "translate": "painting.minecraft.isle.title"
+  },
+  "width": 4
+}

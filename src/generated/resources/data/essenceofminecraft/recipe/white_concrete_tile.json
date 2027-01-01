@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:white_concrete_tile",
+  "ingredients": [
+    "minecraft:white_concrete"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:white_concrete_tile"
+  }
+}

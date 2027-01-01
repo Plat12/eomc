@@ -1,0 +1,26 @@
+{
+  "additional_wants": {
+    "id": "minecraft:book"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_enchantments_from_book_power",
+    "enchantments": "#essenceofminecraft:tradable_non_treasure",
+    "max_slot_fraction": 0.25,
+    "min_slot_fraction": 0.16666666666666666
+  },
+  "gives": {
+    "id": "minecraft:enchanted_book"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 32,
+      "min": 24
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

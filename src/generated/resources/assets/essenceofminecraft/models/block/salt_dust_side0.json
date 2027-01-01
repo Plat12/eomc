@@ -1,0 +1,6 @@
+{
+  "parent": "essenceofminecraft:block/salt_dust_side",
+  "textures": {
+    "line": "essenceofminecraft:block/salt_dust_line0"
+  }
+}

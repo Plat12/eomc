@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 20,
+  "targets": [
+    {
+      "state": "essenceofminecraft:soulstone",
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "essenceofminecraft:soul_sand_valley_ore_replaceables"
+      }
+    }
+  ]
+}

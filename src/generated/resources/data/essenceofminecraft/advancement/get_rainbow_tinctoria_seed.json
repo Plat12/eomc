@@ -1,0 +1,34 @@
+{
+  "parent": "essenceofminecraft:get_tinctoria_seed",
+  "criteria": {
+    "tinctoria_seed_rainbow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_rainbow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_rainbow_tinctoria_seed.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:tinctoria_seed_rainbow"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_rainbow_tinctoria_seed"
+    }
+  },
+  "requirements": [
+    [
+      "tinctoria_seed_rainbow"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

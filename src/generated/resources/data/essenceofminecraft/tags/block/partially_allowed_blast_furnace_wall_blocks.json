@@ -1,0 +1,20 @@
+{
+  "values": [
+    "essenceofminecraft:blast_brick_stairs",
+    "essenceofminecraft:blast_brick_slab",
+    "essenceofminecraft:blast_brick_wall",
+    "essenceofminecraft:nether_blast_brick_stairs",
+    "essenceofminecraft:nether_blast_brick_slab",
+    "essenceofminecraft:nether_blast_brick_wall",
+    "essenceofminecraft:obsidian_blast_brick_stairs",
+    "essenceofminecraft:obsidian_blast_brick_slab",
+    "essenceofminecraft:obsidian_blast_brick_wall",
+    "minecraft:tinted_glass",
+    "minecraft:hopper",
+    "minecraft:iron_door",
+    "minecraft:iron_trapdoor",
+    "minecraft:iron_bars",
+    "essenceofminecraft:hammerblend_door",
+    "essenceofminecraft:hammerblend_trapdoor"
+  ]
+}

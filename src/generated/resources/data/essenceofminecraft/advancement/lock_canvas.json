@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:paint_canvas",
+  "criteria": {
+    "manual_0": {
+      "conditions": "lock_canvas",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.lock_canvas.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:canvas"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.lock_canvas"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

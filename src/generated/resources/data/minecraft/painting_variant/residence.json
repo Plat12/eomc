@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:residence",
+  "height": 5,
+  "title": {
+    "color": "yellow",
+    "fallback": "residence.png",
+    "translate": "painting.minecraft.residence.title"
+  },
+  "width": 5
+}

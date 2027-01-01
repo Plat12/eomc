@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:furnace",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "furnace.png",
+    "translate": "painting.minecraft.furnace.title"
+  },
+  "width": 2
+}

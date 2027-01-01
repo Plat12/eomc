@@ -1,0 +1,6 @@
+{
+  "parent": "essenceofminecraft:block/firefly_jar_normal",
+  "textures": {
+    "1": "essenceofminecraft:block/jar_fireflies_warped"
+  }
+}

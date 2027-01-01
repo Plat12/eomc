@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 5400,
+  "group": "obsidian",
+  "ingredient": "minecraft:deepslate",
+  "result": {
+    "id": "minecraft:obsidian"
+  }
+}

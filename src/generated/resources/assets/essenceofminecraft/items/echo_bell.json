@@ -1,0 +1,72 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:range_dispatch",
+      "entries": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_using_0"
+          },
+          "threshold": 0.25
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_using_1"
+          },
+          "threshold": 0.5
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_using_2"
+          },
+          "threshold": 0.75
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "essenceofminecraft:item/echo_bell"
+      },
+      "period": 10.0,
+      "property": "minecraft:use_cycle",
+      "scale": 0.1
+    },
+    "on_true": {
+      "type": "minecraft:range_dispatch",
+      "entries": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_active_using_0"
+          },
+          "threshold": 0.25
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_active_using_1"
+          },
+          "threshold": 0.5
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "essenceofminecraft:item/echo_bell_active_using_2"
+          },
+          "threshold": 0.75
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "essenceofminecraft:item/echo_bell_active"
+      },
+      "period": 10.0,
+      "property": "minecraft:use_cycle",
+      "scale": 0.1
+    },
+    "property": "essenceofminecraft:echo_bell"
+  }
+}

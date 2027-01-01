@@ -1,0 +1,55 @@
+{
+  "variants": {
+    "level=1": {
+      "model": "essenceofminecraft:block/soul_powder_0"
+    },
+    "level=10": {
+      "model": "essenceofminecraft:block/soul_powder_9"
+    },
+    "level=11": {
+      "model": "essenceofminecraft:block/soul_powder_10"
+    },
+    "level=12": {
+      "model": "essenceofminecraft:block/soul_powder_11"
+    },
+    "level=13": {
+      "model": "essenceofminecraft:block/soul_powder_12"
+    },
+    "level=14": {
+      "model": "essenceofminecraft:block/soul_powder_13"
+    },
+    "level=15": {
+      "model": "essenceofminecraft:block/soul_powder_14"
+    },
+    "level=16": {
+      "model": "essenceofminecraft:block/soul_powder_15"
+    },
+    "level=17": {
+      "model": "essenceofminecraft:block/soul_powder"
+    },
+    "level=2": {
+      "model": "essenceofminecraft:block/soul_powder_1"
+    },
+    "level=3": {
+      "model": "essenceofminecraft:block/soul_powder_2"
+    },
+    "level=4": {
+      "model": "essenceofminecraft:block/soul_powder_3"
+    },
+    "level=5": {
+      "model": "essenceofminecraft:block/soul_powder_4"
+    },
+    "level=6": {
+      "model": "essenceofminecraft:block/soul_powder_5"
+    },
+    "level=7": {
+      "model": "essenceofminecraft:block/soul_powder_6"
+    },
+    "level=8": {
+      "model": "essenceofminecraft:block/soul_powder_7"
+    },
+    "level=9": {
+      "model": "essenceofminecraft:block/soul_powder_8"
+    }
+  }
+}

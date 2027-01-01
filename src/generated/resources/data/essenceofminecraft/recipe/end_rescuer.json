@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:end_rescuer",
+  "key": {
+    "B": "minecraft:end_stone_bricks",
+    "E": "minecraft:dragon_egg",
+    "P": "minecraft:purpur_pillar",
+    "V": "essenceofminecraft:void_glass_block"
+  },
+  "pattern": [
+    "VVV",
+    "BEB",
+    "PPP"
+  ],
+  "result": {
+    "id": "essenceofminecraft:end_rescuer"
+  }
+}

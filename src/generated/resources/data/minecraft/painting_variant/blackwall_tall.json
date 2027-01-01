@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:blackwall_tall",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "blackwall_tall.png",
+    "translate": "painting.minecraft.blackwall_tall.title"
+  },
+  "width": 2
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "manual_0": {
+      "conditions": "see_raiser_revive",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.see_raiser_revive.description"
+    },
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.see_raiser_revive"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

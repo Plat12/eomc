@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:soul_sand_valley",
+  "features": "essenceofminecraft:soul_powder_placed",
+  "step": "underground_ores"
+}

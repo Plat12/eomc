@@ -1,0 +1,10 @@
+{
+  "type": "essenceofminecraft:add_fletched_arrow",
+  "chance": 0.06666666666666667,
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/ancient_city_ice_box"
+  },
+  "max_count": 32,
+  "min_count": 1
+}

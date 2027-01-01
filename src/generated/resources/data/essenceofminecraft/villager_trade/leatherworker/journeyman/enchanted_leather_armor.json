@@ -1,0 +1,30 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:leather_helmet",
+        "minecraft:leather_chestplate",
+        "minecraft:leather_leggings",
+        "minecraft:leather_boots"
+      ]
+    },
+    {
+      "type": "essenceofminecraft:trader_enchant_randomly"
+    }
+  ],
+  "gives": {
+    "id": "minecraft:leather_helmet"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 24,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

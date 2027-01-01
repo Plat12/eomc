@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_magnet",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_magnet.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:magnet"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_magnet"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

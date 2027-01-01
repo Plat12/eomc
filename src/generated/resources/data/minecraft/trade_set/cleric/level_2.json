@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/cleric/level_2",
+  "trades": [
+    "essenceofminecraft:cleric/apprentice/candles",
+    "essenceofminecraft:cleric/apprentice/weak_negative_potion_ingredients"
+  ]
+}

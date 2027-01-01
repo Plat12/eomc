@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:copper_randomizer",
+  "key": {
+    "C": "minecraft:cut_copper",
+    "R": "minecraft:redstone",
+    "T": "essenceofminecraft:copper_tube"
+  },
+  "pattern": [
+    "CRC",
+    "RTR",
+    "CCC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:copper_randomizer"
+  }
+}

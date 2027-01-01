@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/blast_crucible_bottom_hot",
+    "side": "essenceofminecraft:block/blast_crucible_side_hot",
+    "top": "essenceofminecraft:block/blast_crucible_top_open_hot"
+  }
+}

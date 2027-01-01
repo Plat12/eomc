@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "essenceofminecraft:block/ancient_bricks",
+    "side": "essenceofminecraft:block/ancient_bricks",
+    "top": "essenceofminecraft:block/ancient_bricks"
+  }
+}

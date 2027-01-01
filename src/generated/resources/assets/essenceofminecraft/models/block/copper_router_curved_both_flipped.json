@@ -1,0 +1,7 @@
+{
+  "parent": "essenceofminecraft:block/copper_router_curved_front",
+  "textures": {
+    "particle": "essenceofminecraft:block/copper_router_curved_flipped",
+    "top": "essenceofminecraft:block/copper_router_curved_both_flipped"
+  }
+}

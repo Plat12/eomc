@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:ophelia",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "ophelia.png",
+    "translate": "painting.minecraft.ophelia.title"
+  },
+  "width": 4
+}

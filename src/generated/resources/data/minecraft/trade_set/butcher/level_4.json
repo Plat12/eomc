@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/butcher/level_4",
+  "trades": [
+    "essenceofminecraft:butcher/expert/salt_block",
+    "essenceofminecraft:butcher/expert/goat_horn"
+  ]
+}

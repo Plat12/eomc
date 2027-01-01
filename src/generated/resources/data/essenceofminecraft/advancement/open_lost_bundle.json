@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/trade",
+  "criteria": {
+    "manual_0": {
+      "conditions": "open_lost_bundle",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.open_lost_bundle.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:lost_bundle"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.open_lost_bundle"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

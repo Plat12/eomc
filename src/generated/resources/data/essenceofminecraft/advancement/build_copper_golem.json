@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "build_golem": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:copper_golem"
+          }
+        }
+      },
+      "trigger": "minecraft:summoned_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.build_copper_golem.description"
+    },
+    "icon": {
+      "id": "minecraft:copper_golem_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.build_copper_golem"
+    }
+  },
+  "requirements": [
+    [
+      "build_golem"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

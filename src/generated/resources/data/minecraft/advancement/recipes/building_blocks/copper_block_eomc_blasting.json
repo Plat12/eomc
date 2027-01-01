@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_c:storage_blocks/raw_copper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:storage_blocks/raw_copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "minecraft:copper_block_eomc_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_c:storage_blocks/raw_copper"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:copper_block_eomc_blasting"
+    ]
+  }
+}

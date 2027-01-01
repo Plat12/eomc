@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:blast_bricks",
+  "key": {
+    "#": "essenceofminecraft:blast_brick"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "essenceofminecraft:blast_bricks"
+  }
+}

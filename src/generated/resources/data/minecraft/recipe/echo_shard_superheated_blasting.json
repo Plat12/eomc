@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 64800,
+  "group": "echo_shard",
+  "ingredient": "minecraft:sculk",
+  "result": {
+    "id": "minecraft:echo_shard"
+  }
+}

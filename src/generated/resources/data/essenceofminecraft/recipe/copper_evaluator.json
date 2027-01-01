@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:copper_evaluator",
+  "key": {
+    "#": "minecraft:cut_copper",
+    "D": "essenceofminecraft:copper_tube",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "#R#",
+    "DDD",
+    "#R#"
+  ],
+  "result": {
+    "id": "essenceofminecraft:copper_evaluator"
+  }
+}

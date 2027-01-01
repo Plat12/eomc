@@ -1,0 +1,188 @@
+{
+  "variants": {
+    "facing=down,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator",
+      "x": 90
+    },
+    "facing=down,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on",
+      "x": 90
+    },
+    "facing=down,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not",
+      "x": 90
+    },
+    "facing=down,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on",
+      "x": 90
+    },
+    "facing=down,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or",
+      "x": 90
+    },
+    "facing=down,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on",
+      "x": 90
+    },
+    "facing=down,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor",
+      "x": 90
+    },
+    "facing=down,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on",
+      "x": 90
+    },
+    "facing=east,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator",
+      "y": 90
+    },
+    "facing=east,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on",
+      "y": 90
+    },
+    "facing=east,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not",
+      "y": 90
+    },
+    "facing=east,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on",
+      "y": 90
+    },
+    "facing=east,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or",
+      "y": 90
+    },
+    "facing=east,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on",
+      "y": 90
+    },
+    "facing=east,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor",
+      "y": 90
+    },
+    "facing=east,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on",
+      "y": 90
+    },
+    "facing=north,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator"
+    },
+    "facing=north,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on"
+    },
+    "facing=north,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not"
+    },
+    "facing=north,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on"
+    },
+    "facing=north,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or"
+    },
+    "facing=north,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on"
+    },
+    "facing=north,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor"
+    },
+    "facing=north,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on"
+    },
+    "facing=south,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator",
+      "y": 180
+    },
+    "facing=south,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on",
+      "y": 180
+    },
+    "facing=south,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not",
+      "y": 180
+    },
+    "facing=south,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on",
+      "y": 180
+    },
+    "facing=south,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or",
+      "y": 180
+    },
+    "facing=south,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on",
+      "y": 180
+    },
+    "facing=south,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor",
+      "y": 180
+    },
+    "facing=south,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on",
+      "y": 180
+    },
+    "facing=up,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator",
+      "x": 270
+    },
+    "facing=up,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on",
+      "x": 270
+    },
+    "facing=up,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not",
+      "x": 270
+    },
+    "facing=up,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on",
+      "x": 270
+    },
+    "facing=up,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or",
+      "x": 270
+    },
+    "facing=up,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on",
+      "x": 270
+    },
+    "facing=up,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor",
+      "x": 270
+    },
+    "facing=up,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on",
+      "x": 270
+    },
+    "facing=west,gate_type=and,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator",
+      "y": 270
+    },
+    "facing=west,gate_type=and,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_and_on",
+      "y": 270
+    },
+    "facing=west,gate_type=not,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_not",
+      "y": 270
+    },
+    "facing=west,gate_type=not,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_not_on",
+      "y": 270
+    },
+    "facing=west,gate_type=or,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_or",
+      "y": 270
+    },
+    "facing=west,gate_type=or,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_or_on",
+      "y": 270
+    },
+    "facing=west,gate_type=xor,powered=false": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor",
+      "y": 270
+    },
+    "facing=west,gate_type=xor,powered=true": {
+      "model": "essenceofminecraft:block/copper_evaluator_xor_on",
+      "y": 270
+    }
+  }
+}

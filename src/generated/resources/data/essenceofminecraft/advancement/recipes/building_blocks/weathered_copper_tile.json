@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minecraft:weathered_cut_copper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:weathered_cut_copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:weathered_copper_tile"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minecraft:weathered_cut_copper"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:weathered_copper_tile"
+    ]
+  }
+}

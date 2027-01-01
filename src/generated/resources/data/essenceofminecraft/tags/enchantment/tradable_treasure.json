@@ -1,0 +1,9 @@
+{
+  "remove": [
+    "#minecraft:non_treasure",
+    "#minecraft:curse"
+  ],
+  "values": [
+    "#minecraft:tradeable"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/lich_skull"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "essenceofminecraft:item/lich_skull_active"
+    },
+    "property": "essenceofminecraft:lich_skull_active"
+  }
+}

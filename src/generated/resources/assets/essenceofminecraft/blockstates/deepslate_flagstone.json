@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "essenceofminecraft:block/deepslate_flagstone"
+      },
+      {
+        "model": "essenceofminecraft:block/deepslate_flagstone",
+        "y": 90
+      },
+      {
+        "model": "essenceofminecraft:block/deepslate_flagstone",
+        "y": 180
+      },
+      {
+        "model": "essenceofminecraft:block/deepslate_flagstone",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/white_wool"
+            },
+            "when": "minecraft:white_wool"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/leather"
+            },
+            "when": "minecraft:leather"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/feather"
+            },
+            "when": "minecraft:feather"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/lily_pad"
+            },
+            "when": "minecraft:lily_pad"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/phantom_membrane"
+            },
+            "when": "minecraft:phantom_membrane"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/turtle_scute"
+            },
+            "when": "minecraft:turtle_scute"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/paper"
+            },
+            "when": "minecraft:paper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/armadillo_scute"
+            },
+            "when": "minecraft:armadillo_scute"
+          }
+        ],
+        "part": "fin",
+        "property": "essenceofminecraft:arrow_part"
+      },
+      {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/cactus"
+            },
+            "when": "minecraft:cactus"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/breeze_rod"
+            },
+            "when": "minecraft:breeze_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/lightning_rod"
+            },
+            "when": "minecraft:lightning_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/fishing_rod"
+            },
+            "when": "minecraft:fishing_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/blaze_rod"
+            },
+            "when": "minecraft:blaze_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/end_rod"
+            },
+            "when": "minecraft:end_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/iron_bars"
+            },
+            "when": "minecraft:iron_bars"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/stick"
+            },
+            "when": "minecraft:stick"
+          }
+        ],
+        "part": "shaft",
+        "property": "essenceofminecraft:arrow_part"
+      },
+      {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/quartz"
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/shulker_shell"
+            },
+            "when": "minecraft:shulker_shell"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/flint"
+            },
+            "when": "minecraft:flint"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/ender_pearl"
+            },
+            "when": "minecraft:ender_pearl"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/glowstone_dust"
+            },
+            "when": "minecraft:glowstone_dust"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/slime_ball"
+            },
+            "when": "minecraft:slime_ball"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/iron_ingot"
+            },
+            "when": "minecraft:iron_ingot"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/prismarine_shard"
+            },
+            "when": "minecraft:prismarine_shard"
+          }
+        ],
+        "part": "head",
+        "property": "essenceofminecraft:arrow_part"
+      },
+      {
+        "type": "minecraft:condition",
+        "on_false": {
+          "type": "minecraft:empty"
+        },
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "essenceofminecraft:item/fletched_arrow_potion_overlay",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        },
+        "property": "essenceofminecraft:arrow_potion_overlay"
+      }
+    ]
+  }
+}

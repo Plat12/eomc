@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:blackstone_tile",
+  "ingredients": [
+    "minecraft:polished_blackstone"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:blackstone_tile"
+  }
+}

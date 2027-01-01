@@ -1,0 +1,33 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "minecraft:exploration_map",
+      "decoration": "minecraft:red_x",
+      "destination": "#minecraft:on_treasure_maps",
+      "skip_existing_chunks": false,
+      "zoom": 1
+    },
+    {
+      "type": "minecraft:set_name",
+      "name": {
+        "translate": "filled_map.buried_treasure"
+      },
+      "target": "item_name"
+    }
+  ],
+  "gives": {
+    "id": "minecraft:map"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 48,
+      "min": 24
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "group": "essenceofminecraft:cooked_chevon",
+  "ingredient": "essenceofminecraft:raw_chevon",
+  "result": {
+    "id": "essenceofminecraft:cooked_chevon"
+  }
+}

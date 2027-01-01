@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/firework_overlay_top",
+    "layer1": "essenceofminecraft:item/firework_overlay_mid",
+    "layer2": "essenceofminecraft:item/firework_overlay_bot",
+    "layer3": "essenceofminecraft:item/firework"
+  }
+}

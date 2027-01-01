@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:tranquilglass",
+  "key": {
+    "E": "minecraft:dragon_egg",
+    "L": "minecraft:lapis_lazuli",
+    "V": "essenceofminecraft:void_glass_block"
+  },
+  "pattern": [
+    "LVL",
+    "VEV",
+    "LVL"
+  ],
+  "result": {
+    "id": "essenceofminecraft:tranquilglass"
+  }
+}

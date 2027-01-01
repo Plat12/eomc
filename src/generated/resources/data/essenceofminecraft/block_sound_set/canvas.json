@@ -1,0 +1,7 @@
+{
+  "break_sound": "essenceofminecraft:canvas_break",
+  "fall_sound": "minecraft:block.wood.fall",
+  "hit_sound": "minecraft:block.wood.hit",
+  "place_sound": "essenceofminecraft:canvas_place",
+  "step_sound": "minecraft:block.wood.step"
+}

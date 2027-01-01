@@ -1,0 +1,11 @@
+{
+  "type": "essenceofminecraft:replace_specific",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/jungle_temple"
+  },
+  "maxCount": 3,
+  "minCount": 1,
+  "replacementItem": "minecraft:copper_ingot",
+  "targetItem": "minecraft:copper_horse_armor"
+}

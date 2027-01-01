@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:ancient_axepickaxe",
+  "key": {
+    "#": "essenceofminecraft:ancient_fragment_axe",
+    "E": "essenceofminecraft:ancient_fragment_pickaxe",
+    "O": "essenceofminecraft:ancient_fragment_handle"
+  },
+  "pattern": [
+    " # ",
+    " OE",
+    "O  "
+  ],
+  "result": {
+    "id": "essenceofminecraft:ancient_axepickaxe"
+  }
+}

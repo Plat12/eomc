@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:bergen",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "bergen.png",
+    "translate": "painting.minecraft.bergen.title"
+  },
+  "width": 4
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:curse_of_brittleness",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:curse_of_day",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:curse_of_night",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:curse_of_unluck",
+      "required": false
+    }
+  ]
+}

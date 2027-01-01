@@ -1,0 +1,8 @@
+{
+  "values": {
+    "essenceofminecraft:purity": {
+      "first": "minecraft:absorption",
+      "second": "minecraft:resistance"
+    }
+  }
+}

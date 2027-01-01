@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:get_blast_bricks",
+  "criteria": {
+    "manual_0": {
+      "conditions": "activate_blast_furnace",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.activate_blast_furnace.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:blast_core"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.activate_blast_furnace"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

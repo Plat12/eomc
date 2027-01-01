@@ -1,0 +1,96 @@
+{
+  "variants": {
+    "facing=down,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front",
+      "x": 90
+    },
+    "facing=down,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left",
+      "x": 90
+    },
+    "facing=down,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer",
+      "x": 90
+    },
+    "facing=down,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right",
+      "x": 90
+    },
+    "facing=east,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front",
+      "y": 90
+    },
+    "facing=east,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left",
+      "y": 90
+    },
+    "facing=east,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer",
+      "y": 90
+    },
+    "facing=east,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right",
+      "y": 90
+    },
+    "facing=north,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front"
+    },
+    "facing=north,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left"
+    },
+    "facing=north,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer"
+    },
+    "facing=north,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right"
+    },
+    "facing=south,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front",
+      "y": 180
+    },
+    "facing=south,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left",
+      "y": 180
+    },
+    "facing=south,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer",
+      "y": 180
+    },
+    "facing=south,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right",
+      "y": 180
+    },
+    "facing=up,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front",
+      "x": 270
+    },
+    "facing=up,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left",
+      "x": 270
+    },
+    "facing=up,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer",
+      "x": 270
+    },
+    "facing=up,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right",
+      "x": 270
+    },
+    "facing=west,output=front": {
+      "model": "essenceofminecraft:block/copper_randomizer_front",
+      "y": 270
+    },
+    "facing=west,output=left": {
+      "model": "essenceofminecraft:block/copper_randomizer_left",
+      "y": 270
+    },
+    "facing=west,output=none": {
+      "model": "essenceofminecraft:block/copper_randomizer",
+      "y": 270
+    },
+    "facing=west,output=right": {
+      "model": "essenceofminecraft:block/copper_randomizer_right",
+      "y": 270
+    }
+  }
+}

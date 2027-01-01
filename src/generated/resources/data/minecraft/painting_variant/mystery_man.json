@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:mystery_man",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "mystery_man.png",
+    "translate": "painting.minecraft.mystery_man.title"
+  },
+  "width": 1
+}

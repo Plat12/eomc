@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "group": "essenceofminecraft:cooked_hoglin_shank",
+  "ingredient": "essenceofminecraft:hoglin_shank",
+  "result": {
+    "id": "essenceofminecraft:cooked_hoglin_shank"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "inverted=false,open=false": {
+      "model": "essenceofminecraft:block/filter"
+    },
+    "inverted=false,open=true": {
+      "model": "essenceofminecraft:block/filter_open"
+    },
+    "inverted=true,open=false": {
+      "model": "essenceofminecraft:block/filter_closed_inverted"
+    },
+    "inverted=true,open=true": {
+      "model": "essenceofminecraft:block/filter_open_inverted"
+    }
+  }
+}

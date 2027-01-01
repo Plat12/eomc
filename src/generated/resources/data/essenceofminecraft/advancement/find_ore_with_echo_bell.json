@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/avoid_vibration",
+  "criteria": {
+    "manual_0": {
+      "conditions": "find_ore_with_echo_bell",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.find_ore_with_echo_bell.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:echo_bell"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.find_ore_with_echo_bell"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

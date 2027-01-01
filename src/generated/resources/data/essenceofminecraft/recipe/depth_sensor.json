@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:depth_sensor",
+  "key": {
+    "R": "minecraft:redstone",
+    "c": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    " c ",
+    "cRc",
+    " c "
+  ],
+  "result": {
+    "id": "essenceofminecraft:depth_sensor"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "open_side=false,open_top=false": {
+      "model": "essenceofminecraft:block/snault"
+    },
+    "open_side=false,open_top=true": {
+      "model": "essenceofminecraft:block/snault_open_top"
+    },
+    "open_side=true,open_top=false": {
+      "model": "essenceofminecraft:block/snault_open_side"
+    },
+    "open_side=true,open_top=true": {
+      "model": "essenceofminecraft:block/snault_open_both"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/cartographer/level_2",
+  "trades": [
+    "essenceofminecraft:cartographer/apprentice/spyglass",
+    "essenceofminecraft:cartographer/apprentice/item_frame",
+    "essenceofminecraft:cartographer/apprentice/map",
+    "essenceofminecraft:cartographer/apprentice/glow_item_frame",
+    "essenceofminecraft:cartographer/apprentice/lodestone"
+  ]
+}

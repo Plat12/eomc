@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 5,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.overkill"
+  },
+  "effects": {
+    "essenceofminecraft:store_overkill_damage": {}
+  },
+  "max_cost": {
+    "base": 68,
+    "per_level_above_first": 38
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 22,
+    "per_level_above_first": 12
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/melee_weapon",
+  "weight": 1
+}

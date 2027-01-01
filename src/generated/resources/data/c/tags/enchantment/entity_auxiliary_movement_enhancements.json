@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:ascent",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:ballast",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:vault",
+      "required": false
+    }
+  ]
+}

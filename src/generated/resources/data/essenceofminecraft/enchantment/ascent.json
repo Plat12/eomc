@@ -1,0 +1,34 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.ascent"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.5,
+          "per_level_above_first": 0.5
+        },
+        "attribute": "minecraft:step_height",
+        "id": "essenceofminecraft:ascent_step_height",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 57,
+    "per_level_above_first": 29
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 19,
+    "per_level_above_first": 9
+  },
+  "slots": [
+    "feet"
+  ],
+  "supported_items": "#minecraft:enchantable/foot_armor",
+  "weight": 5
+}

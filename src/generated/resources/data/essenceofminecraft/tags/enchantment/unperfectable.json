@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:fracture",
+      "required": false
+    },
+    "#minecraft:curse"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:play_goat_horn",
+  "criteria": {
+    "manual_0": {
+      "conditions": "item.essenceofminecraft.copper_horn",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.play_copper_horn.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:copper_horn"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.play_copper_horn"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

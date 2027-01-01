@@ -1,0 +1,15 @@
+{
+  "type": "essenceofminecraft:add_item",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/tall_grass"
+  },
+  "items_with_chances": [
+    {
+      "chance": 0.0012870013,
+      "item": "essenceofminecraft:four_leaf_clover",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

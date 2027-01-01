@@ -1,0 +1,12 @@
+{
+  "type": "essenceofminecraft:add_essence",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous"
+  },
+  "config": {
+    "chance": 1.0,
+    "max_essence": 64,
+    "min_essence": 20
+  }
+}

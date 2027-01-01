@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "essenceofminecraft:block/firefly_jar_closed"
+    },
+    "open=true": {
+      "model": "essenceofminecraft:block/firefly_jar_open"
+    }
+  }
+}

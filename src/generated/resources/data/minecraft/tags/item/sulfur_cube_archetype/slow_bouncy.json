@@ -1,0 +1,19 @@
+{
+  "values": [
+    "essenceofminecraft:blast_bricks",
+    "essenceofminecraft:nether_blast_bricks",
+    "essenceofminecraft:obsidian_blast_bricks",
+    "essenceofminecraft:ancient_bricks",
+    "essenceofminecraft:chiseled_ancient_bricks",
+    "essenceofminecraft:soulstone",
+    "essenceofminecraft:soulstone_bricks",
+    "essenceofminecraft:chiseled_soulstone_bricks",
+    "essenceofminecraft:void_glass_ore",
+    "essenceofminecraft:void_glass_block",
+    "essenceofminecraft:tranquilglass",
+    "essenceofminecraft:runestone",
+    "essenceofminecraft:blast_crucible",
+    "essenceofminecraft:redstone_dimmer",
+    "essenceofminecraft:end_rescuer"
+  ]
+}

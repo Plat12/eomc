@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 32400,
+  "group": "netherite_scrap",
+  "ingredient": "minecraft:ancient_debris",
+  "result": {
+    "id": "minecraft:netherite_scrap"
+  }
+}

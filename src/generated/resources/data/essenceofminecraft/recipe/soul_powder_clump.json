@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "essenceofminecraft:soul_powder_clump",
+  "ingredients": [
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust",
+    "essenceofminecraft:soul_powder_dust"
+  ],
+  "result": {
+    "id": "essenceofminecraft:soul_powder_clump"
+  }
+}

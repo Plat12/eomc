@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/purpur_pillar_top",
+    "side": "essenceofminecraft:block/end_rescuer_side",
+    "top": "essenceofminecraft:block/end_rescuer_top_0"
+  }
+}

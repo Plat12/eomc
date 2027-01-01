@@ -1,0 +1,28 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "minecraft:set_count",
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 4,
+      "min": 3
+    }
+  },
+  "gives": {
+    "components": {
+      "essenceofminecraft:salted": {}
+    },
+    "id": "minecraft:cooked_porkchop"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 7,
+      "min": 4
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

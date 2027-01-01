@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:redstone_dimmer",
+  "key": {
+    "L": "minecraft:redstone_lamp",
+    "Q": "minecraft:quartz"
+  },
+  "pattern": [
+    " Q ",
+    "QLQ",
+    " Q "
+  ],
+  "result": {
+    "id": "essenceofminecraft:redstone_dimmer"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "gives": {
+    "components": {
+      "minecraft:bees": [
+        {
+          "entity_data": {
+            "id": "minecraft:bee"
+          },
+          "min_ticks_in_hive": 600,
+          "ticks_in_hive": 500
+        },
+        {
+          "entity_data": {
+            "id": "minecraft:bee"
+          },
+          "min_ticks_in_hive": 600,
+          "ticks_in_hive": 300
+        },
+        {
+          "entity_data": {
+            "id": "minecraft:bee"
+          },
+          "min_ticks_in_hive": 600,
+          "ticks_in_hive": 200
+        }
+      ]
+    },
+    "id": "minecraft:beehive"
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

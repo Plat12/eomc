@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:copper_relay",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:redstone",
+    "T": "essenceofminecraft:copper_tube"
+  },
+  "pattern": [
+    "RRR",
+    "TCT"
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:copper_relay"
+  }
+}

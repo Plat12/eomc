@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:wulf_medium",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "wulf_medium.png",
+    "translate": "painting.minecraft.wulf_medium.title"
+  },
+  "width": 2
+}

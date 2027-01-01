@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:calypso",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "calypso.png",
+    "translate": "painting.minecraft.calypso.title"
+  },
+  "width": 3
+}

@@ -1,0 +1,93 @@
+{
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "essenceofminecraft:block/grape_vines",
+    "particle": "essenceofminecraft:block/grape_vines"
+  },
+  "elements": [
+    {
+      "name": "side_vines",
+      "from": [
+        6.9,
+        21.9,
+        -0.1
+      ],
+      "to": [
+        9.1,
+        31.1,
+        6
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          17,
+          4
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            7,
+            13,
+            16
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            10,
+            7,
+            16,
+            16
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10,
+            7,
+            13,
+            16
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10,
+            7,
+            16,
+            16
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            10,
+            5,
+            16,
+            7
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10,
+            5,
+            16,
+            7
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

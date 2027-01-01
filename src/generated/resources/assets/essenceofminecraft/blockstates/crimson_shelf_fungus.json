@@ -1,0 +1,82 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_bottom"
+      },
+      "when": {
+        "bottom": "true",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "true",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "true",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "essenceofminecraft:block/crimson_shelf_fungus_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "true",
+        "facing": "west"
+      }
+    }
+  ]
+}

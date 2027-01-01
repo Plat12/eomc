@@ -1,0 +1,7 @@
+{
+  "parent": "essenceofminecraft:block/soul_powder_11",
+  "textures": {
+    "0": "essenceofminecraft:block/sawdust",
+    "particle": "essenceofminecraft:block/sawdust"
+  }
+}

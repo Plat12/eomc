@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:nether/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "zoglin_shank_poison",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.zoglin_shank_poison.description"
+    },
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:zoglin_shank"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.zoglin_shank_poison"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

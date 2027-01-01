@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:somewhere",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "somewhere.png",
+    "translate": "painting.minecraft.somewhere.title"
+  },
+  "width": 4
+}

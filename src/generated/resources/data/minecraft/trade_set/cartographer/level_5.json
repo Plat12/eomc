@@ -1,0 +1,16 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/cartographer/level_5",
+  "trades": [
+    "essenceofminecraft:cartographer/master/witch_hut_explorer_map",
+    "essenceofminecraft:cartographer/master/woodland_mansion_explorer_map",
+    "essenceofminecraft:cartographer/master/village_explorer_map_plains",
+    "essenceofminecraft:cartographer/master/village_explorer_map_taiga",
+    "essenceofminecraft:cartographer/master/village_explorer_map_desert",
+    "essenceofminecraft:cartographer/master/jungle_temple_explorer_map",
+    "essenceofminecraft:cartographer/master/village_explorer_map_snow",
+    "essenceofminecraft:cartographer/master/village_explorer_map_savanna",
+    "essenceofminecraft:cartographer/master/trial_chambers_explorer_map",
+    "essenceofminecraft:cartographer/master/ocean_monument_explorer_map"
+  ]
+}

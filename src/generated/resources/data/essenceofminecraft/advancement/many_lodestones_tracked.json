@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/use_lodestone",
+  "criteria": {
+    "manual_0": {
+      "conditions": "many_lodestones_tracked",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.many_lodestones_tracked.description"
+    },
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.many_lodestones_tracked"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,137 @@
+{
+  "parent": "essenceofminecraft:get_firefly_jar",
+  "criteria": {
+    "firefly_jar": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_crimson": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_crimson"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_end": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_end"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_lush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_lush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_mushroom": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_mushroom"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_pale": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_pale"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_sculk": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_sculk"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_soul": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_soul"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "firefly_jar_warped": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:firefly_jar_warped"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_all_firefly_jars.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "essenceofminecraft:firefly_jar_sculk"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_all_firefly_jars"
+    }
+  },
+  "requirements": [
+    [
+      "firefly_jar_pale"
+    ],
+    [
+      "firefly_jar_end"
+    ],
+    [
+      "firefly_jar"
+    ],
+    [
+      "firefly_jar_lush"
+    ],
+    [
+      "firefly_jar_crimson"
+    ],
+    [
+      "firefly_jar_sculk"
+    ],
+    [
+      "firefly_jar_soul"
+    ],
+    [
+      "firefly_jar_warped"
+    ],
+    [
+      "firefly_jar_mushroom"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

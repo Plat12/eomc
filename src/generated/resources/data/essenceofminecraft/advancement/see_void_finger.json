@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:end/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "see_void_finger",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.see_void_finger.description"
+    },
+    "hidden": true,
+    "icon": {
+      "id": "essenceofminecraft:void_glass_shard"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.see_void_finger"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

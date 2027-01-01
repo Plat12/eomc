@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "essenceofminecraft:block/waxed_riddled_log_top",
+    "side": "essenceofminecraft:block/waxed_riddled_log"
+  }
+}

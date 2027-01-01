@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:cask",
+  "key": {
+    "B": "#c:barrels",
+    "N": "#c:nuggets/iron",
+    "b": "#minecraft:wooden_buttons"
+  },
+  "pattern": [
+    " bN",
+    "bBb",
+    " b "
+  ],
+  "result": {
+    "id": "essenceofminecraft:cask"
+  }
+}

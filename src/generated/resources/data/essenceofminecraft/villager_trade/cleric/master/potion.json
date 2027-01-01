@@ -1,0 +1,20 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_potion_contents"
+  },
+  "gives": {
+    "id": "minecraft:potion"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 48,
+      "min": 24
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

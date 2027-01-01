@@ -1,0 +1,197 @@
+{
+  "parent": "minecraft:husbandry/plant_any_sniffer_seed",
+  "criteria": {
+    "tinctoria_seed_black": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_black"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_blue": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_blue"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_brown": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_brown"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_cyan": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_cyan"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_gray": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_gray"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_green": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_green"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_light_blue": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_light_blue"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_light_gray": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_light_gray"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_lime": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_lime"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_magenta": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_magenta"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_orange": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_orange"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_pink": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_pink"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_purple": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_purple"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_red": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_red"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_white": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_white"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tinctoria_seed_yellow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:tinctoria_seed_yellow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_tinctoria_seed.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:tinctoria_seed_red"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_tinctoria_seed"
+    }
+  },
+  "requirements": [
+    [
+      "tinctoria_seed_magenta",
+      "tinctoria_seed_orange",
+      "tinctoria_seed_lime",
+      "tinctoria_seed_gray",
+      "tinctoria_seed_pink",
+      "tinctoria_seed_white",
+      "tinctoria_seed_cyan",
+      "tinctoria_seed_green",
+      "tinctoria_seed_light_gray",
+      "tinctoria_seed_blue",
+      "tinctoria_seed_black",
+      "tinctoria_seed_yellow",
+      "tinctoria_seed_purple",
+      "tinctoria_seed_light_blue",
+      "tinctoria_seed_brown",
+      "tinctoria_seed_red"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

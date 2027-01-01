@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:heavy_weather",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "heavy_weather.png",
+    "translate": "painting.minecraft.heavy_weather.title"
+  },
+  "width": 4
+}

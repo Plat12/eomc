@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:pink_concrete_tile",
+  "ingredients": [
+    "minecraft:pink_concrete"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:pink_concrete_tile"
+  }
+}

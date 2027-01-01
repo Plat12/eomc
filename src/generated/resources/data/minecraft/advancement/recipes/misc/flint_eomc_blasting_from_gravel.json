@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_c:gravels": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gravels"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "minecraft:flint_eomc_blasting_from_gravel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_c:gravels"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:flint_eomc_blasting_from_gravel"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:engravable_disc",
+  "key": {
+    "C": "minecraft:charcoal",
+    "G": "#c:ingots/gold",
+    "R": "minecraft:resin_clump"
+  },
+  "pattern": [
+    "CRC",
+    "RGR",
+    "CRC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:engravable_disc"
+  }
+}

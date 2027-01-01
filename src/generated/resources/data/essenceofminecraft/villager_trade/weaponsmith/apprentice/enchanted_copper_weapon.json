@@ -1,0 +1,29 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:copper_sword",
+        "minecraft:copper_spear"
+      ]
+    },
+    {
+      "type": "essenceofminecraft:trader_enchant_randomly",
+      "count": 2
+    }
+  ],
+  "gives": {
+    "id": "minecraft:copper_sword"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 16,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

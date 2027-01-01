@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:death",
+  "height": 5,
+  "title": {
+    "color": "yellow",
+    "fallback": "death.png",
+    "translate": "painting.minecraft.death.title"
+  },
+  "width": 4
+}

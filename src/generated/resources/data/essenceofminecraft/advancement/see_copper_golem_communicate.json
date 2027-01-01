@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:build_copper_golem",
+  "criteria": {
+    "manual_0": {
+      "conditions": "see_copper_golem_communicate",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.see_copper_golem_communicate.description"
+    },
+    "icon": {
+      "id": "minecraft:copper_golem_statue"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.see_copper_golem_communicate"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

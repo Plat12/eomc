@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:black_concrete_tile",
+  "ingredients": [
+    "minecraft:black_concrete"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:black_concrete_tile"
+  }
+}

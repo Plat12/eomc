@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:end_rescuer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:end_rescuer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:end_rescuer_duplicate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:end_rescuer"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:end_rescuer_duplicate"
+    ]
+  }
+}

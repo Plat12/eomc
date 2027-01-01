@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:story/enter_the_nether",
+  "criteria": {
+    "manual_0": {
+      "conditions": "superheat_blast_furnace",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.superheat_blast_furnace.description"
+    },
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.superheat_blast_furnace"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

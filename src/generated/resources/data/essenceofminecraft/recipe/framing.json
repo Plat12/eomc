@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:framing",
+  "key": {
+    "/": "minecraft:bamboo"
+  },
+  "pattern": [
+    "///",
+    "/ /",
+    "///"
+  ],
+  "result": {
+    "count": 8,
+    "id": "essenceofminecraft:framing"
+  }
+}

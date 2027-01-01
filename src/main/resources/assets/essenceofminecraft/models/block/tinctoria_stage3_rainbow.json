@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "essenceofminecraft:block/tinctoria_stage3_rainbow"
+  }
+}

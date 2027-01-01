@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "paint_canvas",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.paint_canvas.description"
+    },
+    "icon": {
+      "components": {
+        "essenceofminecraft:paint": {
+          "color": -13710223,
+          "color_counts": [],
+          "glowing": false
+        }
+      },
+      "id": "essenceofminecraft:paint"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.paint_canvas"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

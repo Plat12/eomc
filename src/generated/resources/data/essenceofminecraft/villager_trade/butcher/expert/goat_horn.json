@@ -1,0 +1,21 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "minecraft:set_instrument",
+    "options": "#minecraft:goat_horns"
+  },
+  "gives": {
+    "id": "minecraft:goat_horn"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 24,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

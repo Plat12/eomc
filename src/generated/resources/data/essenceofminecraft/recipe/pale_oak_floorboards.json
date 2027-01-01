@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:pale_oak_floorboards",
+  "key": {
+    "#": "minecraft:pale_oak_planks"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:pale_oak_floorboards"
+  }
+}

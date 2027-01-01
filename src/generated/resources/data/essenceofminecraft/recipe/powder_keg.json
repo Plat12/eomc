@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:powder_keg",
+  "key": {
+    "B": "minecraft:barrel",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "S",
+    "B"
+  ],
+  "result": {
+    "id": "essenceofminecraft:powder_keg"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": "#minecraft:bundles"
+  },
+  "gives": {
+    "components": {
+      "minecraft:enchantments": {
+        "essenceofminecraft:capacity": 2
+      }
+    },
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 32,
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

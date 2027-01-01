@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "max_powder_keg",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.max_powder_keg.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "essenceofminecraft:powder_keg"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.max_powder_keg"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

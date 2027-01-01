@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:windmills",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "windmills.png",
+    "translate": "painting.minecraft.windmills.title"
+  },
+  "width": 5
+}

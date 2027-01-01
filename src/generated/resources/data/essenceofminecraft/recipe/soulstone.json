@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:soulstone",
+  "key": {
+    "C": "essenceofminecraft:soul_powder_clump"
+  },
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "result": {
+    "id": "essenceofminecraft:soulstone"
+  }
+}

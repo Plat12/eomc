@@ -1,0 +1,10 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 400,
+  "group": "gold_ingot",
+  "ingredient": "minecraft:gilded_blackstone",
+  "result": {
+    "count": 16,
+    "id": "minecraft:gold_ingot"
+  }
+}

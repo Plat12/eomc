@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "essenceofminecraft:filter",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:emerald",
+    "R": "essenceofminecraft:copper_tube",
+    "T": "minecraft:copper_grate",
+    "W": "minecraft:chiseled_copper"
+  },
+  "pattern": [
+    "AWA",
+    "ETE",
+    "RWR"
+  ],
+  "result": {
+    "id": "essenceofminecraft:filter"
+  }
+}

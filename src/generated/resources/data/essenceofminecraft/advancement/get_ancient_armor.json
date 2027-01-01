@@ -1,0 +1,65 @@
+{
+  "parent": "essenceofminecraft:get_ancient_fragment",
+  "criteria": {
+    "ancient_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_chestplate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_helmet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ancient_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:ancient_leggings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_ancient_armor.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:ancient_chestplate"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_ancient_armor"
+    }
+  },
+  "requirements": [
+    [
+      "ancient_chestplate",
+      "ancient_leggings",
+      "ancient_helmet",
+      "ancient_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

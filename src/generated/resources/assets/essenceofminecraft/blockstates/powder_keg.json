@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "gunpowder_amount=0": {
+      "model": "essenceofminecraft:block/powder_keg_0"
+    },
+    "gunpowder_amount=1": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=10": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=11": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=12": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=13": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=14": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=15": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=16": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=17": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=18": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=19": {
+      "model": "essenceofminecraft:block/powder_keg_2"
+    },
+    "gunpowder_amount=2": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=20": {
+      "model": "essenceofminecraft:block/powder_keg"
+    },
+    "gunpowder_amount=3": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=4": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=5": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=6": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=7": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=8": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    },
+    "gunpowder_amount=9": {
+      "model": "essenceofminecraft:block/powder_keg_1"
+    }
+  }
+}

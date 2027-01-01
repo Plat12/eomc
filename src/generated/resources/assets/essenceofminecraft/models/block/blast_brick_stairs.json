@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "essenceofminecraft:block/blast_bricks",
+    "side": "essenceofminecraft:block/blast_bricks",
+    "top": "essenceofminecraft:block/blast_bricks"
+  }
+}

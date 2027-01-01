@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:adventure/heart_transplanter",
+  "criteria": {
+    "manual_0": {
+      "conditions": "creaking_floorboard_creak",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.creaking_floorboard_creak.description"
+    },
+    "icon": {
+      "id": "minecraft:pale_oak_planks"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.creaking_floorboard_creak"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

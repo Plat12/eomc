@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 10800,
+  "group": "ender_eye",
+  "ingredient": "minecraft:ender_pearl",
+  "result": {
+    "id": "minecraft:ender_eye"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_paint"
+  },
+  "gives": {
+    "id": "essenceofminecraft:paint"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

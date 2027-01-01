@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:hoglin_shank": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:hoglin_shank"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:cooked_hoglin_shank_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:hoglin_shank"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:cooked_hoglin_shank_smoking"
+    ]
+  }
+}

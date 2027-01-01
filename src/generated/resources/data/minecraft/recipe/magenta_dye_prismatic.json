@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "magenta_dye",
+  "ingredients": [
+    "essenceofminecraft:tinctoria_bulb_rainbow",
+    "minecraft:magenta_dye"
+  ],
+  "result": {
+    "count": 33,
+    "id": "minecraft:magenta_dye"
+  }
+}

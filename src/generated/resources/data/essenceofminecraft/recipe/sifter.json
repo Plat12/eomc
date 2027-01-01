@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:sifter",
+  "key": {
+    "S": "minecraft:string",
+    "s": "minecraft:polished_deepslate_slab"
+  },
+  "pattern": [
+    "sSs",
+    "s s",
+    "sss"
+  ],
+  "result": {
+    "id": "essenceofminecraft:sifter"
+  }
+}

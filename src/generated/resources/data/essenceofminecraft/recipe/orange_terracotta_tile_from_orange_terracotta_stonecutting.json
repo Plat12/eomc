@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:orange_terracotta",
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:orange_terracotta_tile"
+  }
+}

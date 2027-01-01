@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:luminary",
+  "key": {
+    "C": "#c:chains",
+    "D": "minecraft:diamond",
+    "T": "minecraft:tinted_glass"
+  },
+  "pattern": [
+    " C ",
+    "DTD",
+    "D D"
+  ],
+  "result": {
+    "id": "essenceofminecraft:luminary"
+  }
+}

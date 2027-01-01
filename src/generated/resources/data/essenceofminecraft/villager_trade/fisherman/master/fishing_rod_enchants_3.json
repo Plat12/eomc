@@ -1,0 +1,24 @@
+{
+  "additional_wants": {
+    "id": "minecraft:fishing_rod"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:trader_enchant_randomly",
+    "allow_treasure": true,
+    "count": 3
+  },
+  "gives": {
+    "id": "minecraft:fishing_rod"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 64,
+      "min": 32
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

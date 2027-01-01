@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "pink_dye",
+  "ingredients": [
+    "minecraft:pink_dye",
+    "essenceofminecraft:tinctoria_bulb_rainbow"
+  ],
+  "result": {
+    "count": 33,
+    "id": "minecraft:pink_dye"
+  }
+}

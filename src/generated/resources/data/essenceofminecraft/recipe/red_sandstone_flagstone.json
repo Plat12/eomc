@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:red_sandstone_flagstone",
+  "key": {
+    "S": "minecraft:red_sandstone"
+  },
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "result": {
+    "count": 2,
+    "id": "essenceofminecraft:red_sandstone_flagstone"
+  }
+}

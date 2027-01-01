@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_essenceofminecraft:soulstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:soulstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:soulstone_bricks_wall_from_soulstone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_essenceofminecraft:soulstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:soulstone_bricks_wall_from_soulstone_stonecutting"
+    ]
+  }
+}

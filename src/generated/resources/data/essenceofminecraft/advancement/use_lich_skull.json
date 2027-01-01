@@ -1,0 +1,42 @@
+{
+  "parent": "essenceofminecraft:see_raiser_revive",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_lich_skull",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_lich_skull.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "components": {
+        "essenceofminecraft:stored_deaths": {
+          "capacity": 1,
+          "deaths": [
+            {
+              "corpseData": {},
+              "location": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      },
+      "id": "essenceofminecraft:lich_skull"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_lich_skull"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

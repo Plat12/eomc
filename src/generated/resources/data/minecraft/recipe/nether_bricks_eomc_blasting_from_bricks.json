@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 500,
+  "group": "nether_bricks",
+  "ingredient": "minecraft:bricks",
+  "result": {
+    "id": "minecraft:nether_bricks"
+  }
+}

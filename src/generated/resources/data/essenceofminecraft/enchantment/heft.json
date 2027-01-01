@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.heft"
+  },
+  "effects": {
+    "essenceofminecraft:grappling_tow": {}
+  },
+  "max_cost": {
+    "base": 53,
+    "per_level_above_first": 36
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 17,
+    "per_level_above_first": 12
+  },
+  "slots": [
+    "hand"
+  ],
+  "supported_items": "#essenceofminecraft:enchantable_grappling",
+  "weight": 3
+}

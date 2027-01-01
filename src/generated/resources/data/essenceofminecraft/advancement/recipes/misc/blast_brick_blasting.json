@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minecraft:smooth_basalt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:smooth_basalt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "essenceofminecraft:blast_brick_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minecraft:smooth_basalt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "essenceofminecraft:blast_brick_blasting"
+    ]
+  }
+}

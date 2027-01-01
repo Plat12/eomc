@@ -1,0 +1,10 @@
+{
+  "amount": 3,
+  "random_sequence": "minecraft:trade_set/fisherman/level_2",
+  "trades": [
+    "essenceofminecraft:fisherman/apprentice/dried_kelp",
+    "essenceofminecraft:fisherman/apprentice/cooked_cod",
+    "essenceofminecraft:fisherman/apprentice/cooked_salmon",
+    "essenceofminecraft:fisherman/apprentice/ink_sac"
+  ]
+}

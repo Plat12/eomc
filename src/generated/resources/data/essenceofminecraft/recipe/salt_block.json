@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:salt_block",
+  "key": {
+    "S": "essenceofminecraft:salt_dust"
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "result": {
+    "id": "essenceofminecraft:salt_block"
+  }
+}

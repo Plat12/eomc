@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:witherstorm",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "witherstorm.png",
+    "translate": "painting.minecraft.witherstorm.title"
+  },
+  "width": 7
+}

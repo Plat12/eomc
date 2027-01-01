@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "essenceofminecraft:item/revenant_scrap",
+    "tints": [
+      {
+        "type": "essenceofminecraft:revenant_scrap"
+      }
+    ]
+  }
+}

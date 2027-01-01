@@ -1,0 +1,15 @@
+{
+  "type": "essenceofminecraft:add_item",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/sculk"
+  },
+  "items_with_chances": [
+    {
+      "chance": 1.0,
+      "item": "essenceofminecraft:mystic_essence",
+      "max_count": 1,
+      "min_count": 0
+    }
+  ]
+}

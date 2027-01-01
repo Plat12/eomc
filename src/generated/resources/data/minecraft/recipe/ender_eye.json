@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ender_eye",
+  "key": {
+    "G": "essenceofminecraft:void_glass_shard",
+    "P": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "GGG",
+    "GPG",
+    "GGG"
+  ],
+  "result": {
+    "id": "minecraft:ender_eye"
+  }
+}

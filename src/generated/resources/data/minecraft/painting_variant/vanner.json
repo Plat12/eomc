@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:vanner",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "vanner.png",
+    "translate": "painting.minecraft.vanner.title"
+  },
+  "width": 3
+}

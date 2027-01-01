@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:folken",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "folken.png",
+    "translate": "painting.minecraft.folken.title"
+  },
+  "width": 2
+}

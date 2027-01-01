@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:story/deflect_arrow",
+  "criteria": {
+    "manual_0": {
+      "conditions": "rebound_bounce",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.rebound_bounce.description"
+    },
+    "icon": {
+      "id": "minecraft:slime_ball"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.rebound_bounce"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

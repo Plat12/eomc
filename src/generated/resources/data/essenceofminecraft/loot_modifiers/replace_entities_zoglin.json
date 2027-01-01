@@ -1,0 +1,27 @@
+{
+  "type": "essenceofminecraft:replace_loot",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:entities/zoglin"
+  },
+  "item_loot_config": [
+    {
+      "chance": 0.25,
+      "item": "essenceofminecraft:zoglin_shank",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.125,
+      "item": "essenceofminecraft:zoglin_shank",
+      "max_count": 1,
+      "min_count": 1
+    },
+    {
+      "chance": 0.0625,
+      "item": "essenceofminecraft:zoglin_shank",
+      "max_count": 1,
+      "min_count": 1
+    }
+  ]
+}

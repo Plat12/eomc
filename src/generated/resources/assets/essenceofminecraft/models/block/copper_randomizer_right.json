@@ -1,0 +1,12 @@
+{
+  "parent": "essenceofminecraft:block/copper_randomizer",
+  "textures": {
+    "down": "essenceofminecraft:block/copper_randomizer_top_right",
+    "east": "essenceofminecraft:block/copper_randomizer_side_on",
+    "north": "essenceofminecraft:block/copper_randomizer_side",
+    "particle": "essenceofminecraft:block/copper_randomizer_top",
+    "south": "essenceofminecraft:block/copper_randomizer_back_on",
+    "up": "essenceofminecraft:block/copper_randomizer_top_right",
+    "west": "essenceofminecraft:block/copper_randomizer_side"
+  }
+}

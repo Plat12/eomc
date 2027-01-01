@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:ancient_bricks",
+  "key": {
+    "#": "essenceofminecraft:ancient_brick"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:ancient_bricks"
+  }
+}

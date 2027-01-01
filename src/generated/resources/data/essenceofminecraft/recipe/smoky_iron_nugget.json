@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "essenceofminecraft:smoky_iron_nugget",
+  "ingredients": [
+    "essenceofminecraft:smoky_iron_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "essenceofminecraft:smoky_iron_nugget"
+  }
+}

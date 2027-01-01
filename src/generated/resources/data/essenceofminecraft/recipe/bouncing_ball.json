@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "essenceofminecraft:bouncing_ball",
+  "ingredients": [
+    "minecraft:glow_ink_sac",
+    "essenceofminecraft:sulfur_ball"
+  ],
+  "result": {
+    "id": "essenceofminecraft:bouncing_ball"
+  }
+}

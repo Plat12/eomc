@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "essenceofminecraft:block/netherrack_flagstone"
+      },
+      {
+        "model": "essenceofminecraft:block/netherrack_flagstone",
+        "y": 90
+      },
+      {
+        "model": "essenceofminecraft:block/netherrack_flagstone",
+        "y": 180
+      },
+      {
+        "model": "essenceofminecraft:block/netherrack_flagstone",
+        "y": 270
+      }
+    ]
+  }
+}

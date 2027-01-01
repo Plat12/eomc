@@ -1,0 +1,139 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:range_dispatch",
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_0"
+            },
+            "threshold": 0.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_1"
+            },
+            "threshold": 1.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_2"
+            },
+            "threshold": 2.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_3"
+            },
+            "threshold": 3.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_4"
+            },
+            "threshold": 4.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_5"
+            },
+            "threshold": 5.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_6"
+            },
+            "threshold": 6.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_7"
+            },
+            "threshold": 7.0
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "essenceofminecraft:item/nodule_0"
+        },
+        "property": "essenceofminecraft:ore_nodule_cracks"
+      },
+      {
+        "type": "minecraft:range_dispatch",
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_coal"
+            },
+            "threshold": 0.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_copper"
+            },
+            "threshold": 1.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_iron"
+            },
+            "threshold": 2.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_lapis"
+            },
+            "threshold": 3.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_redstone"
+            },
+            "threshold": 4.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_gold"
+            },
+            "threshold": 5.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_emerald"
+            },
+            "threshold": 6.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/nodule_sliver_diamond"
+            },
+            "threshold": 7.0
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "essenceofminecraft:item/nodule_sliver_coal"
+        },
+        "property": "essenceofminecraft:ore_nodule_tier"
+      }
+    ]
+  }
+}

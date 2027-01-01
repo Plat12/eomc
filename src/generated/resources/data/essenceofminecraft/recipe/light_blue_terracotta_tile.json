@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:light_blue_terracotta_tile",
+  "ingredients": [
+    "minecraft:light_blue_terracotta"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:light_blue_terracotta_tile"
+  }
+}

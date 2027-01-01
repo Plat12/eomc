@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:snail_shell",
+  "key": {
+    "S": "essenceofminecraft:snail_shell_shard"
+  },
+  "pattern": [
+    "SSS",
+    "S S",
+    "SSS"
+  ],
+  "result": {
+    "id": "essenceofminecraft:snail_shell"
+  }
+}

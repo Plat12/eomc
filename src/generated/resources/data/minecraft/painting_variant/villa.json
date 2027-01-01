@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:villa",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "villa.png",
+    "translate": "painting.minecraft.villa.title"
+  },
+  "width": 4
+}

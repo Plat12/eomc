@@ -1,0 +1,34 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.capacity"
+  },
+  "effects": {
+    "essenceofminecraft:bundle_capacity_multiplier": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 68,
+    "per_level_above_first": 83
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 22,
+    "per_level_above_first": 27
+  },
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#minecraft:bundles",
+  "weight": 3
+}

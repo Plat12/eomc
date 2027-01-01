@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:red_nether_brick_tile",
+  "ingredients": [
+    "minecraft:red_nether_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:red_nether_brick_tile"
+  }
+}

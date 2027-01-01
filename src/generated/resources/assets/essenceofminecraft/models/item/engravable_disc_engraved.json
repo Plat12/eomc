@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "essenceofminecraft:item/engravable_disc_engraved_overlay_1",
+    "layer1": "essenceofminecraft:item/engravable_disc_engraved_overlay_2",
+    "layer2": "essenceofminecraft:item/engravable_disc_engraved"
+  }
+}

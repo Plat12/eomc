@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:sandstone_tile",
+  "ingredients": [
+    "minecraft:smooth_sandstone"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:sandstone_tile"
+  }
+}

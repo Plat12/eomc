@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "essenceofminecraft:block/soulstone"
+    },
+    "powered=true": {
+      "model": "essenceofminecraft:block/soulstone_active"
+    }
+  }
+}

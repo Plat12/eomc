@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:wrench",
+  "key": {
+    "C": "#c:ingots/copper",
+    "N": "#c:nuggets/copper"
+  },
+  "pattern": [
+    " N ",
+    " CN",
+    "C  "
+  ],
+  "result": {
+    "id": "essenceofminecraft:wrench"
+  }
+}

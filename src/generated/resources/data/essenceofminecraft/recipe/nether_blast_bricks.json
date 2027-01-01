@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:nether_blast_bricks",
+  "key": {
+    "b": "essenceofminecraft:blast_brick",
+    "n": "minecraft:polished_blackstone_bricks"
+  },
+  "pattern": [
+    "bbb",
+    "nnn",
+    "bbb"
+  ],
+  "result": {
+    "count": 5,
+    "id": "essenceofminecraft:nether_blast_bricks"
+  }
+}

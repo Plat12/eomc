@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 1350,
+  "group": "gold_block",
+  "ingredient": "#c:storage_blocks/raw_gold",
+  "result": {
+    "id": "minecraft:gold_block"
+  }
+}

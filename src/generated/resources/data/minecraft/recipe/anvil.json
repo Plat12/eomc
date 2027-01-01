@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "anvil",
+  "key": {
+    "H": "essenceofminecraft:hammerblend"
+  },
+  "pattern": [
+    "HHH",
+    " H ",
+    " H "
+  ],
+  "result": {
+    "id": "minecraft:anvil"
+  }
+}

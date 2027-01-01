@@ -1,0 +1,23 @@
+{
+  "additional_wants": {
+    "id": "minecraft:bucket"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_tropical_fish_variant"
+  },
+  "gives": {
+    "id": "minecraft:tropical_fish_bucket"
+  },
+  "max_uses": 6,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 8,
+      "min": 4
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 15
+}

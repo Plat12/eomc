@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:volition",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "volition.png",
+    "translate": "painting.minecraft.volition.title"
+  },
+  "width": 3
+}

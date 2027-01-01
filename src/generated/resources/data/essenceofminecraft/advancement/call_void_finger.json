@@ -1,0 +1,27 @@
+{
+  "parent": "essenceofminecraft:see_void_finger",
+  "criteria": {
+    "manual_0": {
+      "conditions": "call_void_finger",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.call_void_finger.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "essenceofminecraft:void_glass_block"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.call_void_finger"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

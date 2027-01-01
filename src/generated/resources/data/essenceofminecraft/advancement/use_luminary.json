@@ -1,0 +1,31 @@
+{
+  "parent": "essenceofminecraft:allay_in_luminary",
+  "criteria": {
+    "manual_0": {
+      "conditions": "use_luminary",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.use_luminary.description"
+    },
+    "icon": {
+      "components": {
+        "essenceofminecraft:stored_allays": [
+          ""
+        ]
+      },
+      "id": "essenceofminecraft:luminary"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.use_luminary"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

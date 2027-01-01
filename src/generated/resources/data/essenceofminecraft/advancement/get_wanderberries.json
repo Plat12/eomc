@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:husbandry/plant_any_sniffer_seed",
+  "criteria": {
+    "wanderberries": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:wanderberries"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_wanderberries.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:wanderberries"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_wanderberries"
+    }
+  },
+  "requirements": [
+    [
+      "wanderberries"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

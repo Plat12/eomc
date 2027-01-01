@@ -1,0 +1,46 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "essenceofminecraft:item/firework",
+        "tints": [
+          {
+            "type": "essenceofminecraft:firework_top"
+          },
+          {
+            "type": "essenceofminecraft:firework_middle"
+          },
+          {
+            "type": "essenceofminecraft:firework_bottom"
+          }
+        ]
+      },
+      {
+        "type": "minecraft:range_dispatch",
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/firework_length_1"
+            },
+            "threshold": 1.0
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/firework_length_2"
+            },
+            "threshold": 2.0
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/air"
+        },
+        "property": "essenceofminecraft:firework_fuse_length"
+      }
+    ]
+  }
+}

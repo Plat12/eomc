@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 5400,
+  "group": "essenceofminecraft:soulstone",
+  "ingredient": "minecraft:soul_soil",
+  "result": {
+    "id": "essenceofminecraft:soulstone"
+  }
+}

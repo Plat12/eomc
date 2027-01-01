@@ -1,0 +1,32 @@
+{
+  "parent": "essenceofminecraft:activate_blast_furnace",
+  "criteria": {
+    "hammerblend": {
+      "conditions": {
+        "items": [
+          {
+            "items": "essenceofminecraft:hammerblend"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.get_hammerblend.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:hammerblend"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.get_hammerblend"
+    }
+  },
+  "requirements": [
+    [
+      "hammerblend"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

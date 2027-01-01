@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "essenceofminecraft:block/nether_blast_bricks",
+    "side": "essenceofminecraft:block/nether_blast_bricks",
+    "top": "essenceofminecraft:block/nether_blast_bricks"
+  }
+}

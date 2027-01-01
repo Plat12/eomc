@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:mill",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "mill.png",
+    "translate": "painting.minecraft.mill.title"
+  },
+  "width": 4
+}

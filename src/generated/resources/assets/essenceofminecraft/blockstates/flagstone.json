@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "essenceofminecraft:block/flagstone"
+      },
+      {
+        "model": "essenceofminecraft:block/flagstone",
+        "y": 90
+      },
+      {
+        "model": "essenceofminecraft:block/flagstone",
+        "y": 180
+      },
+      {
+        "model": "essenceofminecraft:block/flagstone",
+        "y": 270
+      }
+    ]
+  }
+}

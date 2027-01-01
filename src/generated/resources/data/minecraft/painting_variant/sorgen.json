@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:sorgen",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "sorgen.png",
+    "translate": "painting.minecraft.sorgen.title"
+  },
+  "width": 3
+}

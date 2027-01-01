@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "essenceofminecraft:warped_floorboards",
+  "key": {
+    "#": "minecraft:warped_planks"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "count": 3,
+    "id": "essenceofminecraft:warped_floorboards"
+  }
+}

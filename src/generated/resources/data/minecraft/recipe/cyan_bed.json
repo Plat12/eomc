@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "cyan_bed",
+  "key": {
+    "C": "minecraft:clock",
+    "P": "#minecraft:planks",
+    "W": "minecraft:cyan_wool"
+  },
+  "pattern": [
+    " C ",
+    "WWW",
+    "PPP"
+  ],
+  "result": {
+    "id": "minecraft:cyan_bed"
+  }
+}

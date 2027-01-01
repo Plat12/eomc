@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "criteria": {
+    "manual_0": {
+      "conditions": "ferment_wine",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.ferment_wine.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:cask"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.ferment_wine"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

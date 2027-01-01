@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombie_villager",
+    "minecraft:wither_skeleton",
+    "minecraft:vindicator",
+    "minecraft:piglin",
+    "minecraft:spider",
+    "minecraft:cave_spider"
+  ]
+}

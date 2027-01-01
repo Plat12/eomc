@@ -1,0 +1,11 @@
+{
+  "type": "essenceofminecraft:replace_specific",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/shipwreck_supply"
+  },
+  "maxCount": 3,
+  "minCount": 1,
+  "replacementItem": "minecraft:iron_ingot",
+  "targetItem": "minecraft:iron_horse_armor"
+}

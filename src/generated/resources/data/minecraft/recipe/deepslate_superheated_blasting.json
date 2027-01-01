@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:superheated_blasting",
+  "cookingtime": 2700,
+  "group": "deepslate",
+  "ingredient": "minecraft:tuff",
+  "result": {
+    "id": "minecraft:deepslate"
+  }
+}

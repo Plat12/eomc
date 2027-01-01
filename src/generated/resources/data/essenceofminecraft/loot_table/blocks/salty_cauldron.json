@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cauldron"
+        }
+      ],
+      "name": "essenceofminecraft:salty_cauldron_self",
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 3
+          },
+          "name": "essenceofminecraft:salt_dust"
+        }
+      ],
+      "name": "essenceofminecraft:salty_cauldron_salt",
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/salty_cauldron"
+}

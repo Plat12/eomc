@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "charge_state=empty": {
+      "model": "essenceofminecraft:block/accumulator"
+    },
+    "charge_state=full": {
+      "model": "essenceofminecraft:block/accumulator_charged"
+    },
+    "charge_state=half": {
+      "model": "essenceofminecraft:block/accumulator_charged_half"
+    },
+    "charge_state=quarter": {
+      "model": "essenceofminecraft:block/accumulator_charged_quarter"
+    }
+  }
+}

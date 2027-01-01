@@ -1,0 +1,7 @@
+{
+  "break_sound": "essenceofminecraft:chalk_erase",
+  "fall_sound": "minecraft:block.stone.fall",
+  "hit_sound": "minecraft:block.stone.hit",
+  "place_sound": "essenceofminecraft:chalk_write",
+  "step_sound": "minecraft:block.stone.step"
+}

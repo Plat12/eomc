@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:dreamland",
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "fallback": "dreamland.png",
+    "translate": "painting.minecraft.dreamland.title"
+  },
+  "width": 5
+}

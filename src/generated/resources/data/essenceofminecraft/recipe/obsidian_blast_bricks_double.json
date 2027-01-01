@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:obsidian_blast_bricks",
+  "key": {
+    "N": "essenceofminecraft:nether_blast_bricks",
+    "O": "minecraft:crying_obsidian"
+  },
+  "pattern": [
+    "NN",
+    "OO",
+    "NN"
+  ],
+  "result": {
+    "count": 2,
+    "id": "essenceofminecraft:obsidian_blast_bricks"
+  }
+}

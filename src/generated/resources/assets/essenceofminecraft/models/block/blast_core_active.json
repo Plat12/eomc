@@ -1,0 +1,9 @@
+{
+  "parent": "essenceofminecraft:block/blast_core",
+  "textures": {
+    "bottom": "essenceofminecraft:block/blast_core_bottom_hot",
+    "front": "essenceofminecraft:block/blast_core_front_active",
+    "side": "essenceofminecraft:block/blast_core_side_hot",
+    "top": "essenceofminecraft:block/blast_core_top_hot"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "anvil_cost": 7,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.evasion"
+  },
+  "effects": {
+    "essenceofminecraft:dodge_chance": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 0.01,
+            "per_level_above_first": 0.01
+          }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 128,
+    "per_level_above_first": 68
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 42,
+    "per_level_above_first": 22
+  },
+  "slots": [
+    "armor"
+  ],
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 2
+}

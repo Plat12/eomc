@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:knight",
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "fallback": "knight.png",
+    "translate": "painting.minecraft.knight.title"
+  },
+  "width": 3
+}

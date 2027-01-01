@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "variant=crimson": {
+      "model": "essenceofminecraft:block/firefly_jar_crimson"
+    },
+    "variant=end": {
+      "model": "essenceofminecraft:block/firefly_jar_end"
+    },
+    "variant=lush": {
+      "model": "essenceofminecraft:block/firefly_jar_lush"
+    },
+    "variant=mushroom": {
+      "model": "essenceofminecraft:block/firefly_jar_mushroom"
+    },
+    "variant=normal": {
+      "model": "essenceofminecraft:block/firefly_jar_normal"
+    },
+    "variant=pale": {
+      "model": "essenceofminecraft:block/firefly_jar_pale"
+    },
+    "variant=sculk": {
+      "model": "essenceofminecraft:block/firefly_jar_sculk"
+    },
+    "variant=soul": {
+      "model": "essenceofminecraft:block/firefly_jar_soul"
+    },
+    "variant=warped": {
+      "model": "essenceofminecraft:block/firefly_jar_warped"
+    }
+  }
+}

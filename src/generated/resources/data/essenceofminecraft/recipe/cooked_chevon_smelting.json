@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "group": "essenceofminecraft:cooked_chevon",
+  "ingredient": "essenceofminecraft:raw_chevon",
+  "result": {
+    "id": "essenceofminecraft:cooked_chevon"
+  }
+}

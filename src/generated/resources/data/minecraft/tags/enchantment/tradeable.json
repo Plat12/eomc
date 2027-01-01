@@ -1,0 +1,96 @@
+{
+  "values": [
+    {
+      "id": "essenceofminecraft:ascent",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:ballast",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:ballista",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:bulwark",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:capacity",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:evasion",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:fracture",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:freezing_aspect",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:frost",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:grasp",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:luck",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:magic_protection",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:overkill",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:persistence",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:rampart",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:rapidity",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:rebound",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:restoration",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:returnal",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:revenant",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:ricochet",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:temper",
+      "required": false
+    },
+    {
+      "id": "essenceofminecraft:vault",
+      "required": false
+    }
+  ]
+}

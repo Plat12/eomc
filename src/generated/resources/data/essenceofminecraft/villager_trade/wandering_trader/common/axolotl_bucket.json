@@ -1,0 +1,19 @@
+{
+  "additional_wants": {
+    "id": "minecraft:bucket"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_axolotl_variant"
+  },
+  "gives": {
+    "id": "minecraft:axolotl_bucket"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

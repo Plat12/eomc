@@ -1,0 +1,113 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "normal"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "lush"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_lush"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "sculk"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_sculk"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "pale"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_pale"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "crimson"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_crimson"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "warped"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_warped"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "soul"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_soul"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "end"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_end"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "essenceofminecraft:firefly_jar",
+            "state": {
+              "variant": "mushroom"
+            }
+          },
+          "name": "essenceofminecraft:firefly_jar_mushroom"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "essenceofminecraft:blocks/firefly_jar"
+}

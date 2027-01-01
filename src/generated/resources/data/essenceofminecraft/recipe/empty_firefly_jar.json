@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:empty_firefly_jar",
+  "key": {
+    "B": "#minecraft:wooden_buttons",
+    "G": "minecraft:glass",
+    "L": "minecraft:glow_lichen",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SBS",
+    "GLG",
+    " G "
+  ],
+  "result": {
+    "id": "essenceofminecraft:empty_firefly_jar"
+  }
+}

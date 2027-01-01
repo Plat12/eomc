@@ -1,0 +1,35 @@
+{
+  "anvil_cost": 7,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.homing"
+  },
+  "effects": {
+    "essenceofminecraft:arrow_homing_power": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "exclusive_set": "minecraft:infinity",
+  "max_cost": {
+    "base": 83,
+    "per_level_above_first": 38
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 27,
+    "per_level_above_first": 12
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#essenceofminecraft:enchantable_arrow",
+  "weight": 1
+}

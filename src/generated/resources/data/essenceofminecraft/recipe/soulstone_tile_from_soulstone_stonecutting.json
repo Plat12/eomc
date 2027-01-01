@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "essenceofminecraft:soulstone",
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:soulstone_tile"
+  }
+}

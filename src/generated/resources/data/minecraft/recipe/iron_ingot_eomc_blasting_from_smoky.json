@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 300,
+  "group": "iron_ingot",
+  "ingredient": "essenceofminecraft:smoky_iron_nugget",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  }
+}

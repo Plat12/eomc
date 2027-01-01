@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "iron_horse_armor",
+  "key": {
+    "L": "minecraft:leather",
+    "i": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "i i",
+    "iLi",
+    "i i"
+  ],
+  "result": {
+    "id": "minecraft:iron_horse_armor"
+  }
+}

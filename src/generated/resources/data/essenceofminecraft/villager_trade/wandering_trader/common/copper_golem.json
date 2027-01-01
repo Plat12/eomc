@@ -1,0 +1,21 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:set_item_from_holder_set",
+    "items": [
+      "minecraft:copper_golem_statue",
+      "minecraft:exposed_copper_golem_statue",
+      "minecraft:weathered_copper_golem_statue",
+      "minecraft:oxidized_copper_golem_statue"
+    ]
+  },
+  "gives": {
+    "id": "minecraft:copper_golem_statue"
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

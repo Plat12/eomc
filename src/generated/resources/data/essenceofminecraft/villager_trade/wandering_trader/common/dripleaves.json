@@ -1,0 +1,35 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": [
+    {
+      "type": "essenceofminecraft:set_item_from_holder_set",
+      "items": [
+        "minecraft:big_dripleaf",
+        "minecraft:small_dripleaf"
+      ]
+    },
+    {
+      "type": "minecraft:set_count",
+      "count": 8
+    }
+  ],
+  "gives": {
+    "id": "minecraft:big_dripleaf"
+  },
+  "max_uses": 16,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": {
+        "type": "neoforge:not",
+        "value": "minecraft:lush_caves"
+      }
+    }
+  },
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 0
+}

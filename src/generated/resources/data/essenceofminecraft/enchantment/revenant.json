@@ -1,0 +1,27 @@
+{
+  "anvil_cost": 7,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.revenant"
+  },
+  "effects": {
+    "essenceofminecraft:become_scrap_on_break": {}
+  },
+  "exclusive_set": [
+    "minecraft:mending",
+    "essenceofminecraft:persistence"
+  ],
+  "max_cost": {
+    "base": 143,
+    "per_level_above_first": 83
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 47,
+    "per_level_above_first": 27
+  },
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#minecraft:enchantable/durability",
+  "weight": 1
+}

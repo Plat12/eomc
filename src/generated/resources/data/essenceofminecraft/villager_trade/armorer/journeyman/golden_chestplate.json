@@ -1,0 +1,24 @@
+{
+  "additional_wants": {
+    "id": "minecraft:golden_chestplate"
+  },
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "essenceofminecraft:trader_enchant_randomly",
+    "count": 2
+  },
+  "gives": {
+    "id": "minecraft:golden_chestplate"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 18,
+      "min": 12
+    },
+    "id": "minecraft:emerald"
+  },
+  "xp": 10
+}

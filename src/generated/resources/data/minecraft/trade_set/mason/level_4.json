@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/mason/level_4",
+  "trades": [
+    "essenceofminecraft:mason/expert/quartz_block",
+    "essenceofminecraft:mason/expert/blast_brick"
+  ]
+}

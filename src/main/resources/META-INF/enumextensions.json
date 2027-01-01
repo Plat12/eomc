@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/gui/Hud$HeartType",
+      "name": "ESSENCEOFMINECRAFT_UNDEAD",
+      "constructor": "(Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;Lnet/minecraft/resources/Identifier;)V",
+      "parameters": {
+        "class": "net/plat12/essenceofminecraft/gui/ui/ModHeartTypes",
+        "field": "UNDEAD"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ESSENCEOFMINECRAFT_LEGENDARY",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "net/plat12/essenceofminecraft/item/ModRarities",
+        "field": "LEGENDARY"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ESSENCEOFMINECRAFT_MYTHIC",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "net/plat12/essenceofminecraft/item/ModRarities",
+        "field": "MYTHIC"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ESSENCEOFMINECRAFT_UNOBTAINABLE",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "net/plat12/essenceofminecraft/item/ModRarities",
+        "field": "UNOBTAINABLE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "essenceofminecraft:discover_enchantment",
+  "criteria": {
+    "manual_0": {
+      "conditions": "discover_all_enchantments",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.discover_all_enchantments.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "minecraft:chiseled_bookshelf"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.discover_all_enchantments"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:snault",
+  "key": {
+    "C": "minecraft:barrel",
+    "S": "essenceofminecraft:snail_shell"
+  },
+  "pattern": [
+    "C",
+    "S",
+    "C"
+  ],
+  "result": {
+    "id": "essenceofminecraft:snault"
+  }
+}

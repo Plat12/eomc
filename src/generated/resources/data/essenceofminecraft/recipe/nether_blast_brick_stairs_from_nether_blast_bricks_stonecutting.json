@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "essenceofminecraft:nether_blast_bricks",
+  "result": {
+    "id": "essenceofminecraft:nether_blast_brick_stairs"
+  }
+}

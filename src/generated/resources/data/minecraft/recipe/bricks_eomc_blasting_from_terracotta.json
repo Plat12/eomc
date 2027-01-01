@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 400,
+  "group": "bricks",
+  "ingredient": "minecraft:terracotta",
+  "result": {
+    "id": "minecraft:bricks"
+  }
+}

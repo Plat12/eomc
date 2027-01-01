@@ -1,0 +1,9 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/mason/level_3",
+  "trades": [
+    "essenceofminecraft:mason/journeyman/flagstones",
+    "essenceofminecraft:mason/journeyman/glazed_terracotta",
+    "essenceofminecraft:mason/journeyman/terracotta"
+  ]
+}

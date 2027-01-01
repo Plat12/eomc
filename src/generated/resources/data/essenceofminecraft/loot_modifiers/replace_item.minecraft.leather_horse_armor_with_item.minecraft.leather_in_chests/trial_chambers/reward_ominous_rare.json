@@ -1,0 +1,11 @@
+{
+  "type": "essenceofminecraft:replace_specific",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous_rare"
+  },
+  "maxCount": 3,
+  "minCount": 1,
+  "replacementItem": "minecraft:leather",
+  "targetItem": "minecraft:leather_horse_armor"
+}

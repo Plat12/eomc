@@ -1,0 +1,9 @@
+{
+  "type": "essenceofminecraft:custom_blasting",
+  "cookingtime": 100,
+  "group": "clay",
+  "ingredient": "minecraft:mud",
+  "result": {
+    "id": "minecraft:clay"
+  }
+}

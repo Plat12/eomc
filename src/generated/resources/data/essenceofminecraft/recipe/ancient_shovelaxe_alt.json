@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:ancient_shovelaxe",
+  "key": {
+    "#": "essenceofminecraft:ancient_fragment_shovel",
+    "E": "essenceofminecraft:ancient_fragment_axe",
+    "O": "essenceofminecraft:ancient_fragment_handle"
+  },
+  "pattern": [
+    " # ",
+    " OE",
+    "O  "
+  ],
+  "result": {
+    "id": "essenceofminecraft:ancient_shovelaxe"
+  }
+}

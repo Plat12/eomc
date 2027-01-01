@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:soulstone_bricks",
+  "key": {
+    "C": "essenceofminecraft:soulstone"
+  },
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:soulstone_bricks"
+  }
+}

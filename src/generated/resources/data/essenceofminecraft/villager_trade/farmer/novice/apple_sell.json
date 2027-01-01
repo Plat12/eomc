@@ -1,0 +1,24 @@
+{
+  "double_trade_price_enchantments": "#minecraft:treasure",
+  "given_item_modifier": {
+    "type": "minecraft:set_count",
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 4,
+      "min": 2
+    }
+  },
+  "gives": {
+    "id": "minecraft:apple"
+  },
+  "max_uses": 16,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": {
+      "type": "minecraft:uniform",
+      "max": 3,
+      "min": 2
+    },
+    "id": "minecraft:emerald"
+  }
+}

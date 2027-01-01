@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "green_bed",
+  "key": {
+    "C": "minecraft:clock",
+    "P": "#minecraft:planks",
+    "W": "minecraft:green_wool"
+  },
+  "pattern": [
+    " C ",
+    "WWW",
+    "PPP"
+  ],
+  "result": {
+    "id": "minecraft:green_bed"
+  }
+}

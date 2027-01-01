@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "essenceofminecraft:ancient_pickaxeshovel",
+  "key": {
+    "#": "essenceofminecraft:ancient_fragment_shovel",
+    "E": "essenceofminecraft:ancient_fragment_pickaxe",
+    "I": "essenceofminecraft:ancient_fragment_handle"
+  },
+  "pattern": [
+    " # ",
+    " IE",
+    "I  "
+  ],
+  "result": {
+    "id": "essenceofminecraft:ancient_pickaxeshovel"
+  }
+}

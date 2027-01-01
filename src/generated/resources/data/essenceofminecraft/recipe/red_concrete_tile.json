@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:red_concrete_tile",
+  "ingredients": [
+    "minecraft:red_concrete"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:red_concrete_tile"
+  }
+}

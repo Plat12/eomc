@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "essenceofminecraft:block/cheese_cauldron_0"
+    },
+    "age=1": {
+      "model": "essenceofminecraft:block/cheese_cauldron_1"
+    },
+    "age=2": {
+      "model": "essenceofminecraft:block/cheese_cauldron_2"
+    },
+    "age=3": {
+      "model": "essenceofminecraft:block/cheese_cauldron_3"
+    }
+  }
+}

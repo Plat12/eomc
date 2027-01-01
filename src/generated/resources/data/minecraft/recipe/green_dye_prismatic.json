@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "green_dye",
+  "ingredients": [
+    "essenceofminecraft:tinctoria_bulb_rainbow",
+    "minecraft:green_dye"
+  ],
+  "result": {
+    "count": 33,
+    "id": "minecraft:green_dye"
+  }
+}

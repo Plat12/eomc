@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:husbandry/allay_deliver_item_to_player",
+  "criteria": {
+    "manual_0": {
+      "conditions": "allay_in_luminary",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.allay_in_luminary.description"
+    },
+    "icon": {
+      "components": {
+        "essenceofminecraft:stored_allays": [
+          ""
+        ]
+      },
+      "id": "essenceofminecraft:luminary"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.allay_in_luminary"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

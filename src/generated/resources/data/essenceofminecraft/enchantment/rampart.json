@@ -1,0 +1,35 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.essenceofminecraft.rampart"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.05,
+          "per_level_above_first": 0.05
+        },
+        "attribute": "minecraft:knockback_resistance",
+        "id": "essenceofminecraft:rampart_knockback_resistance",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "exclusive_set": "essenceofminecraft:temper",
+  "max_cost": {
+    "base": 57,
+    "per_level_above_first": 29
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 19,
+    "per_level_above_first": 9
+  },
+  "slots": [
+    "armor"
+  ],
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 5
+}

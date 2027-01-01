@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "essenceofminecraft:chiseled_soulstone_bricks",
+  "key": {
+    "R": "essenceofminecraft:soulstone_bricks",
+    "S": "essenceofminecraft:soul_powder_dust"
+  },
+  "pattern": [
+    "SSS",
+    "SRS",
+    "SSS"
+  ],
+  "result": {
+    "id": "essenceofminecraft:chiseled_soulstone_bricks"
+  }
+}

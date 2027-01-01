@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:packed_ice_brick_tile",
+  "ingredients": [
+    "minecraft:packed_ice_bricks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "essenceofminecraft:packed_ice_brick_tile"
+  }
+}

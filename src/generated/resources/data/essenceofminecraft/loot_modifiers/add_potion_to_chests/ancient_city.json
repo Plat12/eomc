@@ -1,0 +1,10 @@
+{
+  "type": "essenceofminecraft:add_potion",
+  "chance": 0.03333333333333333,
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/ancient_city"
+  },
+  "max_count": 8,
+  "min_count": 1
+}

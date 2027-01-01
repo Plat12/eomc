@@ -1,0 +1,26 @@
+{
+  "parent": "essenceofminecraft:play_goat_horn",
+  "criteria": {
+    "manual_0": {
+      "conditions": "item.essenceofminecraft.copper_trumpet",
+      "trigger": "essenceofminecraft:manual_trigger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.essenceofminecraft.play_copper_trumpet.description"
+    },
+    "icon": {
+      "id": "essenceofminecraft:copper_trumpet"
+    },
+    "title": {
+      "translate": "advancement.essenceofminecraft.play_copper_trumpet"
+    }
+  },
+  "requirements": [
+    [
+      "manual_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

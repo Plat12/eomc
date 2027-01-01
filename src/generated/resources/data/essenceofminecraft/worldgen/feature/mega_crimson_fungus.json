@@ -1,0 +1,20 @@
+{
+  "type": "essenceofminecraft:mega_fungus",
+  "cap_count": 1,
+  "cap_height": 5,
+  "cap_radius": 7,
+  "decor": "minecraft:shroomlight",
+  "has_weeping_vines": true,
+  "hat": "minecraft:nether_wart_block",
+  "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 24,
+    "min_inclusive": 16
+  },
+  "side_cap_count": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 3,
+    "min_inclusive": 2
+  },
+  "stem": "minecraft:crimson_stem"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:dog",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "dog.png",
+    "translate": "painting.minecraft.dog.title"
+  },
+  "width": 4
+}

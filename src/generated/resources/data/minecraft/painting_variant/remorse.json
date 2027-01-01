@@ -1,0 +1,10 @@
+{
+  "asset_id": "minecraft:remorse",
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "fallback": "remorse.png",
+    "translate": "painting.minecraft.remorse.title"
+  },
+  "width": 4
+}

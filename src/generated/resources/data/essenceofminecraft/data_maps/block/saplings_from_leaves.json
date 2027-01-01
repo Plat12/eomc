@@ -1,0 +1,16 @@
+{
+  "values": {
+    "minecraft:acacia_leaves": "minecraft:acacia_sapling",
+    "minecraft:birch_leaves": "minecraft:birch_sapling",
+    "minecraft:cherry_leaves": "minecraft:cherry_sapling",
+    "minecraft:dark_oak_leaves": "minecraft:dark_oak_sapling",
+    "minecraft:jungle_leaves": "minecraft:jungle_sapling",
+    "minecraft:mangrove_leaves": "minecraft:mangrove_propagule",
+    "minecraft:oak_leaves": "minecraft:oak_sapling",
+    "minecraft:orange_poplar_leaves": "minecraft:poplar_sapling",
+    "minecraft:pale_oak_leaves": "minecraft:pale_oak_sapling",
+    "minecraft:red_poplar_leaves": "minecraft:poplar_sapling",
+    "minecraft:spruce_leaves": "minecraft:spruce_sapling",
+    "minecraft:yellow_poplar_leaves": "minecraft:poplar_sapling"
+  }
+}
