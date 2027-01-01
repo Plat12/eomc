@@ -18,8 +18,8 @@
     ]
   },
   "exclusive_set": [
-    "minecraft:fortune",
-    "minecraft:silk_touch"
+    "minecraft:silk_touch",
+    "minecraft:fortune"
   ],
   "max_cost": {
     "base": 128,
@@ -36,10 +36,10 @@
   "supported_items": {
     "type": "neoforge:or",
     "values": [
-      "#minecraft:shovels",
-      "#minecraft:hoes",
+      "#minecraft:axes",
       "#minecraft:pickaxes",
-      "#minecraft:axes"
+      "#minecraft:hoes",
+      "#minecraft:shovels"
     ]
   },
   "weight": 1

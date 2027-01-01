@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "straw_bed",
+  "key": {
+    "C": "minecraft:clock",
+    "H": "minecraft:hay_block"
+  },
+  "pattern": [
+    " C ",
+    "HHH"
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:straw_bed"
+  }
+}

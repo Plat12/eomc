@@ -3,8 +3,8 @@
   "category": "equipment",
   "group": "essenceofminecraft:glowchalk",
   "ingredients": [
-    "minecraft:glow_ink_sac",
-    "minecraft:calcite"
+    "minecraft:calcite",
+    "minecraft:glow_ink_sac"
   ],
   "result": {
     "id": "essenceofminecraft:glowchalk"

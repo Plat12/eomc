@@ -6,12 +6,12 @@
     "minecraft:coal",
     "minecraft:coal",
     "minecraft:coal",
-    "#c:raw_materials/copper",
-    "#c:raw_materials/copper",
-    "#c:raw_materials/copper",
     "#c:raw_materials/iron",
     "#c:raw_materials/iron",
-    "#c:raw_materials/iron"
+    "#c:raw_materials/iron",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/copper"
   ],
   "result": {
     "id": "essenceofminecraft:raw_hammerblend"

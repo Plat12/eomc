@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/shepherd/level_2",
   "trades": [
-    "essenceofminecraft:shepherd/apprentice/shears",
     "essenceofminecraft:shepherd/apprentice/carpet",
+    "essenceofminecraft:shepherd/apprentice/shears",
     "essenceofminecraft:shepherd/apprentice/wool"
   ]
 }

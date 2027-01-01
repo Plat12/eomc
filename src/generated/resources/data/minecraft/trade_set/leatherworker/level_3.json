@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/leatherworker/level_3",
   "trades": [
-    "essenceofminecraft:leatherworker/journeyman/scute",
-    "essenceofminecraft:leatherworker/journeyman/enchanted_leather_armor"
+    "essenceofminecraft:leatherworker/journeyman/enchanted_leather_armor",
+    "essenceofminecraft:leatherworker/journeyman/scute"
   ]
 }

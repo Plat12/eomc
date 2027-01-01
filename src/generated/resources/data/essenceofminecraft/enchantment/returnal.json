@@ -18,9 +18,9 @@
     ]
   },
   "exclusive_set": [
+    "minecraft:piercing",
     "minecraft:infinity",
-    "minecraft:multishot",
-    "minecraft:piercing"
+    "minecraft:multishot"
   ],
   "max_cost": {
     "base": 53,

@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/fletcher/level_1",
   "trades": [
-    "essenceofminecraft:fletcher/novice/flint_buy",
     "essenceofminecraft:fletcher/novice/feather",
+    "essenceofminecraft:fletcher/novice/flint_buy",
     "essenceofminecraft:fletcher/novice/stick"
   ]
 }

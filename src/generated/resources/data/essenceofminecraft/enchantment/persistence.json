@@ -7,8 +7,8 @@
     "essenceofminecraft:persist_on_death": {}
   },
   "exclusive_set": [
-    "minecraft:vanishing_curse",
-    "minecraft:mending"
+    "minecraft:mending",
+    "minecraft:vanishing_curse"
   ],
   "max_cost": {
     "base": 153,

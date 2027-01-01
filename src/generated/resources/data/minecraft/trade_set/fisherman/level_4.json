@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/fisherman/level_4",
   "trades": [
-    "essenceofminecraft:fisherman/expert/nautilus_shell",
     "essenceofminecraft:fisherman/expert/buried_treasure_map",
+    "essenceofminecraft:fisherman/expert/nautilus_shell",
     "essenceofminecraft:fisherman/expert/axolotl_bucket",
     "essenceofminecraft:fisherman/expert/tropical_fish_bucket"
   ]

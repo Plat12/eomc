@@ -2142,6 +2142,15 @@ public class ModRecipeProvider extends VanillaRecipeProvider implements IConditi
                 .unlockedBy(Items.CLOCK)
                 .build();
 
+        shaped()
+                .result(Items.STRAW_BED, 8)
+                .pattern(" C ")
+                .pattern("HHH")
+                .define('C', Items.CLOCK)
+                .define('H', Items.HAY_BLOCK)
+                .unlockedBy(Items.CLOCK)
+                .build();
+
 
         shaped()
                 .result(ModItems.ECHO_BELL)
