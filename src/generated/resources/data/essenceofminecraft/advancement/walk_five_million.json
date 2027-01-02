@@ -7,9 +7,9 @@
           "type": "custom",
           "custom": {
             "stats": [
-              "minecraft:walk_one_cm",
               "minecraft:sprint_one_cm",
-              "minecraft:crouch_one_cm"
+              "minecraft:crouch_one_cm",
+              "minecraft:walk_one_cm"
             ]
           }
         },

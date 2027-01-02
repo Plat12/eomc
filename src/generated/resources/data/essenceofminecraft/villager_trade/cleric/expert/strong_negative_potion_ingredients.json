@@ -4,11 +4,11 @@
     {
       "type": "essenceofminecraft:set_item_from_holder_set",
       "items": [
-        "minecraft:stone",
-        "minecraft:cobweb",
-        "minecraft:glow_ink_sac",
         "minecraft:red_mushroom",
-        "essenceofminecraft:raiser_cortex"
+        "essenceofminecraft:raiser_cortex",
+        "minecraft:glow_ink_sac",
+        "minecraft:cobweb",
+        "minecraft:stone"
       ]
     },
     {

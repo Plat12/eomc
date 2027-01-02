@@ -3,8 +3,8 @@
   "category": "building",
   "group": "essenceofminecraft:chiseled_ancient_bricks",
   "ingredients": [
-    "essenceofminecraft:ancient_bricks",
-    "essenceofminecraft:ancient_fragment_armor"
+    "essenceofminecraft:ancient_fragment_armor",
+    "essenceofminecraft:ancient_bricks"
   ],
   "result": {
     "id": "essenceofminecraft:chiseled_ancient_bricks"

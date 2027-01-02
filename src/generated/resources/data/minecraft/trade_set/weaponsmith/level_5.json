@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/weaponsmith/level_5",
   "trades": [
-    "essenceofminecraft:weaponsmith/master/mace_enchanted",
-    "essenceofminecraft:weaponsmith/master/trident_enchanted"
+    "essenceofminecraft:weaponsmith/master/trident_enchanted",
+    "essenceofminecraft:weaponsmith/master/mace_enchanted"
   ]
 }

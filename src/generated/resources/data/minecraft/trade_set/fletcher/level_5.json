@@ -2,9 +2,9 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/fletcher/level_5",
   "trades": [
-    "essenceofminecraft:fletcher/master/crossbow_double_enchant",
     "essenceofminecraft:fletcher/master/bow_double_enchant",
-    "essenceofminecraft:fletcher/master/crossbow_triple_enchant",
-    "essenceofminecraft:fletcher/master/bow_triple_enchant"
+    "essenceofminecraft:fletcher/master/crossbow_double_enchant",
+    "essenceofminecraft:fletcher/master/bow_triple_enchant",
+    "essenceofminecraft:fletcher/master/crossbow_triple_enchant"
   ]
 }

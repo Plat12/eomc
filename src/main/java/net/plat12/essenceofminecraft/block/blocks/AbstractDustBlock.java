@@ -7,6 +7,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.util.Mth;
 import net.minecraft.util.Prediction;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
@@ -41,7 +42,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.neoforge.common.ItemAbilities;
 import net.plat12.essenceofminecraft.item.items.DustItem;
 import net.plat12.essenceofminecraft.sound.SoundHelper;
-import net.plat12.essenceofminecraft.util.helpers.StableInterpolation;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -60,19 +60,14 @@ public abstract class AbstractDustBlock extends Block implements SimpleWaterlogg
         this.registerDefaultState(this.defaultBlockState().setValue(LEVEL, MAX_LEVEL).setValue(WATERLOGGED, false));
     }
 
-    private static StableInterpolation conversionCurve(double atOneLayer, double atMaxLevel) {
-        return new StableInterpolation(List.of(
-                new StableInterpolation.Point(1, atOneLayer),
-                new StableInterpolation.Point(MAX_LEVEL, atMaxLevel)));
-    }
-
     protected static void playConversionEffects(Level level, BlockPos pos, int dustLevel, SoundHelper sound, double particleHeight, ParticleOptions... particles) {
-        float volume = (float) conversionCurve(2.5, 0.8).evaluate(dustLevel);
-        float pitch = (float) conversionCurve(2, 0.3).evaluate(dustLevel);
+        float progress = (dustLevel - 1f) / (MAX_LEVEL - 1);
+        float volume = Mth.lerp(progress, 2.5f, 0.8f);
+        float pitch = Mth.lerp(progress, 2f, 0.3f);
         sound.at(pos).withVolume(volume).withPitch(pitch, pitch + 0.4f).serverOnly().play(level);
 
         if (level instanceof ServerLevel serverLevel) {
-            int particleCount = (int) conversionCurve(25, 5).evaluate(dustLevel);
+            int particleCount = (int) Mth.lerp(progress, 25f, 5f);
             for (ParticleOptions particle : particles) {
                 serverLevel.sendParticles(particle,
                         pos.getX() + 0.5, pos.getY() + particleHeight, pos.getZ() + 0.5, particleCount, 0, 0, 0, 0.1);

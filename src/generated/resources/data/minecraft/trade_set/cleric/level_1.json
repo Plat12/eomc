@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/cleric/level_1",
   "trades": [
-    "essenceofminecraft:cleric/novice/spider_eye_buy",
     "essenceofminecraft:cleric/novice/gunpowder_buy",
+    "essenceofminecraft:cleric/novice/spider_eye_buy",
     "essenceofminecraft:cleric/novice/rotten_flesh_buy",
     "essenceofminecraft:cleric/novice/bone_buy",
     "essenceofminecraft:cleric/novice/weak_positive_potion_ingredients"

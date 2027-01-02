@@ -2,8 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "group": "yellow_dye",
   "ingredients": [
-    "minecraft:yellow_dye",
-    "essenceofminecraft:tinctoria_bulb_rainbow"
+    "essenceofminecraft:tinctoria_bulb_rainbow",
+    "minecraft:yellow_dye"
   ],
   "result": {
     "count": 33,

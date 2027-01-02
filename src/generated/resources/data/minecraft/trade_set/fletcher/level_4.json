@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/fletcher/level_4",
   "trades": [
-    "essenceofminecraft:fletcher/expert/crossbow_single_enchant",
-    "essenceofminecraft:fletcher/expert/tipped_arrow"
+    "essenceofminecraft:fletcher/expert/tipped_arrow",
+    "essenceofminecraft:fletcher/expert/crossbow_single_enchant"
   ]
 }

@@ -3,8 +3,8 @@
   "category": "equipment",
   "group": "essenceofminecraft:accumulator",
   "ingredients": [
-    "essenceofminecraft:broken_accumulator",
-    "minecraft:heavy_core"
+    "minecraft:heavy_core",
+    "essenceofminecraft:broken_accumulator"
   ],
   "result": {
     "id": "essenceofminecraft:accumulator"

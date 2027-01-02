@@ -2,9 +2,9 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/farmer/level_2",
   "trades": [
-    "essenceofminecraft:farmer/apprentice/beetroot_soup",
-    "essenceofminecraft:farmer/apprentice/pumpkin_pie",
+    "essenceofminecraft:farmer/apprentice/bread",
     "essenceofminecraft:farmer/apprentice/baked_potato",
-    "essenceofminecraft:farmer/apprentice/bread"
+    "essenceofminecraft:farmer/apprentice/pumpkin_pie",
+    "essenceofminecraft:farmer/apprentice/beetroot_soup"
   ]
 }

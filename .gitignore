@@ -24,3 +24,8 @@ runs
 run-data
 
 repo
+publish.bat
+setup-update.bat
+sync-update.bat
+release-update.bat
+steps.txt

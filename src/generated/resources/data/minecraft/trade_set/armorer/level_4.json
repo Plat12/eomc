@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/armorer/level_4",
   "trades": [
-    "essenceofminecraft:armorer/expert/enchanted_armor_3",
+    "essenceofminecraft:armorer/expert/enchanted_armor_2",
     "essenceofminecraft:armorer/expert/hammerblend",
-    "essenceofminecraft:armorer/expert/enchanted_armor_2"
+    "essenceofminecraft:armorer/expert/enchanted_armor_3"
   ]
 }

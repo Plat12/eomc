@@ -3,10 +3,10 @@
   "random_sequence": "minecraft:trade_set/farmer/level_4",
   "trades": [
     "essenceofminecraft:farmer/expert/burgundy_wine_bottle",
-    "essenceofminecraft:farmer/expert/beryl_wine_bottle",
     "essenceofminecraft:farmer/expert/cider_bottle",
-    "essenceofminecraft:farmer/expert/mead_bottle",
     "essenceofminecraft:farmer/expert/glowing_wine_bottle",
-    "essenceofminecraft:farmer/expert/red_wine_bottle"
+    "essenceofminecraft:farmer/expert/beryl_wine_bottle",
+    "essenceofminecraft:farmer/expert/red_wine_bottle",
+    "essenceofminecraft:farmer/expert/mead_bottle"
   ]
 }

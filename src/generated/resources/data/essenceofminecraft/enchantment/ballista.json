@@ -52,8 +52,8 @@
     ]
   },
   "exclusive_set": [
-    "minecraft:multishot",
-    "minecraft:quick_charge"
+    "minecraft:quick_charge",
+    "minecraft:multishot"
   ],
   "max_cost": {
     "base": 128,

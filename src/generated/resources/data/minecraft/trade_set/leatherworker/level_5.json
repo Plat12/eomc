@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/leatherworker/level_5",
   "trades": [
-    "essenceofminecraft:leatherworker/master/capacity_2_bundle",
-    "essenceofminecraft:leatherworker/master/capacity_3_bundle"
+    "essenceofminecraft:leatherworker/master/capacity_3_bundle",
+    "essenceofminecraft:leatherworker/master/capacity_2_bundle"
   ]
 }

@@ -2,9 +2,9 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/librarian/level_2",
   "trades": [
+    "essenceofminecraft:librarian/apprentice/writable_book",
     "essenceofminecraft:librarian/apprentice/book_sell",
     "essenceofminecraft:librarian/apprentice/bookshelf",
-    "essenceofminecraft:librarian/apprentice/writable_book",
     "essenceofminecraft:librarian/apprentice/chiseled_bookshelf"
   ]
 }

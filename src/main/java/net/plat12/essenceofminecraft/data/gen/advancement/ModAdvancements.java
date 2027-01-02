@@ -79,7 +79,7 @@ public class ModAdvancements {
     public static void grantCriteriaInRange(Vec3 pos, ServerLevel level, Collection<String> criteria, double radius,
                                             Predicate<? super ServerPlayer> filter) {
         double radiusSqr = radius * radius;
-        level.getPlayers(p -> filter.test(p) && p.distanceToSqr(pos) <= radiusSqr)
+        level.getPlayers(p -> p.distanceToSqr(pos) <= radiusSqr && filter.test(p))
                 .forEach(player -> criteria.forEach(criterion -> grantCriterion(player, criterion)));
     }
 

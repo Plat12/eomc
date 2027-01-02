@@ -5,10 +5,10 @@
       "type": "essenceofminecraft:set_item_from_holder_set",
       "items": [
         "minecraft:spider_eye",
-        "minecraft:golden_dandelion",
+        "minecraft:breeze_rod",
         "minecraft:rotten_flesh",
-        "minecraft:slime_block",
-        "minecraft:breeze_rod"
+        "minecraft:golden_dandelion",
+        "minecraft:slime_block"
       ]
     },
     {

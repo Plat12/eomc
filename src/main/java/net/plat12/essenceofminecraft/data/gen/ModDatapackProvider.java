@@ -47,6 +47,7 @@ public class ModDatapackProvider {
                         NormalNoise.builder().setBaseOctave(-8).setOctaveCount(2).build()))
                 .add(Registries.BIOME, BiomeOverrides::bootstrap)
                 .add(Registries.DISPENSE_BEHAVIOR, DispenseBehaviorOverrides::bootstrap)
+                .add(Registries.PROCESSOR_LIST, VillageProcessorOverrides::bootstrap)
                 .add(Registries.TEMPLATE_POOL, VillagePoolOverrides::bootstrap)
                 .add(Registries.VILLAGER_TRADE, ModVillagerTrades::bootstrapTrades)
                 .add(Registries.TRADE_SET, ModVillagerTrades::bootstrapTradeSets)

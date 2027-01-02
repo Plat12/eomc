@@ -4,10 +4,10 @@
   "trades": [
     "essenceofminecraft:butcher/journeyman/feather",
     "essenceofminecraft:butcher/journeyman/egg",
-    "essenceofminecraft:butcher/journeyman/blue_egg",
-    "essenceofminecraft:butcher/journeyman/bone",
-    "essenceofminecraft:butcher/journeyman/brown_egg",
     "essenceofminecraft:butcher/journeyman/milk_bucket",
-    "essenceofminecraft:butcher/journeyman/cheese_slice"
+    "essenceofminecraft:butcher/journeyman/blue_egg",
+    "essenceofminecraft:butcher/journeyman/cheese_slice",
+    "essenceofminecraft:butcher/journeyman/bone",
+    "essenceofminecraft:butcher/journeyman/brown_egg"
   ]
 }

@@ -36,10 +36,10 @@
   "supported_items": {
     "type": "neoforge:or",
     "values": [
-      "#minecraft:axes",
-      "#minecraft:pickaxes",
       "#minecraft:hoes",
-      "#minecraft:shovels"
+      "#minecraft:pickaxes",
+      "#minecraft:shovels",
+      "#minecraft:axes"
     ]
   },
   "weight": 1

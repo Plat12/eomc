@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/librarian/level_4",
   "trades": [
-    "essenceofminecraft:librarian/expert/regular_enchanted_book_a",
-    "essenceofminecraft:librarian/expert/regular_enchanted_book_b"
+    "essenceofminecraft:librarian/expert/regular_enchanted_book_b",
+    "essenceofminecraft:librarian/expert/regular_enchanted_book_a"
   ]
 }

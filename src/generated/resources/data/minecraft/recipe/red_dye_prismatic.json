@@ -2,8 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "group": "red_dye",
   "ingredients": [
-    "minecraft:red_dye",
-    "essenceofminecraft:tinctoria_bulb_rainbow"
+    "essenceofminecraft:tinctoria_bulb_rainbow",
+    "minecraft:red_dye"
   ],
   "result": {
     "count": 33,

@@ -2,10 +2,10 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/leatherworker/level_2",
   "trades": [
-    "essenceofminecraft:leatherworker/apprentice/leather_horse_armor",
     "essenceofminecraft:leatherworker/apprentice/saddle",
-    "essenceofminecraft:leatherworker/apprentice/unenchanted_bundle",
+    "essenceofminecraft:leatherworker/apprentice/rabbit_hide_sell",
     "essenceofminecraft:leatherworker/apprentice/leather_sell",
-    "essenceofminecraft:leatherworker/apprentice/rabbit_hide_sell"
+    "essenceofminecraft:leatherworker/apprentice/leather_horse_armor",
+    "essenceofminecraft:leatherworker/apprentice/unenchanted_bundle"
   ]
 }

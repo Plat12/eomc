@@ -2,17 +2,17 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/wandering_trader/uncommon",
   "trades": [
-    "essenceofminecraft:wandering_trader/uncommon/powerful_enchanted_item",
-    "essenceofminecraft:wandering_trader/uncommon/potion",
-    "essenceofminecraft:wandering_trader/uncommon/music_disc",
-    "essenceofminecraft:wandering_trader/uncommon/sniffer_egg",
-    "essenceofminecraft:wandering_trader/uncommon/budding_amethyst",
-    "essenceofminecraft:wandering_trader/uncommon/turtle_egg",
-    "essenceofminecraft:wandering_trader/uncommon/armor_trim",
-    "essenceofminecraft:wandering_trader/uncommon/ominous_bottle",
-    "essenceofminecraft:wandering_trader/uncommon/wandering_wine_bottle",
-    "essenceofminecraft:wandering_trader/uncommon/lost_bundle",
     "essenceofminecraft:wandering_trader/uncommon/blue_ice",
+    "essenceofminecraft:wandering_trader/uncommon/lost_bundle",
+    "essenceofminecraft:wandering_trader/uncommon/sniffer_egg",
+    "essenceofminecraft:wandering_trader/uncommon/armor_trim",
+    "essenceofminecraft:wandering_trader/uncommon/music_disc",
+    "essenceofminecraft:wandering_trader/uncommon/potion",
+    "essenceofminecraft:wandering_trader/uncommon/wandering_wine_bottle",
+    "essenceofminecraft:wandering_trader/uncommon/powerful_enchanted_item",
+    "essenceofminecraft:wandering_trader/uncommon/ominous_bottle",
+    "essenceofminecraft:wandering_trader/uncommon/turtle_egg",
+    "essenceofminecraft:wandering_trader/uncommon/budding_amethyst",
     "essenceofminecraft:wandering_trader/uncommon/night_essence_music_disc"
   ]
 }

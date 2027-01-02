@@ -12,6 +12,7 @@ import net.minecraft.client.color.item.ItemTintSource;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.screens.inventory.EnchantmentNames;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.renderer.block.FluidModel;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;
 import net.minecraft.client.renderer.item.ItemModelResolver;
@@ -37,8 +38,10 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Repairable;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
 import net.plat12.essenceofminecraft.data.component.ModDataComponents;
@@ -207,6 +210,12 @@ public class ClientUtils {
                 tintColor = -1;
             }
             sprite = info.sprite();
+        } else if (state.getRenderShape() == RenderShape.INVISIBLE && !state.getFluidState().isEmpty()) {
+            FluidState fluidState = state.getFluidState();
+            FluidModel fluidModel = Minecraft.getInstance().getModelManager().getFluidStateModelSet().get(fluidState);
+            tintColor = Optional.ofNullable(fluidModel.fluidTintSource())
+                    .map(s -> s.colorInWorld(fluidState, finalState, client, pos)).orElse(-1);
+            sprite = fluidModel.stillMaterial().sprite();
         } else {
             tintColor = Optional.ofNullable(Minecraft.getInstance().getBlockColors().getTintSource(state, 0))
                     .map(s -> s.colorInWorld(finalState, client, pos)).orElse(-1);

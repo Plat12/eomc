@@ -2,12 +2,12 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/mason/level_2",
   "trades": [
-    "essenceofminecraft:mason/apprentice/granite_buy",
-    "essenceofminecraft:mason/apprentice/bricks",
     "essenceofminecraft:mason/apprentice/tuff_buy",
-    "essenceofminecraft:mason/apprentice/tiles",
+    "essenceofminecraft:mason/apprentice/brick_sell",
     "essenceofminecraft:mason/apprentice/andesite_buy",
     "essenceofminecraft:mason/apprentice/diorite_buy",
-    "essenceofminecraft:mason/apprentice/brick_sell"
+    "essenceofminecraft:mason/apprentice/granite_buy",
+    "essenceofminecraft:mason/apprentice/tiles",
+    "essenceofminecraft:mason/apprentice/bricks"
   ]
 }

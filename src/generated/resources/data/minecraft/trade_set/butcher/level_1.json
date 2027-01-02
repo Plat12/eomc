@@ -2,19 +2,19 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/butcher/level_1",
   "trades": [
-    "essenceofminecraft:butcher/novice/beef_sell",
-    "essenceofminecraft:butcher/novice/mutton_sell",
-    "essenceofminecraft:butcher/novice/porkchop_sell",
+    "essenceofminecraft:butcher/novice/raw_chevon_sell",
+    "essenceofminecraft:butcher/novice/beef_buy",
     "essenceofminecraft:butcher/novice/rabbit_sell",
+    "essenceofminecraft:butcher/novice/rabbit_buy",
+    "essenceofminecraft:butcher/novice/chicken_buy",
     "essenceofminecraft:butcher/novice/chicken_sell",
     "essenceofminecraft:butcher/novice/hoglin_shank_buy",
-    "essenceofminecraft:butcher/novice/raw_chevon_buy",
-    "essenceofminecraft:butcher/novice/salt_dust_buy",
-    "essenceofminecraft:butcher/novice/rabbit_buy",
     "essenceofminecraft:butcher/novice/porkchop_buy",
     "essenceofminecraft:butcher/novice/mutton_buy",
-    "essenceofminecraft:butcher/novice/chicken_buy",
-    "essenceofminecraft:butcher/novice/raw_chevon_sell",
-    "essenceofminecraft:butcher/novice/beef_buy"
+    "essenceofminecraft:butcher/novice/porkchop_sell",
+    "essenceofminecraft:butcher/novice/mutton_sell",
+    "essenceofminecraft:butcher/novice/beef_sell",
+    "essenceofminecraft:butcher/novice/raw_chevon_buy",
+    "essenceofminecraft:butcher/novice/salt_dust_buy"
   ]
 }

@@ -4,8 +4,8 @@
     {
       "type": "essenceofminecraft:set_item_from_holder_set",
       "items": [
-        "minecraft:golden_carrot",
         "minecraft:armadillo_scute",
+        "minecraft:golden_carrot",
         "minecraft:rabbit_foot",
         "minecraft:pufferfish",
         "minecraft:phantom_membrane"
