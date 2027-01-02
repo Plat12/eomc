@@ -2,7 +2,7 @@
   "amount": 1,
   "random_sequence": "minecraft:trade_set/toolsmith/level_4",
   "trades": [
-    "essenceofminecraft:toolsmith/expert/diamond_axe_enchanted",
-    "essenceofminecraft:toolsmith/expert/diamond_shovel_enchanted"
+    "essenceofminecraft:toolsmith/expert/diamond_shovel_enchanted",
+    "essenceofminecraft:toolsmith/expert/diamond_axe_enchanted"
   ]
 }

@@ -100,6 +100,9 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.SALT_BLOCK.key())
                 .add(ModBlocks.SALT_DUST.key());
 
+        tag(BlockTags.MINEABLE_WITH_HOE).replace(false)
+                .add(ModBlocks.COMPACTED_LEAF_LITTER.key());
+
         tag(BlockTags.SOUL_FIRE_BASE_BLOCKS).replace(false)
                 .add(ModBlocks.SOULSTONE.key())
                 .add(ModBlocks.SOUL_POWDER.key());
@@ -200,6 +203,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 ModBlocks.SNAIL_SHELL,
                 ModBlocks.TERMITE_MOUND,
                 ModBlocks.CHEESE,
+                ModBlocks.COMPACTED_LEAF_LITTER,
                 ModBlocks.RUNESTONE,
                 ModBlocks.ACCUMULATOR,
                 ModBlocks.BROKEN_ACCUMULATOR,
@@ -357,7 +361,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         tag(Tags.BlockItems.STORAGE_BLOCKS.block()).replace(false)
                 .add(ModBlocks.SMOKY_IRON_BLOCK.key())
                 .add(ModBlocks.SALT_BLOCK.key())
-                .add(ModBlocks.CHEESE.key());
+                .add(ModBlocks.CHEESE.key())
+                .add(ModBlocks.COMPACTED_LEAF_LITTER.key());
 
         tag(Tags.BlockItems.STONES.block()).replace(false)
                 .add(ModBlocks.SOULSTONE.key());

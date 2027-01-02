@@ -15,30 +15,9 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/phantom_membrane"
-            },
-            "when": "minecraft:phantom_membrane"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/armadillo_scute"
-            },
-            "when": "minecraft:armadillo_scute"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
               "model": "essenceofminecraft:item/arrow_part/paper"
             },
             "when": "minecraft:paper"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/feather"
-            },
-            "when": "minecraft:feather"
           },
           {
             "model": {
@@ -50,6 +29,20 @@
           {
             "model": {
               "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/lily_pad"
+            },
+            "when": "minecraft:lily_pad"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/armadillo_scute"
+            },
+            "when": "minecraft:armadillo_scute"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
               "model": "essenceofminecraft:item/arrow_part/leather"
             },
             "when": "minecraft:leather"
@@ -57,9 +50,16 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/lily_pad"
+              "model": "essenceofminecraft:item/arrow_part/phantom_membrane"
             },
-            "when": "minecraft:lily_pad"
+            "when": "minecraft:phantom_membrane"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/feather"
+            },
+            "when": "minecraft:feather"
           }
         ],
         "part": "fin",
@@ -78,9 +78,30 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/cactus"
+              "model": "essenceofminecraft:item/arrow_part/fishing_rod"
             },
-            "when": "minecraft:cactus"
+            "when": "minecraft:fishing_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/blaze_rod"
+            },
+            "when": "minecraft:blaze_rod"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/iron_bars"
+            },
+            "when": "minecraft:iron_bars"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/lightning_rod"
+            },
+            "when": "minecraft:lightning_rod"
           },
           {
             "model": {
@@ -99,30 +120,9 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/iron_bars"
+              "model": "essenceofminecraft:item/arrow_part/cactus"
             },
-            "when": "minecraft:iron_bars"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/fishing_rod"
-            },
-            "when": "minecraft:fishing_rod"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/lightning_rod"
-            },
-            "when": "minecraft:lightning_rod"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/blaze_rod"
-            },
-            "when": "minecraft:blaze_rod"
+            "when": "minecraft:cactus"
           }
         ],
         "part": "shaft",
@@ -131,6 +131,13 @@
       {
         "type": "minecraft:select",
         "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/iron_ingot"
+            },
+            "when": "minecraft:iron_ingot"
+          },
           {
             "model": {
               "type": "minecraft:model",
@@ -148,30 +155,9 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/glowstone_dust"
-            },
-            "when": "minecraft:glowstone_dust"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/ender_pearl"
-            },
-            "when": "minecraft:ender_pearl"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
               "model": "essenceofminecraft:item/arrow_part/shulker_shell"
             },
             "when": "minecraft:shulker_shell"
-          },
-          {
-            "model": {
-              "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/flint"
-            },
-            "when": "minecraft:flint"
           },
           {
             "model": {
@@ -183,9 +169,23 @@
           {
             "model": {
               "type": "minecraft:model",
-              "model": "essenceofminecraft:item/arrow_part/iron_ingot"
+              "model": "essenceofminecraft:item/arrow_part/flint"
             },
-            "when": "minecraft:iron_ingot"
+            "when": "minecraft:flint"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/glowstone_dust"
+            },
+            "when": "minecraft:glowstone_dust"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "essenceofminecraft:item/arrow_part/ender_pearl"
+            },
+            "when": "minecraft:ender_pearl"
           }
         ],
         "part": "head",

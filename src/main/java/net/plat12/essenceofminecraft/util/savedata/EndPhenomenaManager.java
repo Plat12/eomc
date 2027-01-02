@@ -359,7 +359,7 @@ public class EndPhenomenaManager extends SavedData {
         if (bolt == null) return;
         bolt.snapTo(Vec3.atLowerCornerOf(pos.above()).add(random.nextDouble(), 0, random.nextDouble()), random.nextFloat(), random.nextFloat());
         level.addFreshEntity(bolt);
-        ModAdvancements.grantCriteriaInRange(pos, level, 256, "see_void_finger");
+        ModAdvancements.grantCriteriaInSight(Vec3.atCenterOf(pos.above()), level, 256, "see_void_finger");
     }
 
     public static double getVoidBeltDepth(BlockPos pos) {

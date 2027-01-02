@@ -1,5 +1,6 @@
 package net.plat12.essenceofminecraft.mixin.client.gui;
 
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
@@ -7,12 +8,15 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.Hud;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.player.Player;
 import net.plat12.essenceofminecraft.data.gen.config.ModConfig;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 import static net.plat12.essenceofminecraft.util.ClientUtils.doMoveBars;
+import static net.plat12.essenceofminecraft.util.ClientUtils.isRegenerating;
 
 @Mixin(Hud.class)
 public class HudMixin {
@@ -45,5 +49,16 @@ public class HudMixin {
         original.call(instance, graphics, type, xo, yo + extraY, isHardcore, blinks, half);
     }
 
+    @ModifyArg(method = "extractAirLevel", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/Hud;extractAirBubbles(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/world/entity/player/Player;III)V"), index = 3)
+    private int eomc$moveAirBubbles(int yLineAir, @Local(name = "player") Player player) {
+        if (!ModConfig.Hunger.ENABLE_HUNGER_REWORK.getAsBoolean()) return yLineAir;
+        int extraY = doMoveBars() ? 6 : 0;
+        return yLineAir + extraY - (player.getArmorValue() > 0 ? 10 : 0);
+    }
+
+    @ModifyReturnValue(method = "willPrioritizeExperienceInfo", at = @At("RETURN"))
+    private boolean eomc$onlyHideLocatorBarWhileRegenerating(boolean original) {
+        return ModConfig.Hunger.ENABLE_HUNGER_REWORK.getAsBoolean() ? isRegenerating() : original;
+    }
 
 }

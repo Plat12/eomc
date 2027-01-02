@@ -3,8 +3,8 @@
   "category": "equipment",
   "group": "essenceofminecraft:bouncing_ball",
   "ingredients": [
-    "minecraft:glow_ink_sac",
-    "essenceofminecraft:sulfur_ball"
+    "essenceofminecraft:sulfur_ball",
+    "minecraft:glow_ink_sac"
   ],
   "result": {
     "id": "essenceofminecraft:bouncing_ball"

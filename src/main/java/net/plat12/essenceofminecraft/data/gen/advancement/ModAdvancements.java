@@ -49,6 +49,7 @@ import java.util.*;
 import java.util.function.Predicate;
 
 import static net.plat12.essenceofminecraft.data.gen.ModGlobalLootModifiersProvider.GLYPH_SHERDS;
+import static net.plat12.essenceofminecraft.util.ModUtils.hasLineOfSight;
 
 public class ModAdvancements {
     public static final String ADVANCEMENTS_KEY = "advancement.essenceofminecraft.%s";
@@ -98,6 +99,10 @@ public class ModAdvancements {
 
     public static void grantCriteriaInRange(BlockPos blockPos, ServerLevel level, double radius, String... criteria) {
         grantCriteriaInRange(Vec3.atCenterOf(blockPos), level, List.of(criteria), radius, p -> true);
+    }
+
+    public static void grantCriteriaInSight(Vec3 pos, ServerLevel level, double radius, String... criteria) {
+        grantCriteriaInRange(pos, level, radius, p -> hasLineOfSight(level, p, pos), criteria);
     }
 
     public static void grantVanillaAdvancement(ServerPlayer player, String id) {

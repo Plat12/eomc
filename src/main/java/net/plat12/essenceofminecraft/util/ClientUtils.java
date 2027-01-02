@@ -1,5 +1,6 @@
 package net.plat12.essenceofminecraft.util;
 
+import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.datafixers.util.Pair;
 import com.mojang.serialization.Decoder;
 import com.mojang.serialization.Encoder;
@@ -11,7 +12,6 @@ import net.minecraft.client.color.item.ItemTintSource;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.screens.inventory.EnchantmentNames;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;
 import net.minecraft.client.renderer.item.ItemModelResolver;
@@ -117,10 +117,6 @@ public class ClientUtils {
         return GlobalPos.of(level.dimension(), new BlockPos(pos.getX(), pos.getY(), -29_999_999));
     }
 
-    public static void showXpBar(LocalPlayer player) {
-        player.experienceDisplayStartTick = player.tickCount;
-    }
-
     public static void takePanorama() {
         try {
             Files.createDirectories(ACTUAL_DIRECTORY);
@@ -128,6 +124,8 @@ public class ClientUtils {
             return;
         }
         MC.get().grabPanoramixScreenshot(new File(DEFAULT_DIRECTORY.toString()));
+        RenderSystem.getDevice().createCommandEncoder().submit();
+        RenderSystem.executePendingTasks();
     }
 
     public static MapCodec<ItemTintSource> simpleTintCodec(Supplier<MapCodec<ItemTintSource>> self, TintCalculator calculator) {
@@ -160,8 +158,11 @@ public class ClientUtils {
     public static boolean doMoveBars() {
         return ModConfig.Hunger.ENABLE_HUNGER_REWORK.getAsBoolean() &&
                 MC.get().gui.hud.contextualInfoBar.getFirst().ordinal() < 2 &&
-                ((ModUtils.FoodRegenHandlerHolder) MC.getPlayer().getFoodData()).eomc$getProgress()
-                        >= 1.0D;
+                !isRegenerating();
+    }
+
+    public static boolean isRegenerating() {
+        return ((ModUtils.FoodRegenHandlerHolder) MC.getPlayer().getFoodData()).eomc$getProgress() < 1.0D;
     }
 
     public static int getBlockTextureColor(Level level, BlockPos pos) {

@@ -101,7 +101,7 @@ public final class CopperGolemMemory {
         }
 
         if (transmitted) {
-            ModAdvancements.grantCriteriaInRange(golem.blockPosition(), serverLevel, TRANSMIT_RANGE, "see_copper_golem_communicate");
+            ModAdvancements.grantCriteriaInSight(golem.getEyePosition(), serverLevel, TRANSMIT_RANGE, "see_copper_golem_communicate");
             playTransmissionEffects(golem, serverLevel, null);
         }
     }

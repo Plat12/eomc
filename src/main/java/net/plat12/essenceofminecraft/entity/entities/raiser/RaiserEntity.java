@@ -366,7 +366,7 @@ public class RaiserEntity extends Monster {
         deaths.revive(death, level(), this).ifPresent(_ -> {
             this.deathChangeVfx(DeathChangeType.REVIVED, death);
             if (level() instanceof ServerLevel serverLevel) {
-                ModAdvancements.grantCriteriaInRange(death.location(), serverLevel, 32, "see_raiser_revive");
+                ModAdvancements.grantCriteriaInSight(death.location().add(0, 0.5, 0), serverLevel, 32, "see_raiser_revive");
             }
         });
         setDeaths(deaths);

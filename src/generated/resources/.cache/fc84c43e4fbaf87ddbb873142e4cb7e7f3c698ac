@@ -1,8 +1,8 @@
-// 26.4.1	2026-12-31T16:20:38.2087016	essenceofminecraft-global/Tags for minecraft:block
+// 26.4.1	2027-01-02T01:35:58.5367564	essenceofminecraft-global/Tags for minecraft:block
 be61e9eb98c90a703ae5abe94966f9c624ad2f13 data/c/tags/block/glass_blocks.json
 87295673bc60c88485e2099e943059994515fe2e data/c/tags/block/ores/netherite_scrap.json
 02aa907ab3f8c9c3d535c3b61fbfb04629a26bda data/c/tags/block/stones.json
-ad74a65b73f57a0ebeec64d3abef08c48deaf390 data/c/tags/block/storage_blocks.json
+1fa598adf72228a5ed0493ae3b03485023504424 data/c/tags/block/storage_blocks.json
 c184be357a217f52f410aa3102a2bd5ea77dffbc data/essenceofminecraft/tags/block/affected_by_crop_growth_multiplier.json
 95b125afd10d04ebe0f98ce5efec6cfd1973a850 data/essenceofminecraft/tags/block/flagstones.json
 41097dc822cc68e5b0e9530e54080fcd3d6f4ec2 data/essenceofminecraft/tags/block/grates.json
@@ -10,7 +10,7 @@ d7743a50211d4ec00eac76be6bff98c7903cd03f data/essenceofminecraft/tags/block/part
 72f18e2a29e632e91ef34033cd6ad3f281da8a3e data/essenceofminecraft/tags/block/salty_blocks.json
 bc5ba9dc8fbb967732afed2b1f17efaaeb7956b3 data/essenceofminecraft/tags/block/salt_meltables.json
 59704b2fc3c1e0c9a1d0a421584f106e6396c3de data/essenceofminecraft/tags/block/soul_sand_valley_ore_replaceables.json
-16671069cbee71db700d6d03c280889be5a1dce2 data/minecraft/tags/block/blocks_motion_no_leaves.json
+1dd71ad1dc6b9fedb5692b858cba535d8abbff35 data/minecraft/tags/block/blocks_motion_no_leaves.json
 8cedbc31b35533220304d582d6a33258465f404e data/minecraft/tags/block/cauldrons.json
 ef5655e6a03a95f1b7a879886ca080218e10a229 data/minecraft/tags/block/combination_step_sound_blocks.json
 cba719fcb1b7d32ec92396798dc470b81f7c192c data/minecraft/tags/block/crops.json
@@ -23,6 +23,7 @@ c60098680dd12b69c9d056dc1a78bef2e27acd44 data/minecraft/tags/block/inside_step_s
 5ab84ec2d83a9ee3782e5d67f65c342e2c8cbdeb data/minecraft/tags/block/iron_ores.json
 0e519ed398a5c4871758809d9fc20c8c029ddde1 data/minecraft/tags/block/logs.json
 483330ba407f46fa77970300949c9d9e256c4386 data/minecraft/tags/block/mineable/axe.json
+dce7d1d531910cec590fdf49b4beec0d5abb6649 data/minecraft/tags/block/mineable/hoe.json
 e28dd53b98c31d4be9caf07d26d1a37debd953de data/minecraft/tags/block/mineable/pickaxe.json
 f9512e0d0163f63ee74158e755991dc2c6aeaaec data/minecraft/tags/block/mineable/shovel.json
 d9ebae3c3869da643b29c2554628ea8c2f1ea092 data/minecraft/tags/block/needs_diamond_tool.json

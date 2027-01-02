@@ -1,4 +1,4 @@
-// 26.4.1	2026-12-31T16:27:58.2339097	essenceofminecraft-global/Tags for minecraft:entity_type
+// 26.4.1	2027-01-02T01:42:26.7511977	essenceofminecraft-global/Tags for minecraft:entity_type
 f9f6608cf1836ff6477963f0f4bc4682117dc8da data/essenceofminecraft/tags/entity_type/cannot_be_revived.json
 af21a48904f9d54bff917779a9aa833a0c25b650 data/essenceofminecraft/tags/entity_type/can_ambush.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/essenceofminecraft/tags/entity_type/can_clear_shot.json
@@ -16,6 +16,7 @@ c390218f5006c7e2c0803840e15d32966ae522ec data/essenceofminecraft/tags/entity_typ
 e6e7f7c52dc5c7735d82116f4b85844a2e8502fd data/essenceofminecraft/tags/entity_type/can_spread_out.json
 3abac5fb4cb80bdcd902db3a95df14b7fbd97481 data/essenceofminecraft/tags/entity_type/can_take_shelter.json
 2e9955e2f8e90b1cde7a3891a80c3c2fd86a5922 data/essenceofminecraft/tags/entity_type/can_track.json
+991b5e36cae402572a47eaae7566a34b62762ce2 data/essenceofminecraft/tags/entity_type/ignores_campfires.json
 119b284438778b1ccaf692bc0e93a6a2174dbd16 data/essenceofminecraft/tags/entity_type/needs_grass_to_grow.json
 f24143d5fd8ef25b49e436fca71c2ef1b2b79694 data/minecraft/tags/entity_type/arrows.json
 62676ff05792a505f062c3f0b6a78960949cf625 data/minecraft/tags/entity_type/impact_projectiles.json

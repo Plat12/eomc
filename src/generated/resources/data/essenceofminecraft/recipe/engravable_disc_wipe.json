@@ -2,8 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "group": "essenceofminecraft:engravable_disc",
   "ingredients": [
-    "essenceofminecraft:engravable_disc",
-    "minecraft:resin_clump"
+    "minecraft:resin_clump",
+    "essenceofminecraft:engravable_disc"
   ],
   "result": {
     "id": "essenceofminecraft:engravable_disc"

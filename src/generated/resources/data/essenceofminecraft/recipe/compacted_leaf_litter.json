@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "essenceofminecraft:compacted_leaf_litter",
+  "ingredients": [
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter"
+  ],
+  "result": {
+    "id": "essenceofminecraft:compacted_leaf_litter"
+  }
+}

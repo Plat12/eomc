@@ -133,6 +133,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 ModBlocks.VOID_GLASS_BLOCK,
                 ModBlocks.TRANQUILGLASS,
                 ModBlocks.CHEESE,
+                ModBlocks.COMPACTED_LEAF_LITTER,
                 ModBlocks.FRAMING,
                 ModBlocks.RUNESTONE
         );

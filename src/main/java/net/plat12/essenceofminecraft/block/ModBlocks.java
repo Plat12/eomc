@@ -1,7 +1,9 @@
 package net.plat12.essenceofminecraft.block;
 
 import net.minecraft.core.Holder;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.*;
@@ -14,6 +16,7 @@ import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -42,9 +45,13 @@ import java.util.Set;
 import java.util.function.Consumer;
 import java.util.function.Function;
 
+import static net.plat12.essenceofminecraft.EssenceOfMinecraft.modIdentifier;
+
 public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(EssenceOfMinecraft.MOD_ID);
+    public static final ResourceKey<ContextIntProvider> COMPACTED_LEAF_LITTER_BURN_TIME =
+            ResourceKey.create(Registries.CONTEXT_INT_PROVIDER, modIdentifier("cooking/time_compacted_leaf_litter"));
 
 
     public static final DeferredBlock<Block> BLAST_BRICKS = registerBlock("blast_bricks",
@@ -458,6 +465,10 @@ public class ModBlocks {
             RunestoneBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).sound(ModSounds.MOONSTONE).strength(3f, 9f));
 
+    public static final DeferredBlock<Block> COMPACTED_LEAF_LITTER = registerBlock("compacted_leaf_litter",
+            Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).strength(0.5f).sound(BlockSoundSets.LEAF_LITTER).ignitedByLava());
+
     private static DeferredBlock<Block> registerBlock(String name, Function<BlockBehaviour.Properties, ? extends Block> func, BlockBehaviour.Properties properties) {
         DeferredBlock<Block> block = BLOCKS.registerBlock(name, func, () -> properties);
         registerBlockItem(name, block);
@@ -512,6 +523,9 @@ public class ModBlocks {
                         }
                     });
 
+        } else if (name.equals("compacted_leaf_litter")) {
+            ModItems.ITEMS.registerItem(name, properties ->
+                    new BlockItem(block.get(), properties.cookingFuel(COMPACTED_LEAF_LITTER_BURN_TIME)));
         } else if (name.contains("mystic")) {
             ModItems.ITEMS.registerItem(name, properties ->
                     new FloatingBlockItem(block.get(), properties));

@@ -107,7 +107,7 @@ public class PowderKegBlock extends Block {
                 gunpowderAmount * GUNPOWDER_EXPLOSION_POWER, false, Explosion.BlockInteraction.DESTROY);
 
         if (gunpowderAmount == MAX_POWDER) {
-            ModAdvancements.grantCriteriaInRange(pos, level, 48, "max_powder_keg");
+            ModAdvancements.grantCriteriaInSight(explosionPos, level, 48, "max_powder_keg");
         }
 
         ((ModUtils.DroplessExplosion) explosion).eomc$setNoDrops(true);

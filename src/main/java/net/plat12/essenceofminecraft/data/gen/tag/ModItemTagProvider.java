@@ -114,7 +114,8 @@ public class ModItemTagProvider extends ItemTagsProvider {
         tag(BlockItemTags.IRON_ORES.item()).addAll(blockItemKeys(ModBlocks.SMOKY_IRON_ORE));
         tag(BlockItemTags.ORES.item()).addAll(blockItemKeys(ModBlocks.VOID_GLASS_ORE));
         tag(Tags.BlockItems.GLASS_BLOCKS.item()).addAll(blockItemKeys(ModBlocks.VOID_GLASS_BLOCK, ModBlocks.TRANQUILGLASS));
-        tag(Tags.BlockItems.STORAGE_BLOCKS.item()).addAll(blockItemKeys(ModBlocks.SMOKY_IRON_BLOCK, ModBlocks.SALT_BLOCK, ModBlocks.CHEESE));
+        tag(Tags.BlockItems.STORAGE_BLOCKS.item()).addAll(blockItemKeys(ModBlocks.SMOKY_IRON_BLOCK, ModBlocks.SALT_BLOCK, ModBlocks.CHEESE,
+                ModBlocks.COMPACTED_LEAF_LITTER));
         tag(Tags.BlockItems.STONES.item()).addAll(blockItemKeys(ModBlocks.SOULSTONE));
 
         tag(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_BOUNCY).addAll(blockItemKeys(ModBlocks.BLAST_BRICKS, ModBlocks.NETHER_BLAST_BRICKS, ModBlocks.OBSIDIAN_BLAST_BRICKS,

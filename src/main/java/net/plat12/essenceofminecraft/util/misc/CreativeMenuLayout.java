@@ -156,6 +156,7 @@ public class CreativeMenuLayout {
         add(CreativeModeTabs.NATURAL_BLOCKS, Items.BONE_BLOCK, ModBlocks.SNAIL_SHELL);
         add(CreativeModeTabs.NATURAL_BLOCKS, Items.END_STONE, ModBlocks.VOID_GLASS_ORE);
         add(CreativeModeTabs.NATURAL_BLOCKS, Items.DEEPSLATE_IRON_ORE, ModBlocks.SMOKY_IRON_ORE);
+        add(CreativeModeTabs.NATURAL_BLOCKS, Items.LEAF_LITTER, ModBlocks.COMPACTED_LEAF_LITTER);
         add(CreativeModeTabs.NATURAL_BLOCKS, Items.BEE_NEST, ModBlocks.TERMITE_MOUND);
 
 

@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/fisherman/level_5",
   "trades": [
-    "essenceofminecraft:fisherman/master/fishing_rod_enchants_2",
-    "essenceofminecraft:fisherman/master/fishing_rod_enchants_3"
+    "essenceofminecraft:fisherman/master/fishing_rod_enchants_3",
+    "essenceofminecraft:fisherman/master/fishing_rod_enchants_2"
   ]
 }

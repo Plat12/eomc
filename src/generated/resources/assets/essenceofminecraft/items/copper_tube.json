@@ -7,7 +7,7 @@
           "type": "minecraft:model",
           "model": "essenceofminecraft:item/copper_tube_1"
         },
-        "threshold": 1.0
+        "threshold": 0.0
       },
       {
         "model": {

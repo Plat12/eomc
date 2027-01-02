@@ -4,10 +4,10 @@
   "ingredients": [
     "essenceofminecraft:salt_dust",
     "essenceofminecraft:salt_dust",
-    "minecraft:potent_sulfur",
-    "minecraft:potent_sulfur",
     "minecraft:charcoal",
-    "minecraft:charcoal"
+    "minecraft:charcoal",
+    "minecraft:potent_sulfur",
+    "minecraft:potent_sulfur"
   ],
   "result": {
     "count": 4,

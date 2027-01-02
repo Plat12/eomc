@@ -2,10 +2,10 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/weaponsmith/level_1",
   "trades": [
-    "essenceofminecraft:weaponsmith/novice/gold_ingot_buy",
     "essenceofminecraft:weaponsmith/novice/coal_buy",
+    "essenceofminecraft:weaponsmith/novice/gold_ingot_buy",
     "essenceofminecraft:weaponsmith/novice/diamond_buy",
-    "essenceofminecraft:weaponsmith/novice/copper_ingot_buy",
-    "essenceofminecraft:weaponsmith/novice/iron_ingot_buy"
+    "essenceofminecraft:weaponsmith/novice/iron_ingot_buy",
+    "essenceofminecraft:weaponsmith/novice/copper_ingot_buy"
   ]
 }

@@ -4,11 +4,11 @@
     {
       "type": "essenceofminecraft:set_item_from_holder_set",
       "items": [
-        "minecraft:phantom_membrane",
-        "minecraft:pufferfish",
         "minecraft:golden_carrot",
+        "minecraft:armadillo_scute",
         "minecraft:rabbit_foot",
-        "minecraft:armadillo_scute"
+        "minecraft:pufferfish",
+        "minecraft:phantom_membrane"
       ]
     },
     {

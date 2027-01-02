@@ -2,10 +2,10 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/toolsmith/level_1",
   "trades": [
-    "essenceofminecraft:toolsmith/novice/diamond_buy",
     "essenceofminecraft:toolsmith/novice/gold_ingot_buy",
-    "essenceofminecraft:toolsmith/novice/coal_buy",
     "essenceofminecraft:toolsmith/novice/copper_ingot_buy",
-    "essenceofminecraft:toolsmith/novice/iron_ingot_buy"
+    "essenceofminecraft:toolsmith/novice/iron_ingot_buy",
+    "essenceofminecraft:toolsmith/novice/coal_buy",
+    "essenceofminecraft:toolsmith/novice/diamond_buy"
   ]
 }

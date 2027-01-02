@@ -307,7 +307,7 @@ public class ModEvents {
             case 11 -> dislodgeBlocks(level, pos, radius, count);
             case 12 -> poltergeist(level, pos, radius, count + 8, random);
         }
-        ModAdvancements.grantCriteriaInRange(pos, level, 32, "witness_haunting");
+        ModAdvancements.grantCriteriaInSight(painting.getBoundingBox().getCenter(), level, 32, "witness_haunting");
     }
 
 
@@ -370,7 +370,7 @@ public class ModEvents {
                         int ignitedCreepers = level.getEntitiesOfClass(Creeper.class, creeper.getBoundingBox().inflate(32),
                                 c -> c.getPersistentData().getIntOr("IgnitingExplosion", 0) == explosionId).size();
                         if (ignitedCreepers >= 5) {
-                            ModAdvancements.grantCriteriaInRange(creeper.position(), level, 32, "chain_reaction");
+                            ModAdvancements.grantCriteriaInSight(creeper.getEyePosition(), level, 32, "chain_reaction");
                         }
                     }
                 }
@@ -754,13 +754,17 @@ public class ModEvents {
     }
 
     @SubscribeEvent
-    public static void makeWoodenBlocksFlammable(FMLCommonSetupEvent event) {
-        event.enqueueWork(() -> Stream.of(
-                ModBlocks.OAK_FLOORBOARDS, ModBlocks.SPRUCE_FLOORBOARDS, ModBlocks.BIRCH_FLOORBOARDS,
-                ModBlocks.JUNGLE_FLOORBOARDS, ModBlocks.ACACIA_FLOORBOARDS, ModBlocks.DARK_OAK_FLOORBOARDS,
-                ModBlocks.BAMBOO_FLOORBOARDS, ModBlocks.MANGROVE_FLOORBOARDS, ModBlocks.PALE_OAK_FLOORBOARDS,
-                ModBlocks.CHERRY_FLOORBOARDS, ModBlocks.POPLAR_FLOORBOARDS, ModBlocks.CASK, ModBlocks.POWDER_KEG, ModBlocks.RECORDING_JUKEBOX
-        ).forEach(b -> ((FireBlock) Blocks.FIRE).setFlammable(b.get(), 5, 20)));
+    public static void makeBlocksFlammable(FMLCommonSetupEvent event) {
+        event.enqueueWork(() -> {
+            FireBlock fire = (FireBlock) Blocks.FIRE;
+            Stream.of(
+                    ModBlocks.OAK_FLOORBOARDS, ModBlocks.SPRUCE_FLOORBOARDS, ModBlocks.BIRCH_FLOORBOARDS,
+                    ModBlocks.JUNGLE_FLOORBOARDS, ModBlocks.ACACIA_FLOORBOARDS, ModBlocks.DARK_OAK_FLOORBOARDS,
+                    ModBlocks.BAMBOO_FLOORBOARDS, ModBlocks.MANGROVE_FLOORBOARDS, ModBlocks.PALE_OAK_FLOORBOARDS,
+                    ModBlocks.CHERRY_FLOORBOARDS, ModBlocks.POPLAR_FLOORBOARDS, ModBlocks.CASK, ModBlocks.POWDER_KEG, ModBlocks.RECORDING_JUKEBOX
+            ).forEach(b -> fire.setFlammable(b.get(), 5, 20));
+            fire.setFlammable(ModBlocks.COMPACTED_LEAF_LITTER.get(), 30, 60);
+        });
     }
 
     @SubscribeEvent

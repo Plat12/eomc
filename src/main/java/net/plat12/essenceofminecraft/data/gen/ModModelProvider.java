@@ -155,7 +155,8 @@ public class ModModelProvider extends ModelProvider {
         List<DeferredBlock<?>> simpleBlocks = List.of(ModBlocks.CHISELED_ANCIENT_BRICKS, ModBlocks.BROKEN_ACCUMULATOR,
                 ModBlocks.SMOKY_IRON_ORE, ModBlocks.SMOKY_IRON_BLOCK, ModBlocks.CHISELED_SOULSTONE_BRICKS,
                 ModBlocks.RIDDLED_PLANKS, ModBlocks.WAXED_RIDDLED_PLANKS, ModBlocks.SALT_BLOCK,
-                ModBlocks.RAW_HAMMERBLEND, ModBlocks.TRANQUILGLASS, ModBlocks.CHEESE);
+                ModBlocks.RAW_HAMMERBLEND, ModBlocks.TRANQUILGLASS, ModBlocks.CHEESE,
+                ModBlocks.COMPACTED_LEAF_LITTER);
         for (DeferredBlock<?> block : simpleBlocks) {
             createBlockWithItem(block, blockModels, TexturedModel.CUBE);
         }
@@ -336,7 +337,7 @@ public class ModModelProvider extends ModelProvider {
             entries.add(
                     ItemModelUtils.override(
                             ItemModelUtils.plainModel(modelLocation),
-                            i
+                            i == 1 ? 0 : i
                     )
             );
         }

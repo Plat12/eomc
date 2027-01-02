@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "essenceofminecraft:block/compacted_leaf_litter"
+  }
+}

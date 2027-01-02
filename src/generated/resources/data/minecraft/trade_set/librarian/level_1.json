@@ -3,7 +3,7 @@
   "random_sequence": "minecraft:trade_set/librarian/level_1",
   "trades": [
     "essenceofminecraft:librarian/novice/book_buy",
-    "essenceofminecraft:librarian/novice/ink_sac",
-    "essenceofminecraft:librarian/novice/paper"
+    "essenceofminecraft:librarian/novice/paper",
+    "essenceofminecraft:librarian/novice/ink_sac"
   ]
 }

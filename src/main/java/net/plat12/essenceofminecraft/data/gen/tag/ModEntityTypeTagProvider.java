@@ -5,6 +5,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.EntityTypeTagsProvider;
 import net.minecraft.tags.EntityTypeTags;
 import net.minecraft.world.entity.EntityTypeIds;
+import net.neoforged.neoforge.common.Tags;
 import net.plat12.essenceofminecraft.entity.ModEntities;
 
 import java.util.concurrent.CompletableFuture;
@@ -25,6 +26,9 @@ public class ModEntityTypeTagProvider extends EntityTypeTagsProvider {
 
         tag(ModTags.Entities.CANNOT_BE_REVIVED).add(EntityTypeIds.WARDEN, EntityTypeIds.CREEPER, ModEntities.RAISER.get().builtInRegistryHolder().key(), EntityTypeIds.PLAYER,
                 EntityTypeIds.ARMOR_STAND, EntityTypeIds.MANNEQUIN, EntityTypeIds.WITHER, EntityTypeIds.ENDER_DRAGON, EntityTypeIds.CREAKING);
+
+        tag(ModTags.Entities.IGNORES_CAMPFIRES).addTag(Tags.EntityTypes.BOSSES)
+                .add(EntityTypeIds.WARDEN, EntityTypeIds.RAVAGER, EntityTypeIds.ELDER_GUARDIAN);
 
         tag(ModTags.Entities.NEEDS_GRASS_TO_GROW).add(EntityTypeIds.COW, EntityTypeIds.SHEEP, EntityTypeIds.PIG, EntityTypeIds.HORSE,
                 EntityTypeIds.DONKEY, EntityTypeIds.MULE, EntityTypeIds.LLAMA, EntityTypeIds.TRADER_LLAMA,

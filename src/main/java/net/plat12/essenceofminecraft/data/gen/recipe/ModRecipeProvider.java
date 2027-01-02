@@ -1036,18 +1036,6 @@ public class ModRecipeProvider extends VanillaRecipeProvider implements IConditi
                 .unlockedBy(Items.CALCITE)
                 .id("from_calcite").build();
 
-        shaped()
-                .category(RecipeCategory.TOOLS)
-                .result(ModItems.CLIMBING_PICK.asItem(), 1)
-                .pattern("CCC")
-                .pattern(" W ")
-                .pattern("S  ")
-                .define('C', Items.COPPER_INGOT)
-                .define('W', Items.WOOL.pick(DyeColor.WHITE))
-                .define('S', Items.STICK)
-                .unlockedBy(Items.COPPER_INGOT)
-                .build();
-
         shapeless()
                 .category(RecipeCategory.MISC)
                 .result(ModItems.SOUL_POWDER_DUST, 51)
@@ -2369,6 +2357,8 @@ public class ModRecipeProvider extends VanillaRecipeProvider implements IConditi
 
         shapeless().result(ModBlocks.CHEESE).requires(ModItems.CHEESE_SLICE, 9).unlockedBy(ModItems.CHEESE_SLICE).build();
         shapeless().result(ModItems.CHEESE_SLICE, 9).requires(ModBlocks.CHEESE).unlockedBy(ModBlocks.CHEESE).build();
+
+        shapeless().result(ModBlocks.COMPACTED_LEAF_LITTER).requires(Items.LEAF_LITTER, 9).unlockedBy(Items.LEAF_LITTER).build();
 
 
         shaped()

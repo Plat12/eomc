@@ -3,8 +3,8 @@
   "category": "building",
   "group": "essenceofminecraft:waxed_weathered_copper_tile",
   "ingredients": [
-    "minecraft:honeycomb",
-    "essenceofminecraft:weathered_copper_tile"
+    "essenceofminecraft:weathered_copper_tile",
+    "minecraft:honeycomb"
   ],
   "result": {
     "id": "essenceofminecraft:waxed_weathered_copper_tile"

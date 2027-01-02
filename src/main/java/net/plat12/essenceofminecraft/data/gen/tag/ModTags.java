@@ -68,6 +68,8 @@ public class ModTags {
 
         public static final TagKey<EntityType<?>> CANNOT_BE_REVIVED = create("cannot_be_revived");
 
+        public static final TagKey<EntityType<?>> IGNORES_CAMPFIRES = create("ignores_campfires");
+
         public static final TagKey<EntityType<?>> CAN_FLANK = create("can_flank");
         public static final TagKey<EntityType<?>> CAN_AMBUSH = create("can_ambush");
         public static final TagKey<EntityType<?>> CAN_DODGE = create("can_dodge");

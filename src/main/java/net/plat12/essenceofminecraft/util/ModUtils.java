@@ -55,12 +55,12 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.minecraft.world.entity.ai.util.DefaultRandomPos;
 import net.minecraft.world.entity.ai.village.poi.PoiManager;
 import net.minecraft.world.entity.ai.village.poi.PoiRecord;
 import net.minecraft.world.entity.ai.village.poi.PoiType;
 import net.minecraft.world.entity.animal.axolotl.Axolotl;
 import net.minecraft.world.entity.animal.cow.MushroomCow;
+import net.minecraft.world.entity.animal.equine.AbstractHorse;
 import net.minecraft.world.entity.animal.happyghast.HappyGhast;
 import net.minecraft.world.entity.boss.enderdragon.EndCrystal;
 import net.minecraft.world.entity.monster.Enderman;
@@ -109,7 +109,6 @@ import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
-import net.minecraft.world.level.pathfinder.Path;
 import net.minecraft.world.level.pathfinder.PathType;
 import net.minecraft.world.level.pathfinder.WalkNodeEvaluator;
 import net.minecraft.world.level.redstone.ExperimentalRedstoneUtils;
@@ -144,6 +143,7 @@ import net.plat12.essenceofminecraft.block.ModPoiTypes;
 import net.plat12.essenceofminecraft.block.blocks.PathBlock;
 import net.plat12.essenceofminecraft.block.blocks.functional.TranquilglassBlock;
 import net.plat12.essenceofminecraft.data.attachment.attachments.FoodRegenHandler;
+import net.plat12.essenceofminecraft.data.attachment.attachments.Owner;
 import net.plat12.essenceofminecraft.data.component.ModDataComponents;
 import net.plat12.essenceofminecraft.data.component.components.itemstack.SerializableItemStack;
 import net.plat12.essenceofminecraft.data.gen.advancement.ModAdvancements;
@@ -151,6 +151,7 @@ import net.plat12.essenceofminecraft.data.gen.config.ModConfig;
 import net.plat12.essenceofminecraft.data.gen.datamap.ModDataMaps;
 import net.plat12.essenceofminecraft.data.gen.tag.ModTags;
 import net.plat12.essenceofminecraft.enchantment.component.ModEnchantmentEffectComponents;
+import net.plat12.essenceofminecraft.entity.goal.FleeCampfireGoal;
 import net.plat12.essenceofminecraft.mixin.block.entity.PotentSulfurBlockEntityInvoker;
 import net.plat12.essenceofminecraft.sound.ModSounds;
 import net.plat12.essenceofminecraft.sound.SoundHelper;
@@ -1637,38 +1638,6 @@ public class ModUtils {
         return zombie.getAttributes().hasModifier(Attributes.SPAWN_REINFORCEMENTS_CHANCE, LEADER_ZOMBIE_ID);
     }
 
-    public static void flee(PathfinderMob pMob, Vec3 fleeFromPos, double speedModifier) {
-        Vec3 currentPos = pMob.position();
-        Vec3 currentTarget = pMob.getNavigation().getTargetPos() != null
-                ? Vec3.atCenterOf(pMob.getNavigation().getTargetPos())
-                : null;
-
-        if (currentTarget != null) {
-            double currentTargetDistance = currentTarget.distanceTo(fleeFromPos);
-            double mobDistance = currentPos.distanceTo(fleeFromPos);
-
-            if (currentTargetDistance > mobDistance) {
-                return;
-            }
-        }
-
-        Vec3 fleePos = null;
-        int attempts = 0;
-        int fleeingRadius = 24;
-
-        while (attempts < 16 && fleePos == null) {
-            fleePos = DefaultRandomPos.getPosAway(pMob, fleeingRadius, 8, fleeFromPos);
-            attempts++;
-        }
-
-        if (fleePos != null) {
-            Path path = pMob.getNavigation().createPath(fleePos.x, fleePos.y, fleePos.z, 0);
-            if (path != null) {
-                pMob.getNavigation().moveTo(path, speedModifier);
-            }
-        }
-    }
-
     public static void customCampfireTick(Level level, BlockPos pos, BlockState state, CampfireBlockEntity campfire) {
         if (!state.getValue(BlockStateProperties.LIT)) return;
         long gametime = level.getGameTime();
@@ -1678,17 +1647,17 @@ public class ModUtils {
             updraft(level, pos, 2, height, 0.6);
         }
         boolean heals = ModConfig.World.Campfires.HEALING.getAsBoolean();
+        boolean shortensEffects = ModConfig.World.Campfires.SHORTEN_EFFECTS.getAsBoolean();
         boolean scares = ModConfig.World.Campfires.SCARE_ENEMIES.getAsBoolean();
-        if (level.isClientSide() || gametime % 10 != 0 || !(heals || scares)) return;
-        Vec3 center = Vec3.atBottomCenterOf(pos);
-        Vec3 firePos = center.add(0, 10 / 16d, 0);
+        if (level.isClientSide() || gametime % 10 != 0 || !(heals || shortensEffects || scares)) return;
+        Vec3 firePos = Vec3.atBottomCenterOf(pos).add(0, 10 / 16d, 0);
         boolean[] isSafe = new boolean[]{true};
         List<LivingEntity> nearbyEntities =
                 level.getEntitiesOfClass(LivingEntity.class,
                         new AABB(pos).inflate(CAMPFIRE_RADIUS),
                         e -> {
                             boolean withinLight = e.blockPosition().distManhattan(pos) <= CAMPFIRE_RADIUS;
-                            if (withinLight && e instanceof Enemy) {
+                            if (withinLight && isHostile(e)) {
                                 isSafe[0] = false;
                             }
                             return withinLight && hasLineOfSight(level, e, firePos);
@@ -1697,16 +1666,21 @@ public class ModUtils {
         boolean safe = isSafe[0];
 
         for (LivingEntity entity : nearbyEntities) {
-            if (heals && safe && (entity instanceof Player
+            if ((heals || shortensEffects) && safe && (entity instanceof Player
                     || entity instanceof Villager
-                    || (entity instanceof TamableAnimal tamed && tamed.getOwner() != null))
-                    && entity.getHealth() < entity.getMaxHealth()
+                    || entity instanceof TamableAnimal animal && animal.isTame()
+                    || entity instanceof AbstractHorse horse && horse.isTamed())
                     && !isInCombat(entity)) {
-                applyCampfireHealing(entity);
-            } else if (scares && entity instanceof Enemy && entity instanceof PathfinderMob mob) {
-                flee(mob, center, 1.5);
+                recoverAtCampfire(entity, heals, shortensEffects);
+            } else if (scares && isHostile(entity) && !entity.is(ModTags.Entities.IGNORES_CAMPFIRES)
+                    && entity instanceof PathfinderMob mob) {
+                FleeCampfireGoal.scare(mob, firePos);
             }
         }
+    }
+
+    private static boolean isHostile(LivingEntity entity) {
+        return entity instanceof Enemy && Owner.of(entity) == null;
     }
 
     public static void geyserUpdraft(Level level, BlockPos pos, BlockState state) {
@@ -1720,11 +1694,23 @@ public class ModUtils {
         updraft(level, surface, 2 + waterBlocks, height, height * 0.025);
     }
 
-    private static void applyCampfireHealing(LivingEntity entity) {
-        if (ModConfig.Hunger.ENABLE_HUNGER_REWORK.getAsBoolean()) {
-            entity.addEffect(new MobEffectInstance(MobEffects.SATURATION, 100, 0));
-        } else if (!entity.hasEffect(MobEffects.REGENERATION)) {
-            entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 100, 0));
+    private static void recoverAtCampfire(LivingEntity entity, boolean heals, boolean shortensEffects) {
+        long gameTime = entity.level().getGameTime();
+        if (entity.getPersistentData().getLongOr("LastCampfireRecovery", -1) == gameTime) return;
+        entity.getPersistentData().putLong("LastCampfireRecovery", gameTime);
+
+        double speed = ModConfig.World.Campfires.RECOVERY_SPEED.getAsDouble();
+        if (heals && entity.getHealth() < entity.getMaxHealth()) {
+            entity.heal((float) (0.05 * speed));
+        }
+        if (!shortensEffects) return;
+        int skippedTicks = (int) Math.ceil(5 * speed);
+        for (MobEffectInstance instance : new ArrayList<>(entity.getActiveEffects())) {
+            Holder<MobEffect> effect = instance.getEffect();
+            if (effect.value().getCategory() != MobEffectCategory.HARMFUL || instance.isInfiniteDuration()) continue;
+            int newDuration = Math.max(instance.getDuration() - skippedTicks, 1);
+            entity.forceAddEffect(new MobEffectInstance(effect, newDuration, instance.getAmplifier(), instance.isAmbient(),
+                    instance.isVisible(), instance.showIcon()), null);
         }
     }
 

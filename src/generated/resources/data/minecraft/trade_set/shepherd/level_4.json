@@ -2,9 +2,9 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/shepherd/level_4",
   "trades": [
-    "essenceofminecraft:shepherd/expert/cool_dye",
-    "essenceofminecraft:shepherd/expert/painting",
+    "essenceofminecraft:shepherd/expert/canvas",
     "essenceofminecraft:shepherd/expert/string_extraction_from_wool",
-    "essenceofminecraft:shepherd/expert/canvas"
+    "essenceofminecraft:shepherd/expert/painting",
+    "essenceofminecraft:shepherd/expert/cool_dye"
   ]
 }

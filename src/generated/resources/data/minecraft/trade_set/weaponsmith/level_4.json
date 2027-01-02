@@ -2,8 +2,8 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/weaponsmith/level_4",
   "trades": [
-    "essenceofminecraft:weaponsmith/expert/diamond_sword_enchanted",
     "essenceofminecraft:weaponsmith/expert/diamond_axe_enchanted",
-    "essenceofminecraft:weaponsmith/expert/diamond_spear_enchanted"
+    "essenceofminecraft:weaponsmith/expert/diamond_spear_enchanted",
+    "essenceofminecraft:weaponsmith/expert/diamond_sword_enchanted"
   ]
 }

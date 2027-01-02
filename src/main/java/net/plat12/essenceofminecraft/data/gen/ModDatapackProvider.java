@@ -1,11 +1,18 @@
 package net.plat12.essenceofminecraft.data.gen;
 
+import net.minecraft.core.Holder;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.level.levelgen.synth.NormalNoise;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
+import net.minecraft.world.level.storage.loot.predicates.LootPredicates;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ConditionalValue;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.neoforged.neoforge.data.event.DatapackRegistryGatherer;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
+import net.plat12.essenceofminecraft.block.ModBlocks;
 import net.plat12.essenceofminecraft.data.gen.advancement.ModAdvancements;
 import net.plat12.essenceofminecraft.data.gen.recipe.ModRecipeProvider;
 import net.plat12.essenceofminecraft.data.gen.vanilla.*;
@@ -43,6 +50,15 @@ public class ModDatapackProvider {
                 .add(Registries.TEMPLATE_POOL, VillagePoolOverrides::bootstrap)
                 .add(Registries.VILLAGER_TRADE, ModVillagerTrades::bootstrapTrades)
                 .add(Registries.TRADE_SET, ModVillagerTrades::bootstrapTradeSets)
+                .add(Registries.CONTEXT_INT_PROVIDER, context -> {
+                    HolderGetter<ContextIntProvider> providers = context.lookup(Registries.CONTEXT_INT_PROVIDER);
+                    ConditionalValue burnTimeDivisor = new ConditionalValue(
+                            context.lookup(Registries.PREDICATE).getOrThrow(LootPredicates.FAST_FURNACE),
+                            providers.getOrThrow(ContextIntProviders.COOKING_FAST_BURN_TIME_REDUCTION_FACTOR),
+                            providers.getOrThrow(ContextIntProviders.COOKING_NORMAL_BURN_TIME_REDUCTION_FACTOR));
+                    context.register(ModBlocks.COMPACTED_LEAF_LITTER_BURN_TIME,
+                            ContextIntProviders.div(ContextIntProviders.exactly(900), Holder.direct(burnTimeDivisor)).value());
+                })
                 .lootTable(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK),
                         new LootTableProvider.SubProviderEntry(ModEntityLootTableProvider::new, LootContextParamSets.ENTITY))
                 .recipe(ModRecipeProvider::new)

@@ -2,7 +2,7 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/leatherworker/level_1",
   "trades": [
-    "essenceofminecraft:leatherworker/novice/leather_buy",
-    "essenceofminecraft:leatherworker/novice/rabbit_hide_buy"
+    "essenceofminecraft:leatherworker/novice/rabbit_hide_buy",
+    "essenceofminecraft:leatherworker/novice/leather_buy"
   ]
 }

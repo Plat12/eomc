@@ -2,9 +2,9 @@
   "amount": 3,
   "random_sequence": "minecraft:trade_set/fletcher/level_3",
   "trades": [
-    "essenceofminecraft:fletcher/journeyman/bow_single_enchant",
-    "essenceofminecraft:fletcher/journeyman/spectral_arrow",
     "essenceofminecraft:fletcher/journeyman/tripwire_hook",
-    "essenceofminecraft:fletcher/journeyman/fletched_arrow"
+    "essenceofminecraft:fletcher/journeyman/spectral_arrow",
+    "essenceofminecraft:fletcher/journeyman/fletched_arrow",
+    "essenceofminecraft:fletcher/journeyman/bow_single_enchant"
   ]
 }

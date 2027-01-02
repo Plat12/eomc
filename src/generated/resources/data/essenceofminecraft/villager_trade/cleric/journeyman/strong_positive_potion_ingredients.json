@@ -4,18 +4,18 @@
     {
       "type": "essenceofminecraft:set_item_from_holder_set",
       "items": [
-        "minecraft:golden_apple",
+        "minecraft:sugar",
+        "minecraft:cookie",
+        "minecraft:twisting_vines",
+        "minecraft:ghast_tear",
+        "essenceofminecraft:four_leaf_clover",
         "minecraft:brown_mushroom",
         "minecraft:cactus",
-        "minecraft:nautilus_shell",
-        "minecraft:twisting_vines",
-        "minecraft:sugar",
         "minecraft:blaze_powder",
-        "essenceofminecraft:four_leaf_clover",
         "minecraft:magma_cream",
-        "minecraft:cookie",
-        "minecraft:glistering_melon_slice",
-        "minecraft:ghast_tear"
+        "minecraft:golden_apple",
+        "minecraft:nautilus_shell",
+        "minecraft:glistering_melon_slice"
       ]
     },
     {

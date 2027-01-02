@@ -2,10 +2,10 @@
   "amount": 2,
   "random_sequence": "minecraft:trade_set/toolsmith/level_3",
   "trades": [
-    "essenceofminecraft:toolsmith/journeyman/depth_sensor",
-    "essenceofminecraft:toolsmith/journeyman/iron_shovel_enchanted",
+    "essenceofminecraft:toolsmith/journeyman/magnet",
     "essenceofminecraft:toolsmith/journeyman/iron_pickaxe_enchanted",
+    "essenceofminecraft:toolsmith/journeyman/depth_sensor",
     "essenceofminecraft:toolsmith/journeyman/iron_axe_enchanted",
-    "essenceofminecraft:toolsmith/journeyman/magnet"
+    "essenceofminecraft:toolsmith/journeyman/iron_shovel_enchanted"
   ]
 }

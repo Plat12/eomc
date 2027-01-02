@@ -794,12 +794,21 @@ public class ModConfig {
                     RestartType.NONE, true);
 
             public static final BooleanValue HEALING = CAMPFIRES.config("healing", "Campfire Healing",
-                    "Make lit Campfires help nearby players, Villagers and pets heal when there are no enemies around."
-                            + "\nThis applies the Saturation Effect, or the Regeneration Effect if the Hunger Rework is disabled.",
+                    "Make lit Campfires slowly heal nearby players, Villagers and tamed animals when there are no enemies around.",
                     RestartType.NONE, true);
 
+            public static final BooleanValue SHORTEN_EFFECTS = CAMPFIRES.config("shorten_effects", "Campfires Shorten Negative Effects",
+                    "Make the negative Effects of nearby players, Villagers and tamed animals wear off faster around lit Campfires"
+                            + " when there are no enemies around.",
+                    RestartType.NONE, true);
+
+            public static final DoubleValue RECOVERY_SPEED = CAMPFIRES.config("recovery_speed", "Campfire Recovery Speed",
+                    "A multiplier on how quickly Campfires heal and shorten negative Effects."
+                            + "\nA value of 1 heals half a heart every 10 seconds and makes negative Effects wear off 50% faster.",
+                    RestartType.NONE, 1, 0.1, 10);
+
             public static final BooleanValue SCARE_ENEMIES = CAMPFIRES.config("scare_enemies", "Campfires Scare Enemies",
-                    "Make enemies flee from lit Campfires.",
+                    "Make enemies flee from lit Campfires. Bosses are not affected.",
                     RestartType.NONE, true);
 
             public static final BooleanValue UPDRAFTS = CAMPFIRES.config("updrafts", "Campfire Updrafts",
